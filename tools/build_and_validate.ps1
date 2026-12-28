@@ -82,8 +82,155 @@ if ($errors.Count -gt 0) {
   exit 1
 }
 
+# Helper: enrich every scheme with deterministic UPSC CSE Policy Lens (GS Papers, DPSP Articles, Policy Pillar, Mains Prompt, Prelims Trap)
+function Get-UpscLens([object]$s) {
+  $id = [string]$s.id
+  $min = [string]$s.ministry
+  $cat = [string]$s.category
+  $stype = [string]$s.schemeType
+  $tags = ((@($s.secondaryTags)) -join " ").ToLower()
+  $acr = [string]$s.acronym
+  $nm = [string]$s.name
+
+  # 1) Determine National Policy Pillar (8 coherent governance pillars)
+  $pillar = "Inclusive Governance, Tribal & Gender Justice"
+  if ($id -match "pm-kisan|pm-ddky|pmfby|kcc|digital-agri|aif|pmksy-agri|fpo-10000|soil-health|e-nam|smam|pmmsy|pm-mkssy|fidf|ahidf|rashtriya-gokul|pm-kisan-sampada|pm-fme|worlds-largest-grain") {
+    $pillar = "Rural Economy & Agrarian Transformation"
+  } elseif ($id -match "vb-g-ram-g|pmgkay|pmssy-nsap|pmay-g|pmay-u|day-nrlm|lakhpati-didi|sbm-g|sbm-u|jjm|atal-bhujal|namaste|amrut") {
+    $pillar = "Welfare, Poverty, Water & Food Security"
+  } elseif ($id -match "ab-pmjay|poshan|samagra-shiksha|pm-poshan|pm-shri|pm-vidyalaxmi|ullas|pm-usha|onos|pm-setu|pmkvy|pm-internship|navya-2|pmvbry|pmbjp|dr-ambedkar-medical|biopharma-shakti") {
+    $pillar = "Human Capital (Health, Education & Skills)"
+  } elseif ($id -match "pmjdy|pmmy|ups|nps|stand-up-india|pmjjby|pmsby|apy|ssy|bima-sakhi|pm-sym|pm-kmy|epf-scheme|eps-scheme|pm-svanidhi") {
+    $pillar = "Financial Inclusion, Credit & Social Security"
+  } elseif ($id -match "pm-surya-ghar|gec-3|vgf-energy|pm-surya-sarovar|pm-kusum|shp-development|gobardhan|pmuy|national-green-hydrogen|pm-e-drive|mission-mausam|critical-mineral") {
+    $pillar = "Energy Transition & Climate Resilience"
+  } elseif ($id -match "sagarmala|cmps|maritime-development|modified-udan|pmgsy|pm-devine|postal-estates|dilrmp|svamitva") {
+    $pillar = "Infrastructure, Logistics & Regional Dev"
+  } elseif ($id -match "pm-vishwakarma|pmegp|sme-growth|sri-fund|bhavya|ecms-40000|ism-2|indiaai|national-quantum|bioe3|khelo-india-sgm|vistar") {
+    $pillar = "Industrial Policy, MSMEs & Deep Tech"
+  } else {
+    $pillar = "Inclusive Governance, Tribal & Gender Justice"
+  }
+
+  # 2) Map UPSC Mains GS Papers accurately
+  $gs = New-Object System.Collections.Generic.List[string]
+  if ($pillar -eq "Rural Economy & Agrarian Transformation") {
+    $gs.Add("GS-III (Agriculture & Food)")
+    $gs.Add("GS-II (Welfare Schemes)")
+  } elseif ($pillar -eq "Welfare, Poverty, Water & Food Security") {
+    $gs.Add("GS-II (Welfare & Social Justice)")
+    if ($id -match "vb-g-ram-g|pmgkay|day-nrlm") { $gs.Add("GS-III (Inclusive Growth)") }
+    if ($id -match "jjm|atal-bhujal|sbm-") { $gs.Add("GS-III (Environment & Water)") }
+    if ($id -match "day-nrlm|lakhpati-didi|pmay") { $gs.Add("GS-I (Society)") }
+  } elseif ($pillar -eq "Human Capital (Health, Education & Skills)") {
+    $gs.Add("GS-II (Health, Education & HR)")
+    if ($id -match "pm-setu|pmvbry|pm-internship|pmkvy|biopharma") { $gs.Add("GS-III (Growth & Employment)") }
+    if ($id -match "navya-2|poshan") { $gs.Add("GS-I (Women & Social Empowerment)") }
+  } elseif ($pillar -eq "Financial Inclusion, Credit & Social Security") {
+    $gs.Add("GS-III (Economy & Banking)")
+    $gs.Add("GS-II (Social Justice)")
+    if ($id -match "ssy|bima-sakhi") { $gs.Add("GS-I (Women Empowerment)") }
+  } elseif ($pillar -eq "Energy Transition & Climate Resilience") {
+    $gs.Add("GS-III (Environment & Energy)")
+    $gs.Add("GS-III (Infrastructure)")
+  } elseif ($pillar -eq "Infrastructure, Logistics & Regional Dev") {
+    $gs.Add("GS-III (Infrastructure & Growth)")
+    if ($id -match "pm-devine|svamitva|dilrmp") { $gs.Add("GS-II (Federalism & Governance)") }
+  } elseif ($pillar -eq "Industrial Policy, MSMEs & Deep Tech") {
+    $gs.Add("GS-III (Industry & MSMEs)")
+    if ($id -match "indiaai|quantum|bioe3|ism-2|ecms|vistar") { $gs.Add("GS-III (Science & Tech)") }
+    if ($id -match "pm-vishwakarma|pmegp") { $gs.Add("GS-II (Welfare Schemes)") }
+  } else {
+    $gs.Add("GS-II (Governance & Social Justice)")
+    $gs.Add("GS-I (Society & Diversity)")
+    if ($id -match "pm-vgsy|rgsa") { $gs.Add("GS-II (Local Self-Gov / PRIs)") }
+  }
+
+  # 3) Accurate Constitutional / DPSP Article Linkages
+  $dpsp = "Art. 38 (Social Order), Art. 39 (Adequate Livelihood)"
+  if ($id -match "vb-g-ram-g|pmvbry|pm-internship|pmkvy|pm-setu|pmegp|pm-vishwakarma|pm-svanidhi") {
+    $dpsp = "Art. 39(a), Art. 41 (Right to Work), Art. 43 (Living Wage & Cottage Industries)"
+  } elseif ($id -match "pm-kisan|pm-ddky|pmfby|kcc|digital-agri|aif|pmksy-agri|fpo-10000|soil-health|e-nam|smam|pmmsy|pm-mkssy|fidf|ahidf|rashtriya-gokul|pm-kisan-sampada|pm-fme|worlds-largest-grain") {
+    $dpsp = "Art. 48 (Agriculture & Animal Husbandry), Art. 43B (Cooperatives), Art. 38"
+  } elseif ($id -match "ab-pmjay|pmbjp|dr-ambedkar-medical|biopharma-shakti|poshan|pmgkay|pmuy") {
+    $dpsp = "Art. 47 (Nutrition & Public Health), Art. 21 (Right to Life)"
+  } elseif ($id -match "samagra-shiksha|pm-poshan|pm-shri|pm-vidyalaxmi|ullas|pm-usha|onos|emrs|shreshta") {
+    $dpsp = "Art. 21A (Education), Art. 45 (Early Childhood), Art. 46 (SC/ST Education)"
+  } elseif ($id -match "pm-vgsy|rgsa|svamitva") {
+    $dpsp = "Art. 40 (Village Panchayats), Art. 243G (73rd Amendment Powers)"
+  } elseif ($id -match "dajgua|pm-janman|pm-ajay|namaste|smile|shreyas-avyay") {
+    $dpsp = "Art. 46 (SC/ST/Weaker Sections), Art. 15, Art. 17, Art. 21 (Dignity)"
+    if ($id -match "dajgua|pm-janman") { $dpsp = "Art. 46, Art. 275(1) (Tribal Grants), Fifth/Sixth Schedule" }
+  } elseif ($id -match "mission-shakti|bbbp|mission-vatsalya|navya-2|lakhpati-didi|day-nrlm|ssy|bima-sakhi") {
+    $dpsp = "Art. 15(3) (Women & Children), Art. 39(e)-(f), Art. 42 (Maternity Relief)"
+  } elseif ($id -match "pmssy-nsap|apy|pm-sym|pm-kmy|ups|nps|epf|eps|pmjjby|pmsby") {
+    $dpsp = "Art. 41 (Old Age/Sickness/Disablement Assistance), Art. 38"
+  } elseif ($id -match "pm-surya|gec-3|vgf-energy|shp-|gobardhan|green-hydrogen|pm-e-drive|atal-bhujal|mission-mausam|sbm-|jjm|amrut") {
+    $dpsp = "Art. 48A (Environment Protection), Art. 51A(g), Art. 21 (Clean Air & Water)"
+  } elseif ($id -match "pmay-") {
+    $dpsp = "Art. 21 (Right to Shelter), Art. 38, Art. 39(a)"
+  } elseif ($id -match "pm-devine") {
+    $dpsp = "Art. 38(2) (Minimise Regional Inequalities), Sixth Schedule / Art. 371"
+  } elseif ($id -match "indiaai|quantum|bioe3|ism-2|ecms|vistar|gyan-bharatam") {
+    $dpsp = "Art. 51A(h) (Scientific Temper), Art. 38, Art. 49 (Heritage for GBM)"
+    if ($id -eq "gyan-bharatam") { $dpsp = "Art. 49 (Heritage Protection), Art. 51A(f)" }
+    if ($id -eq "vistar") { $dpsp = "Art. 38 (Evidence-Based Policy), Seventh Schedule Union List 94" }
+  } elseif ($id -match "bhavya|sme-growth|sri-fund|cmps|sagarmala|maritime|modified-udan|pmgsy|critical-mineral|postal-estates|dilrmp|pmjdy|pmmy|stand-up") {
+    $dpsp = "Art. 38, Art. 39(b)-(c) (Material Resources & Inclusive Growth)"
+  }
+
+  # 4) Prelims Funding Architecture Trap Note
+  $trapNote = switch ($stype) {
+    "Central Sector Scheme" { "Central Sector (100% Union-funded & implemented directly by Centre/agencies — common Prelims trap: do NOT confuse with 60:40 CSS)." }
+    "Centrally Sponsored Scheme" { "Centrally Sponsored (Centre–State cost sharing, typically 60:40 general / 90:10 NE-Hilly; implemented by States)." }
+    "Statutory / Act-Based" { "Statutory Framework backed by an Act of Parliament (carries legally enforceable entitlements/obligations)." }
+    "Policy / Mission / Fund" { "Mission / Policy / Blended Fund architecture (often converges multiple existing schemes or leverages institutional/private capital)." }
+    default { "Institutional / PSU-led programme operating through autonomous bodies, banks, insurers, or regulators rather than pure budget grants." }
+  }
+
+  # 5) Authentic 10/15-mark Mains GS Practice Prompt
+  $primaryGs = $gs[0]
+  $mainsPrompt = if ($pillar -eq "Rural Economy & Agrarian Transformation") {
+    "Assess the role of $nm ($acr) in transitioning Indian agriculture from production-centric support to income security and resilience. What structural bottlenecks limit its effectiveness? ($primaryGs · 15 marks)"
+  } elseif ($pillar -eq "Welfare, Poverty, Water & Food Security") {
+    "How far has $nm ($acr) strengthened India's social safety net and rights-based service delivery? Discuss persistent exclusion, targeting, and fiscal challenges. ($primaryGs · 15 marks)"
+  } elseif ($pillar -eq "Human Capital (Health, Education & Skills)") {
+    "Evaluate how $nm ($acr) addresses human-capital deficits to harness India's demographic dividend. Suggest institutional reforms for better outcome accountability. ($primaryGs · 15 marks)"
+  } elseif ($pillar -eq "Financial Inclusion, Credit & Social Security") {
+    "Examine the contribution of $nm ($acr) in deepening formal financial inclusion and old-age/risk protection. Critically analyse sustainability and last-mile uptake gaps. ($primaryGs · 10 marks)"
+  } elseif ($pillar -eq "Energy Transition & Climate Resilience") {
+    "Discuss how $nm ($acr) aligns India's energy security and net-zero 2070 goals with domestic manufacturing competitiveness. Identify implementation risks. ($primaryGs · 15 marks)"
+  } elseif ($pillar -eq "Infrastructure, Logistics & Regional Dev") {
+    "Analyse the strategic importance of $nm ($acr) in lowering logistics costs, improving last-mile connectivity, and balancing regional disparities. ($primaryGs · 10 marks)"
+  } elseif ($pillar -eq "Industrial Policy, MSMEs & Deep Tech") {
+    "How does $nm ($acr) strengthen India's industrial competitiveness and technological sovereignty in global value chains? Highlight key challenges ahead. ($primaryGs · 15 marks)"
+  } else {
+    "Critically evaluate $nm ($acr) as an instrument of inclusive governance, empowerment, and cooperative federalism under the Indian Constitution. ($primaryGs · 10 marks)"
+  }
+
+  # 6) Compact Way Forward Hook (derived cleanly from scheme reality)
+  $wayForward = "Shift from outlay-tracking to measurable outcome audits, strengthen State/local-body capacity & digital interoperability, plug exclusion errors via dynamic registries, and align execution with localized SDGs."
+  if ($id -match "vb-g-ram-g") { $wayForward = "Ensure smooth MGNREGA-to-VGPP institutional transition, ring-fence timely wage release norms, and integrate Gram Sabha social audits with satellite asset verification." }
+  elseif ($id -match "pm-kisan|pm-ddky|kcc") { $wayForward = "Include tenant farmers/sharecroppers via verified digital registries (AgriStack/land leasing reform), periodically index transfer value, and deepen RRB credit in lagging districts." }
+  elseif ($id -match "ab-pmjay") { $wayForward = "Pair demand-side insurance with public primary/secondary hospital strengthening, revise package rates transparently, and enforce real-time NHA anti-fraud audits." }
+
+  return [ordered]@{
+    gsPapers = @($gs)
+    primaryGs = if ($primaryGs -match "^GS-I\b") { "GS-I" } elseif ($primaryGs -match "^GS-II\b") { "GS-II" } else { "GS-III" }
+    dpspArticles = $dpsp
+    policyPillar = $pillar
+    fundingTrapNote = $trapNote
+    mainsPrompt = $mainsPrompt
+    wayForward = $wayForward
+  }
+}
+
 $sortedSchemes = $allSchemes | Sort-Object @{Expression={[int]$_.tier}; Ascending=$true}, @{Expression={[int]$_.significanceScore}; Descending=$true}, @{Expression={[string]$_.name}; Ascending=$true}
-Write-Host "   Validated $($sortedSchemes.Count) schemes across $($moduleFiles.Count) modules (0 errors)." -ForegroundColor Green
+foreach ($s in $sortedSchemes) {
+  $lens = Get-UpscLens $s
+  $s | Add-Member -NotePropertyName "upscLens" -NotePropertyValue $lens -Force
+}
+Write-Host "   Validated $($sortedSchemes.Count) schemes across $($moduleFiles.Count) modules + attached UPSC Policy Lens (0 errors)." -ForegroundColor Green
 
 # 2) Write master JSON & JS bundle
 $masterObj = [ordered]@{
@@ -122,7 +269,7 @@ function BuildDossierCard([object]$s, [int]$rank, [bool]$compact) {
   $tags = ""
   if ($s.postMySchemeDelta) { $tags += '<span class="pill pill-delta">POST-18 SEP 2026</span>' }
   if ($s.mySchemeStatus -eq "Missing on myScheme") { $tags += '<span class="pill pill-miss">MISSING ON MYSCHEME</span>' }
-  if ($s.inNabard75) { $tags += '<span class="pill pill-nab">NABARD CORE</span>' }
+  if ($s.upscLens -and $s.upscLens.primaryGs) { $tags += "<span class='pill pill-gs'>$(HtmlEsc $s.upscLens.primaryGs)</span>" }
 
   $featuresHtml = (@($s.keyFeatures) | ForEach-Object { "<li>$(HtmlEsc $_)</li>" }) -join ""
   $factsHtml = (@($s.examPerspective.highYieldFacts) | ForEach-Object { "<li>$(HtmlEsc $_)</li>" }) -join ""
@@ -198,10 +345,11 @@ function BuildDossierCard([object]$s, [int]$rank, [bool]$compact) {
       <div class="imp c"><strong>Challenges</strong>$(HtmlEsc $s.implications.challenges)</div>
     </div>
     <div class="exam-box">
-      <strong>High-Yield Exam Facts</strong> &nbsp;<span class="sdg">$(HtmlEsc $s.examPerspective.sdgLink)</span> &nbsp;<span class="exams">[$(HtmlEsc ((@($s.examPerspective.exams)) -join ", "))]</span>
+      <strong>UPSC Prelims &amp; Mains Lens</strong> &nbsp;<span class="sdg">$(HtmlEsc $s.upscLens.dpspArticles)</span> &nbsp;<span class="exams">[$(HtmlEsc ((@($s.upscLens.gsPapers)) -join " · "))]</span>
       <ul>$factsHtml</ul>
+      <div class="mains-q"><strong>Mains Practice:</strong> $(HtmlEsc $s.upscLens.mainsPrompt)</div>
     </div>
-    <div class="d-src">myScheme Status: <strong>$(HtmlEsc $s.mySchemeStatus)</strong> · Sources: $(HtmlEsc ((@($s.sources)) -join " · ")) · Verified $(HtmlEsc $s.recordUpdatedOn)</div>
+    <div class="d-src">Policy Pillar: <strong>$(HtmlEsc $s.upscLens.policyPillar)</strong> · myScheme: <strong>$(HtmlEsc $s.mySchemeStatus)</strong> · Sources: $(HtmlEsc ((@($s.sources)) -join " · "))</div>
   </div>
 </div>
 "@
@@ -454,6 +602,8 @@ $html = @"
   .pill-delta { background: #c97714; color: #fff; }
   .pill-miss { background: #6d28d9; color: #fff; }
   .pill-nab { background: #e6f4ee; color: #146c4e; border: 1px solid #b5dfd0; }
+  .pill-gs { background: #0f2744; color: #ffd49c; }
+  .mains-q { margin-top: 3px; padding-top: 3px; border-top: 1px dashed #b9cde3; font-size: 6.6pt; color: #1e3a5f; font-style: italic; }
   .st-new { background: #e6f4ee; color: #146c4e; }
   .st-act { background: #eaf0f7; color: #0f2744; }
   .st-rev { background: #eceffa; color: #3949ab; }
@@ -473,15 +623,15 @@ $html = @"
 <!-- COVER PAGE -->
 <div class="cover">
   <div class="tricolor"><span></span><span></span><span></span></div>
-  <div class="cover-eyebrow">Competitive Exam Reference · NABARD · RBI · UPSC · SSC</div>
-  <h1>Government of India<br/>Schemes Compendium</h1>
-  <p class="cover-sub">A significance-ranked, exam-ready master tracker combining the <strong>myScheme.gov.in</strong> catalog baseline with Union Budget 2026–27 allocations, missing national flagships, and all major Cabinet approvals through <strong>28 December 2026</strong>.</p>
+  <div class="cover-eyebrow">UPSC Civil Services (Prelims &amp; Mains) · Public Policy &amp; Governance</div>
+  <h1>GoI Policy Atlas<br/>&amp; Schemes Compendium</h1>
+  <p class="cover-sub">A significance-ranked, policy-linked master atlas of Indian Government schemes mapped to <strong>GS Papers I–III</strong>, <strong>Constitutional &amp; DPSP Articles</strong>, <strong>8 Policy Pillars</strong>, and <strong>Mains Practice Questions</strong> — verified through <strong>28 December 2026</strong> (with full NABARD/RBI overlap retained).</p>
 
   <div class="cover-stats">
-    <div class="c-stat"><div class="num">$($sortedSchemes.Count)</div><div class="lbl">Curated Core Schemes</div></div>
-    <div class="c-stat"><div class="num">$($t1.Count)</div><div class="lbl">Tier 1 · Critical</div></div>
+    <div class="c-stat"><div class="num">$($sortedSchemes.Count)</div><div class="lbl">Policy Schemes</div></div>
+    <div class="c-stat"><div class="num">$($t1.Count)</div><div class="lbl">Tier 1 · Flagships</div></div>
     <div class="c-stat"><div class="num">$($deltaSchemes.Count)</div><div class="lbl">Post-18 Sep 2026</div></div>
-    <div class="c-stat"><div class="num">$nabardCount</div><div class="lbl">NABARD Core Coverage</div></div>
+    <div class="c-stat"><div class="num">8</div><div class="lbl">Policy Pillars</div></div>
   </div>
 
   <div class="cover-meta">
@@ -495,7 +645,7 @@ $html = @"
     <div class="toc-grid">
       <div><strong>1.</strong> Executive Overview, myScheme Gap Analysis &amp; Budget 2026–27</div>
       <div><strong>5.</strong> Tier 2 — High Priority Schemes ($($t2.Count) Dossiers)</div>
-      <div><strong>2.</strong> Post-myScheme Update Radar (18 Sep – 26 Dec 2026)</div>
+      <div><strong>2.</strong> Post-myScheme Update Radar (18 Sep – 28 Dec 2026)</div>
       <div><strong>6.</strong> Tier 3 — Important Sectoral Schemes ($($t3.Count) Dossiers)</div>
       <div><strong>3.</strong> Master Quick-Reference Index &amp; Revision Checklist</div>
       <div><strong>7.</strong> Tier 4 — Emerging &amp; Specialized Schemes ($($t4.Count))</div>
@@ -518,7 +668,7 @@ $html = @"
 
 <div class="info-box">
   <h4>myScheme.gov.in Snapshot Audit (Verified Live via Browser)</h4>
-  <p style="margin:0;">As of <strong>26 December 2026</strong>, <code>myScheme.gov.in</code> displays <strong>Last Updated On: 18/09/2026 | v-3.1.27</strong> with <strong>5,271 total schemes</strong> (<strong>771 Central</strong>, <strong>4,500+ State/UT</strong>). While invaluable for citizen application forms, it has four critical exam-prep gaps: (1) <strong>No "Recently Added / Updated" sort</strong>, (2) <strong>No structured Launch Date, Status, Outlay, or Implications fields</strong>, (3) <strong>Missing major flagships</strong> such as AB PM-JAY, Unified Pension Scheme (UPS), PM Internship Scheme, Lakhpati Didi, and PM E-DRIVE, and (4) <strong>No post-18 Sep 2026 Cabinet approvals</strong>. This compendium ranks curated schemes into 4 Tiers by a composite <strong>Significance Score (1–100)</strong> weighing budget size, beneficiary reach, statutory force, 2025–26 policy momentum, and recurring exam weightage.</p>
+  <p style="margin:0;">As of <strong>28 December 2026</strong>, <code>myScheme.gov.in</code> displays <strong>Last Updated On: 18/09/2026 | v-3.1.27</strong> with <strong>5,271 total schemes</strong> (<strong>771 Central</strong>, <strong>4,500+ State/UT</strong>). While invaluable for citizen application forms, it has four critical exam-prep gaps: (1) <strong>No "Recently Added / Updated" sort</strong>, (2) <strong>No structured Launch Date, Status, Outlay, or Implications fields</strong>, (3) <strong>Missing major flagships</strong> such as AB PM-JAY, Unified Pension Scheme (UPS), PM Internship Scheme, Lakhpati Didi, and PM E-DRIVE, and (4) <strong>No post-18 Sep 2026 Cabinet approvals</strong>. This compendium ranks curated schemes into 4 Tiers by a composite <strong>Significance Score (1–100)</strong> weighing budget size, beneficiary reach, statutory force, 2025–26 policy momentum, and recurring exam weightage.</p>
 </div>
 
 <h4 style="margin:6px 0 4px;color:#0f2744;font-size:8.6pt;">Union Budget 2026–27 Macroeconomic Anchor</h4>
@@ -542,7 +692,7 @@ $html = @"
 <!-- SECTION 2: POST-MYSCHEME UPDATE RADAR -->
 <div class="page-break"></div>
 <div class="sec-banner">
-  <h2>Section 2 · Post-myScheme Update Radar (18 Sep 2026 – 26 Dec 2026)</h2>
+  <h2>Section 2 · Post-myScheme Update Radar (18 Sep 2026 – 28 Dec 2026)</h2>
   <p>Every verified Union Cabinet approval, launch, renaming, and operational guideline after myScheme's 18/09/2026 cutoff.</p>
 </div>
 <table class="radar-tbl">
@@ -625,16 +775,16 @@ $t4Html
   <h4>How to Scale &amp; Update This Database Anytime</h4>
   <p style="margin:0 0 6px;font-size:7.6pt;">All data lives modularly inside <code>Govt_Schemes_Hub/data/modules/*.json</code> (one file per domain cluster). To add newly launched or Union Budget 2027–28 schemes, either:</p>
   <ol style="margin:0 0 6px;padding-left:18px;font-size:7.5pt;">
-    <li><strong>Via AI Command:</strong> Paste the prompt below in any future chat so new schemes are verified, inserted cleanly, validated, and rebuilt into both the interactive app and this PDF.</li>
-    <li><strong>Via Interactive App:</strong> Open <code>Govt_Schemes_Hub/index.html</code> → <em>Database Manager</em> → Add manually or merge a JSON array update pack → Export merged <code>schemes_db.json</code>.</li>
-    <li><strong>Rebuild Script:</strong> Run <code>powershell -ExecutionPolicy Bypass -File Govt_Schemes_Hub\tools\build_and_validate.ps1</code> (zero Python or Node required — uses built-in Windows PowerShell + Edge/Chrome headless).</li>
+    <li><strong>Via AI Command + GitHub Pages Auto-Deploy:</strong> Paste the prompt below in any future chat so new schemes are verified, inserted cleanly, validated, rebuilt into both the web app and this PDF, and pushed live to <code>https://mcentity007.github.io/govscheme/</code>.</li>
+    <li><strong>Personal Study Backup:</strong> Use <em>Budget &amp; Backup</em> inside the app to export/restore your mastered statuses, bookmarks, stars, and Mains notes (<code>.json</code>).</li>
+    <li><strong>Local Rebuild Script:</strong> Run <code>powershell -ExecutionPolicy Bypass -File Govt_Schemes_Hub\tools\build_and_validate.ps1</code> (zero Python or Node required — uses built-in Windows PowerShell + Edge/Chrome headless).</li>
   </ol>
-  <div class="code-note">Update Govt_Schemes_Hub in g:\My Drive\ROSNET\Tst_Bench\Govt_Schemes_Hub: check PIB &amp; official sources for all Central schemes launched, Cabinet-approved, renamed, or discontinued AFTER $($meta.lastUpdated). Add/update them in data/modules/, update data/meta.json changelog &amp; lastUpdated, run tools/build_and_validate.ps1, and regenerate GoI_Schemes_Exam_Compendium_2026.pdf.</div>
+  <div class="code-note">Update Govt_Schemes_Hub in g:\My Drive\ROSNET\Tst_Bench\Govt_Schemes_Hub and push to McEntity007/govscheme: check PIB and official GoI sources for all Central schemes launched, Cabinet-approved, renamed, extended, or discontinued after $($meta.lastUpdated). Update data/modules/ and data/meta.json, run tools/build_and_validate.ps1 to rebuild the app bundle and PDF, and push to GitHub so https://mcentity007.github.io/govscheme/ updates automatically.</div>
 </div>
 
 <div class="info-box">
   <h4>Version History</h4>
-  <p style="margin:0;font-size:7.5pt;"><strong>$($meta.databaseVersion) ($($meta.lastUpdated)):</strong> Initial Master Release combining myScheme.gov.in ($($meta.mySchemeReference.version), $($meta.mySchemeReference.lastUpdatedOnSite)) reference baseline, all NABARD Grade A 2026 core schemes, missing national flagships, Union Budget 2026–27 allocations, and all post-18 Sep 2026 Cabinet approvals through 26 Dec 2026.</p>
+  <ul style="margin:2px 0 0;padding-left:16px;font-size:7.3pt;">$((@($meta.changeLog) | ForEach-Object { "<li><strong>$(HtmlEsc $_.version) ($(HtmlEsc $_.date)):</strong> $(HtmlEsc $_.summary)</li>" }) -join "`n")</ul>
 </div>
 
 </body>

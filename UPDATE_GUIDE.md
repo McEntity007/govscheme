@@ -1,6 +1,6 @@
-# Scalable Update Guide — GoI Schemes Hub
+# Scalable Update Guide — GoI Policy Atlas (UPSC CSE)
 
-This project is designed so you can **continuously expand, revise, and regenerate** both your interactive web app and your exam PDF with zero fragile dependencies (no Python or Node.js required!).
+This project is designed so you can **continuously expand, revise, and auto-deploy** both your interactive web app (GitHub Pages) and your structured exam PDF with zero fragile dependencies (no Python or Node.js required!).
 
 ## Folder Structure
 
@@ -33,18 +33,17 @@ Govt_Schemes_Hub/
 
 In any future chat, paste one of these commands:
 
-- **Periodic New Schemes & Cabinet Updates:**
-  > Update `Govt_Schemes_Hub` in `g:\My Drive\ROSNET\Tst_Bench\Govt_Schemes_Hub`: check PIB & official sources for all Central schemes launched, Cabinet-approved, renamed, or discontinued AFTER `2026-12-26`. Add/update them in `data/modules/` (create a new module like `07_updates_2027.json` if appropriate), bump `data/meta.json` `lastUpdated` & `changeLog`, run `tools/build_and_validate.ps1`, and regenerate the PDF.
+- **Periodic New Schemes, Cabinet Updates & Live Deploy:**
+  > Update `Govt_Schemes_Hub` in `g:\My Drive\ROSNET\Tst_Bench\Govt_Schemes_Hub` and push to `McEntity007/govscheme`: check PIB and official GoI sources for all Central schemes launched, Cabinet-approved, renamed, extended, or discontinued after `2026-12-28`. Update `data/modules/` and `data/meta.json`, run `tools/build_and_validate.ps1` to rebuild the app bundle and PDF, and push to GitHub so https://mcentity007.github.io/govscheme/ updates automatically.
 
 - **Union Budget Update:**
-  > Update all Union Budget 2027-28 scheme allocations (BE/RE) inside `Govt_Schemes_Hub/data/modules/`, add all newly announced Budget 2027-28 schemes, run validation, and rebuild both the app data bundle and structured PDF.
+  > Update all Union Budget 2027-28 scheme allocations (BE/RE) inside `Govt_Schemes_Hub/data/modules/`, add all newly announced Budget 2027-28 schemes, run validation, rebuild both the app data bundle and structured PDF, and push to `McEntity007/govscheme`.
 
-## Method 2: Edit or Add via the Interactive App
+## Method 2: Backup & Restore Personal Study Progress
 
-1. Open `index.html` in your browser.
-2. Go to **Database Manager**.
-3. Either add a scheme via the form, OR paste/upload a JSON array of new/updated scheme objects (matched automatically by `id`).
-4. Click **Export Merged `schemes_db.json`** (and **Backup Study Progress** to save your notes/bookmarks/confidence ratings).
+Your mastered tags, confidence stars, bookmarks, and personal Mains notes are stored privately in your browser (`localStorage`). To move them between laptop and phone:
+1. Open **Budget & Backup** in the sidebar/menu.
+2. Click **Backup Progress (`.json`)** to save your progress file, or restore it anytime on another device.
 
 ## Method 3: Rebuild Manually from PowerShell
 

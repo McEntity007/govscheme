@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "databaseVersion": "2026.12.28-v2",
-  "title": "Government of India Schemes — Exam Master Database",
+  "databaseVersion": "2026.12.28-v4",
+  "title": "GoI Policy Atlas — UPSC CSE Schemes & Governance Master Database",
   "lastUpdated": "2026-12-28",
   "baselineCutoffNote": "Built using myScheme.gov.in (Last Updated On: 18/09/2026 | v-3.1.27) as the catalog reference, supplemented with all major Cabinet approvals, Budget 2026-27 announcements, PFRDA/Ministry updates through 26 Dec 2026, missing national flagships (AB PM-JAY, UPS, PM Internship, PM E-DRIVE, Lakhpati Didi), and the NABARD Grade A 2026 priority list.",
   "mySchemeReference": {
@@ -110,6 +110,11 @@
     "fc16Cycle": "FY 2026-27 to FY 2030-31 (₹4,35,236 crore recommended for Rural Local Bodies / PRIs)"
   },
   "changeLog": [
+    {
+      "version": "2026.12.28-v4",
+      "date": "2026-12-28",
+      "summary": "Re-architected as GoI Policy Atlas for UPSC CSE aspirants (Prelims + Mains GS-I/II/III & Essay). Enriched all 112 schemes with UPSC GS Papers, Constitutional/DPSP Article linkages, 8 National Policy Pillars, CSS vs CS Prelims Trap notes, 10/15-mark Mains Practice Questions, and Way Forward hooks. Added dedicated UPSC Policy Atlas view, Statement-Based Prelims Trap Quiz, and Mains Answer-Writing Studio inside every dossier (NABARD/RBI kept cleanly as optional overlap filter)."
+    },
     {
       "version": "2026.12.28-v2",
       "date": "2026-12-28",

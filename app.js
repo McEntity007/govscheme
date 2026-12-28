@@ -16,11 +16,11 @@
     search: "",
     filters: {
       tier: "all", status: "all", ministry: "all", category: "all",
-      schemeType: "all", delta: "all", prep: "all", sort: "score-desc", layout: "grid"
+      schemeType: "all", gs: "all", pillar: "all", delta: "all", prep: "all", sort: "score-desc", layout: "grid"
     },
     compareIds: ["pm-kisan", "pm-ddky", "vb-g-ram-g"],
     quiz: {
-      mode: "flashcard", tierFilter: "all", deck: [], index: 0, flipped: false,
+      mode: "trap", tierFilter: "all", deck: [], index: 0, flipped: false,
       qIndex: 0, qScore: 0, qAnswered: false, qList: []
     },
     activeSchemeId: null
@@ -131,6 +131,12 @@
     return 0;
   }
 
+  function gsBadgeClass(gs) {
+    if (gs === "GS-I") return "badge-gs1";
+    if (gs === "GS-II") return "badge-gs2";
+    return "badge-gs3";
+  }
+
   function getFilteredSchemes() {
     const q = state.search.trim().toLowerCase();
     const f = state.filters;
@@ -140,6 +146,12 @@
       if (f.ministry !== "all" && s.ministry !== f.ministry) return false;
       if (f.category !== "all" && s.category !== f.category) return false;
       if (f.schemeType !== "all" && s.schemeType !== f.schemeType) return false;
+      const lens = s.upscLens || {};
+      if (f.gs !== "all") {
+        const gsList = (lens.gsPapers || []).join(" ");
+        if (!new RegExp("\\b" + f.gs + "\\b").test(gsList) && lens.primaryGs !== f.gs) return false;
+      }
+      if (f.pillar !== "all" && lens.policyPillar !== f.pillar) return false;
       const p = getProg(s.id);
       if (f.prep === "bookmarked" && !p.bookmarked) return false;
       if (f.prep !== "all" && f.prep !== "bookmarked" && p.status !== f.prep) return false;
@@ -152,7 +164,8 @@
           s.name, s.acronym, s.formerName, s.ministry, s.implementingAgency, s.category,
           s.purpose, (s.secondaryTags || []).join(" "), (s.keyFeatures || []).join(" "),
           s.eligibility, (s.budget && s.budget.fy2026_27), (s.budget && s.budget.totalOutlay),
-          (s.examPerspective && (s.examPerspective.highYieldFacts || []).join(" ")), s.latestMilestone
+          (s.examPerspective && (s.examPerspective.highYieldFacts || []).join(" ")), s.latestMilestone,
+          lens.policyPillar, lens.dpspArticles, (lens.gsPapers || []).join(" "), lens.mainsPrompt
         ].join(" ").toLowerCase();
         if (!hay.includes(q)) return false;
       }
@@ -172,7 +185,7 @@
   function activeFilterCount() {
     const f = state.filters;
     let c = 0;
-    ["tier","status","ministry","category","schemeType","delta","prep"].forEach(k => { if (f[k] !== "all") c++; });
+    ["tier","status","ministry","category","schemeType","gs","pillar","delta","prep"].forEach(k => { if (f[k] !== "all") c++; });
     if (state.search.trim()) c++;
     return c;
   }
@@ -241,14 +254,14 @@
     document.getElementById("view-overview").innerHTML = `
       <div class="hero-banner">
         <div>
-          <div class="hero-eyebrow"><span class="hero-dot"></span> myScheme Ref 18/09/2026 · Updated ${esc((BASE_DB.meta && BASE_DB.meta.lastUpdated) || "2026-12-28")}</div>
-          <h2>Master India's ${all.length} High-Yield Schemes</h2>
-          <p>Every card, metric, and chart bar below is interactive. Click any KPI or bar to drill straight into filtered schemes, cycle prep statuses right on cards, or jump into a 10-question quiz.</p>
+          <div class="hero-eyebrow"><span class="hero-dot"></span> UPSC CSE Public Policy Atlas · Updated ${esc((BASE_DB.meta && BASE_DB.meta.lastUpdated) || "2026-12-28")} (myScheme Ref 18/09/2026)</div>
+          <h2>See the Complete Picture of Indian Governance</h2>
+          <p>${all.length} verified Union schemes mapped across <strong>GS Papers I–III</strong>, <strong>Constitutional &amp; DPSP Articles</strong>, and <strong>8 National Policy Pillars</strong> — built for analytical Mains answers, statement-based Prelims traps, and allied exams (NABARD / RBI).</p>
           <div class="hero-actions">
-            <button class="btn btn-accent" onclick="window._app.go('explorer',{tier:'1'})">Explore Tier 1 Critical (${t1})</button>
-            <button class="btn btn-emerald" onclick="window._app.startQuickQuiz('quiz')">▶ Start Speed Quiz</button>
-            <button class="btn btn-ghost-light" onclick="window._app.startQuickQuiz('flashcard')">Flip Flashcards</button>
-            <button class="btn btn-ghost-light" onclick="window._app.go('radar')">Post-18 Sep Radar (${deltaCount})</button>
+            <button class="btn btn-accent" onclick="window._app.go('atlas')">Open UPSC Policy Atlas</button>
+            <button class="btn btn-emerald" onclick="window._app.startQuickQuiz('trap')">▶ Prelims Trap Quiz</button>
+            <button class="btn btn-ghost-light" onclick="window._app.startQuickQuiz('flashcard')">3D Flashcards</button>
+            <button class="btn btn-ghost-light" onclick="window._app.go('explorer',{tier:'1'})">Tier 1 Flagships (${t1})</button>
           </div>
         </div>
         <div class="ring-card" onclick="window._app.go('explorer',{prep:'Mastered'})" title="Click to view mastered schemes">
@@ -269,28 +282,28 @@
 
       <div class="kpi-grid">
         <div class="kpi-card interactive" onclick="window._app.go('explorer',{tier:'all'})">
-          <div class="kpi-label">Exam-Priority Schemes</div>
+          <div class="kpi-label">Union Schemes</div>
           <div class="kpi-value">${all.length}</div>
-          <div class="kpi-sub">${nabardCount} from NABARD Grade A core</div>
-          <div class="kpi-cta">Browse all ${all.length} →</div>
+          <div class="kpi-sub">8 Policy Pillars · 3 GS Papers</div>
+          <div class="kpi-cta">Explore all ${all.length} →</div>
         </div>
         <div class="kpi-card crimson interactive" onclick="window._app.go('explorer',{tier:'1'})">
-          <div class="kpi-label">Tier 1 · Critical</div>
+          <div class="kpi-label">Tier 1 · Flagships</div>
           <div class="kpi-value">${t1}</div>
-          <div class="kpi-sub">Highest budget &amp; reform weight</div>
+          <div class="kpi-sub">Highest policy &amp; statutory weight</div>
           <div class="kpi-cta">Filter Tier 1 →</div>
         </div>
         <div class="kpi-card saffron interactive" onclick="window._app.go('radar')">
-          <div class="kpi-label">Post-myScheme Delta</div>
+          <div class="kpi-label">Post-myScheme Updates</div>
           <div class="kpi-value">${deltaCount}</div>
-          <div class="kpi-sub">Launched/updated after 18 Sep 2026</div>
-          <div class="kpi-cta">Open Update Radar →</div>
+          <div class="kpi-sub">New / updated after 18 Sep 2026</div>
+          <div class="kpi-cta">Open Updates Radar →</div>
         </div>
-        <div class="kpi-card indigo interactive" onclick="window._app.go('explorer',{delta:'missing'})">
-          <div class="kpi-label">Missing on myScheme</div>
-          <div class="kpi-value">${missingCount}</div>
-          <div class="kpi-sub">AB PM-JAY, UPS, PMIS, etc.</div>
-          <div class="kpi-cta">Inspect Missing 5 →</div>
+        <div class="kpi-card indigo interactive" onclick="window._app.go('atlas')">
+          <div class="kpi-label">Constitutional Map</div>
+          <div class="kpi-value">DPSP</div>
+          <div class="kpi-sub">Art. 21, 21A, 38–48A, 243G links</div>
+          <div class="kpi-cta">Open Policy Atlas →</div>
         </div>
         <div class="kpi-card emerald interactive" onclick="window._app.go('explorer',{prep:'bookmarked'})">
           <div class="kpi-label">Bookmarked Focus</div>
@@ -301,24 +314,25 @@
       </div>
 
       <div style="display:flex;align-items:center;justify-content:space-between;margin:6px 0 10px;flex-wrap:wrap;gap:8px;">
-        <h3 style="margin:0;font-size:15px;color:var(--navy);">🎯 Recommended Next Study Queue (Top Unmastered Tier 1)</h3>
-        <button class="btn btn-sm" onclick="window._app.setCompare(['vb-g-ram-g','pmvbry','pm-internship']);window._app.go('compare')">Compare Reforms Trio →</button>
+        <h3 style="margin:0;font-size:15px;color:var(--navy);">Recommended Study Queue (Next Unmastered Flagships)</h3>
+        <button class="btn btn-sm" onclick="window._app.setCompare(['vb-g-ram-g','pmvbry','pm-internship']);window._app.go('compare')">Compare Labour &amp; Jobs Trio →</button>
       </div>
       <div class="spotlight-grid">
         ${fallbackSpot.map(s => {
           const p = getProg(s.id);
+          const lens = s.upscLens || {};
           return `<div class="spot-card" onclick="window._app.openDrawer('${esc(s.id)}')">
-            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+            <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
               <span class="badge badge-t1">T1 · ${s.significanceScore}</span>
+              ${lens.primaryGs ? `<span class="badge ${gsBadgeClass(lens.primaryGs)}">${esc(lens.primaryGs)}</span>` : ""}
               <span class="badge ${statusClass(s.status)}">${esc(s.status)}</span>
-              ${s.mySchemeStatus === "Missing on myScheme" ? '<span class="badge badge-missing">MISSING</span>' : ""}
             </div>
             <h4>${esc(s.acronym)} — ${esc(s.name)}</h4>
             <p>${esc(s.purpose)}</p>
-            <div style="font-size:11.5px;color:var(--saffron);font-weight:700;">FY26-27: ${esc(s.budget.fy2026_27.split("(")[0].trim())}</div>
+            <div style="font-size:11px;color:var(--indigo);font-weight:700;">${esc(lens.dpspArticles ? lens.dpspArticles.split(",")[0] : "")} · FY26-27: ${esc(s.budget.fy2026_27.split("(")[0].trim())}</div>
             <div class="spot-actions">
               <button class="status-cycle-btn ${cycleBtnClass(p.status)}" onclick="event.stopPropagation();window._app.markMastered('${esc(s.id)}')">${p.status === 'Mastered' ? '✓ Mastered' : 'Mark Mastered ✓'}</button>
-              <span style="font-size:11.5px;font-weight:700;color:var(--navy);">Open Dossier →</span>
+              <span style="font-size:11.5px;font-weight:700;color:var(--navy);">Study Dossier →</span>
             </div>
           </div>`;
         }).join("")}
@@ -353,12 +367,110 @@
     `;
   }
 
+  // NEW: UPSC POLICY ATLAS VIEW (GS Papers, 8 Policy Pillars, DPSP Articles, CS vs CSS)
+  function renderAtlas() {
+    const all = state.schemes;
+    const gsCount = (g) => all.filter(s => ((s.upscLens && s.upscLens.gsPapers) || []).join(" ").match(new RegExp("\\b" + g + "\\b")) || (s.upscLens && s.upscLens.primaryGs === g)).length;
+    const pillarMeta = [
+      { name: "Rural Economy & Agrarian Transformation", desc: "From input support & credit to irrigation, crop risk, AgriStack DPI, FPOs & decentralized grain storage." },
+      { name: "Welfare, Poverty, Water & Food Security", desc: "Rights-based safety nets: VB–G RAM G, PMGKAY food security, PMAY housing, JJM 2.0 tap water & sanitation." },
+      { name: "Human Capital (Health, Education & Skills)", desc: "Demographic dividend stack: AB PM-JAY, POSHAN 2.0, Samagra Shiksha, PM-SETU, PMVBRY & Biopharma SHAKTI." },
+      { name: "Financial Inclusion, Credit & Social Security", desc: "JAM Trinity to pensions: PMJDY, PMMY Tarun Plus, UPS, NPS Swasthya, Jan Suraksha & EPF 2026 reforms." },
+      { name: "Energy Transition & Climate Resilience", desc: "Net-Zero 2070 architecture: GEC-III, VGF Storage, PM Surya Ghar, PM-KUSUM, Green Hydrogen, NCBS & PM E-DRIVE." },
+      { name: "Infrastructure, Logistics & Regional Dev", desc: "Connectivity & cooperative federalism: Sagarmala 2.0, CMPS, Modified UDAN, PMGSY-IV, PM-DevINE 2.0 & SVAMITVA." },
+      { name: "Industrial Policy, MSMEs & Deep Tech", desc: "Atmanirbhar manufacturing & sovereignty: BHAVYA, SME Growth Fund, ISM 2.0, ECMS ₹40k cr, IndiaAI, Quantum & VISTAR." },
+      { name: "Inclusive Governance, Tribal & Gender Justice", desc: "Last-mile constitutional equity: DAJGUA, PM-JANMAN, PM VGSY Panchayats, Mission Shakti, PM-AJAY, SMILE & EMRS." }
+    ];
+    const dpspIndex = [
+      { art: "Art. 21 & 21A", label: "Right to Life, Shelter, Clean Water, Education", q: "Art. 21" },
+      { art: "Art. 15 & 17", label: "Women/Children & Abolition of Untouchability", q: "Art. 15" },
+      { art: "Art. 38 & 39", label: "Social Order, Livelihood & Reducing Inequality", q: "Art. 38" },
+      { art: "Art. 40 & 243G", label: "Panchayati Raj & Grassroots Devolution", q: "243G" },
+      { art: "Art. 41", label: "Right to Work, Old Age & Disability Aid", q: "Art. 41" },
+      { art: "Art. 43 & 43B", label: "Living Wage, Artisans & Cooperative Societies", q: "Art. 43" },
+      { art: "Art. 46 & 275(1)", label: "SC/ST Welfare, EMRS & Tribal Grants", q: "Art. 46" },
+      { art: "Art. 47", label: "Nutrition, Public Health & Food Security", q: "Art. 47" },
+      { art: "Art. 48", label: "Agriculture, Dairy & Animal Husbandry", q: "Art. 48 (" },
+      { art: "Art. 48A & 51A(g)", label: "Environment, Clean Energy & Climate", q: "Art. 48A" },
+      { art: "Art. 49 & 51A(h)", label: "Heritage Conservation & Scientific Temper", q: "Art. 49" }
+    ];
+
+    document.getElementById("view-atlas").innerHTML = `
+      <div class="page-header">
+        <div>
+          <h2>UPSC Policy Atlas — Complete Picture of Indian Governance</h2>
+          <p>Connect individual schemes to <strong>Mains GS Papers</strong>, <strong>8 National Policy Pillars</strong>, and <strong>Constitutional / DPSP mandates</strong> instead of memorizing isolated lists.</p>
+        </div>
+        <button class="btn btn-accent" onclick="window._app.startQuickQuiz('trap')">Practice Prelims Trap Quiz →</button>
+      </div>
+
+      <div class="gs-grid">
+        <div class="gs-card gs1" onclick="window._app.go('explorer',{gs:'GS-I'})">
+          <div class="gs-kicker">UPSC Mains · General Studies I</div>
+          <h3>Indian Society &amp; Diversity</h3>
+          <p>Women empowerment, SHGs, tribal identity, senior care, vulnerable sections, social equity &amp; cultural heritage policies.</p>
+          <div class="gs-foot"><span>${gsCount("GS-I")} linked schemes</span><span style="color:#6d28d9;">Explore GS-I →</span></div>
+        </div>
+        <div class="gs-card gs2" onclick="window._app.go('explorer',{gs:'GS-II'})">
+          <div class="gs-kicker">UPSC Mains · General Studies II</div>
+          <h3>Governance, Welfare &amp; Justice</h3>
+          <p>Welfare schemes for vulnerable sections, Health, Education, Human Resources, PRIs (73rd Amend.), cooperative federalism &amp; DPSPs.</p>
+          <div class="gs-foot"><span>${gsCount("GS-II")} linked schemes</span><span style="color:#1d4ed8;">Explore GS-II →</span></div>
+        </div>
+        <div class="gs-card gs3" onclick="window._app.go('explorer',{gs:'GS-III'})">
+          <div class="gs-kicker">UPSC Mains · General Studies III</div>
+          <h3>Economy, Agri, Infra, S&amp;T &amp; Env</h3>
+          <p>Inclusive growth, farm subsidies/storage, employment, manufacturing, energy transition, semiconductors, AI &amp; climate adaptation.</p>
+          <div class="gs-foot"><span>${gsCount("GS-III")} linked schemes</span><span style="color:#0f7655;">Explore GS-III →</span></div>
+        </div>
+      </div>
+
+      <h3 style="margin:6px 0 10px;color:var(--navy);font-size:15.5px;">8 National Policy Pillars (Holistic Governance View)</h3>
+      <div class="pillar-grid">
+        ${pillarMeta.map(pm => {
+          const list = all.filter(s => s.upscLens && s.upscLens.policyPillar === pm.name);
+          return `<div class="pillar-card" onclick="window._app.go('explorer',{pillar:'${esc(pm.name)}'})">
+            <div class="pillar-head"><h4>${esc(pm.name)}</h4><span class="pillar-count">${list.length}</span></div>
+            <p class="pillar-desc">${esc(pm.desc)}</p>
+            <div class="pillar-tags">${list.slice(0, 5).map(s => `<span class="pillar-chip">${esc(s.acronym)}</span>`).join("")}${list.length > 5 ? `<span class="pillar-chip">+${list.length - 5} more</span>` : ""}</div>
+          </div>`;
+        }).join("")}
+      </div>
+
+      <div class="panel" style="margin-bottom:16px;">
+        <h3>Constitutional &amp; DPSP Linkage Index <span class="muted">Click any Article to filter matching policies</span></h3>
+        <div class="dpsp-grid">
+          ${dpspIndex.map(d => {
+            const cnt = all.filter(s => s.upscLens && (s.upscLens.dpspArticles || "").includes(d.q)).length;
+            return `<div class="dpsp-tile" onclick="window._app.searchTerm('${esc(d.q)}')">
+              <strong>${esc(d.art)} <span style="float:right;color:var(--saffron);">${cnt}</span></strong>
+              <span>${esc(d.label)}</span>
+            </div>`;
+          }).join("")}
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Prelims Architecture Cheat-Sheet: CS vs. CSS vs. Statutory <span class="muted">Top recurring MCQ trap</span></h3>
+        <div class="cs-css-grid">
+          <div class="budget-tile"><div class="lbl" style="color:var(--indigo);">Central Sector Scheme (CS)</div>
+            <div class="val" style="font-weight:500;font-size:12.5px;margin-top:4px;"><strong>100% funded by the Union</strong> and implemented by Central agencies/ministries directly (mostly Union List subjects).<br/><em>Examples:</em> PM-KISAN, PM Surya Ghar, PM Vishwakarma, PMVBRY, GEC-III.</div>
+          </div>
+          <div class="budget-tile"><div class="lbl" style="color:var(--emerald);">Centrally Sponsored Scheme (CSS)</div>
+            <div class="val" style="font-weight:500;font-size:12.5px;margin-top:4px;"><strong>Shared funding (60:40 general · 90:10 NE/Hilly · 100% UTs w/o leg.)</strong> implemented by State Governments (mostly State List subjects).<br/><em>Examples:</em> AB PM-JAY, PMAY-G, JJM 2.0, Samagra Shiksha, PM-SETU.</div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
   // 2. EXPLORER VIEW
   function renderExplorer() {
     const ministries = Array.from(new Set(state.schemes.map(s => s.ministry))).sort();
     const categories = Array.from(new Set(state.schemes.map(s => s.category))).sort();
     const statuses = Array.from(new Set(state.schemes.map(s => s.status))).sort();
     const types = Array.from(new Set(state.schemes.map(s => s.schemeType))).sort();
+    const pillars = Array.from(new Set(state.schemes.map(s => (s.upscLens && s.upscLens.policyPillar) || "").filter(Boolean))).sort();
     const f = state.filters;
     const filtered = getFilteredSchemes();
     const afc = activeFilterCount();
@@ -368,14 +480,15 @@
       : f.layout === "table"
         ? `<div class="table-wrap"><table>
             <thead><tr>
-              <th>#</th><th>Scheme / Acronym</th><th>Tier</th><th>Ministry</th><th>Status</th><th>FY 2026-27 / Total Outlay</th><th>Updated</th><th>Prep (Click)</th>
+              <th>#</th><th>Scheme / Acronym</th><th>GS &amp; Tier</th><th>Ministry</th><th>Status</th><th>FY 2026-27 / Total Outlay</th><th>Updated</th><th>Prep</th>
             </tr></thead>
             <tbody>${filtered.map((s, idx) => {
               const p = getProg(s.id);
+              const lens = s.upscLens || {};
               return `<tr class="clickable" onclick="window._app.openDrawer('${esc(s.id)}')">
                 <td><strong>${idx + 1}</strong></td>
                 <td><strong>${esc(s.name)}</strong><div style="font-size:11px;color:var(--saffron);font-weight:700;">${esc(s.acronym)} ${s.postMySchemeDelta ? '<span class="badge badge-delta">POST-18 SEP</span>' : ''} ${s.mySchemeStatus === 'Missing on myScheme' ? '<span class="badge badge-missing">MISSING</span>' : ''}</div></td>
-                <td><span class="badge badge-t${s.tier}">T${s.tier} · ${s.significanceScore}</span></td>
+                <td style="white-space:nowrap;">${lens.primaryGs ? `<span class="badge ${gsBadgeClass(lens.primaryGs)}">${esc(lens.primaryGs)}</span> ` : ""}<span class="badge badge-t${s.tier}">T${s.tier}·${s.significanceScore}</span></td>
                 <td style="font-size:12px;">${esc(s.ministry.replace(/^Ministry of /, "Min. of "))}</td>
                 <td><span class="badge ${statusClass(s.status)}">${esc(s.status)}</span></td>
                 <td style="font-size:11.5px;max-width:220px;"><strong>${esc(s.budget.fy2026_27)}</strong><div style="color:var(--text-faint);">${esc(s.budget.totalOutlay)}</div></td>
@@ -385,26 +498,28 @@
             }).join("")}</tbody></table></div>`
         : `<div class="scheme-grid">${filtered.map(s => {
             const p = getProg(s.id);
+            const lens = s.upscLens || {};
             return `<article class="scheme-card tier-${s.tier} ${p.status === 'Mastered' ? 'mastered-card' : ''}" onclick="window._app.openDrawer('${esc(s.id)}')">
               <div class="card-top">
                 <span class="badge badge-t${s.tier}">T${s.tier}</span>
+                ${lens.primaryGs ? `<span class="badge ${gsBadgeClass(lens.primaryGs)}">${esc(lens.primaryGs)}</span>` : ""}
                 <span class="badge ${statusClass(s.status)}">${esc(s.status)}</span>
                 ${s.postMySchemeDelta ? `<span class="badge badge-delta">NEW/UPD</span>` : ""}
-                ${s.mySchemeStatus === "Missing on myScheme" ? `<span class="badge badge-missing">MISSING</span>` : ""}
                 <span class="score-pill">${s.significanceScore}/100</span>
               </div>
               <h3 class="scheme-title">${esc(s.name)}</h3>
               <div class="scheme-acronym">${esc(s.acronym)}${s.formerName ? ` · <span style="color:var(--text-faint);font-weight:500;">ex: ${esc(s.formerName)}</span>` : ""}</div>
+              <div class="card-pillar">${esc(lens.policyPillar || s.category)}</div>
               <div class="scheme-ministry">${esc(s.ministry)}</div>
               <p class="scheme-purpose">${esc(s.purpose)}</p>
               <div class="card-meta-box">
-                <div><div class="card-meta-label">FY 2026-27 / Outlay</div><div class="card-meta-val" title="${esc(s.budget.totalOutlay)}">${esc(s.budget.fy2026_27.split("(")[0].trim())}</div></div>
-                <div><div class="card-meta-label">Latest Update</div><div class="card-meta-val">${esc(s.lastMajorUpdate)} · ${esc(s.launchDate.slice(0,4))}</div></div>
+                <div><div class="card-meta-label">FY 2026–27 (BE)</div><div class="card-meta-val" title="${esc(s.budget.totalOutlay)}">${esc(s.budget.fy2026_27.split("(")[0].trim())}</div></div>
+                <div><div class="card-meta-label">DPSP / Update</div><div class="card-meta-val">${esc((lens.dpspArticles || "").split(",")[0] || s.lastMajorUpdate)}</div></div>
               </div>
               <div class="card-footer">
-                <button class="status-cycle-btn ${cycleBtnClass(p.status)}" title="Click to cycle: Not Started → In Progress → Revised → Mastered" onclick="event.stopPropagation();window._app.cycleStatus('${esc(s.id)}')">● ${esc(p.status)}${p.confidence ? ` · ${"★".repeat(p.confidence)}` : ""}</button>
+                <button class="status-cycle-btn ${cycleBtnClass(p.status)}" title="Click to cycle mastery" onclick="event.stopPropagation();window._app.cycleStatus('${esc(s.id)}')">● ${esc(p.status)}${p.confidence ? ` · ${"★".repeat(p.confidence)}` : ""}</button>
                 <div style="display:flex;align-items:center;gap:4px;">
-                  ${s.inNabard75 ? `<span class="badge badge-t3" style="font-size:9.5px;">NABARD</span>` : ""}
+                  ${s.mySchemeStatus === "Missing on myScheme" ? `<span class="badge badge-missing" style="font-size:9px;">MISSING</span>` : ""}
                   <button class="icon-btn ${p.bookmarked ? "bookmarked" : ""}" title="Toggle bookmark" onclick="event.stopPropagation();window._app.toggleBookmark('${esc(s.id)}')">
                     ${p.bookmarked ? "★" : "☆"}
                   </button>
@@ -427,6 +542,16 @@
 
       <div class="filter-bar">
         <div class="filter-grid">
+          <div class="filter-field"><label>UPSC GS Paper</label><select data-f="gs">
+            <option value="all">All GS Papers</option>
+            <option value="GS-I" ${f.gs==="GS-I"?"selected":""}>GS-I (Society)</option>
+            <option value="GS-II" ${f.gs==="GS-II"?"selected":""}>GS-II (Governance &amp; Welfare)</option>
+            <option value="GS-III" ${f.gs==="GS-III"?"selected":""}>GS-III (Econ, Agri, Env, S&amp;T)</option>
+          </select></div>
+          <div class="filter-field"><label>Policy Pillar</label><select data-f="pillar">
+            <option value="all">All 8 Pillars</option>
+            ${pillars.map(pl => `<option value="${esc(pl)}" ${f.pillar===pl?"selected":""}>${esc(pl)}</option>`).join("")}
+          </select></div>
           <div class="filter-field"><label>Importance Tier</label><select data-f="tier">
             <option value="all">All Tiers</option>
             <option value="1" ${f.tier==="1"?"selected":""}>Tier 1 · Critical (90–100)</option>
@@ -464,7 +589,7 @@
           <button class="chip delta ${f.delta==="post"?"active":""}" onclick="window._app.setDelta('post')">★ Post-18 Sep 2026 Delta</button>
           <button class="chip ${f.delta==="missing"?"active":""}" onclick="window._app.setDelta('missing')">Missing on myScheme</button>
           <button class="chip ${f.delta==="budget26"?"active":""}" onclick="window._app.setDelta('budget26')">Budget 2026–27 Highlight</button>
-          <button class="chip ${f.delta==="nabard"?"active":""}" onclick="window._app.setDelta('nabard')">NABARD Core</button>
+          <button class="chip ${f.delta==="nabard"?"active":""}" onclick="window._app.setDelta('nabard')">NABARD / Regulatory Overlap</button>
         </div>
       </div>
 
@@ -598,8 +723,12 @@
     const sel = state.compareIds.map(id => state.schemes.find(s => s.id === id)).filter(Boolean);
     const fields = [
       ["Significance Tier & Score", s => `T${s.tier} · ${s.significanceScore}/100`],
+      ["UPSC GS Papers", s => ((s.upscLens && s.upscLens.gsPapers) || []).join(" · ") || "—"],
+      ["Policy Pillar", s => (s.upscLens && s.upscLens.policyPillar) || s.category],
+      ["Constitutional / DPSP Link", s => (s.upscLens && s.upscLens.dpspArticles) || "—"],
       ["Status", s => s.status],
       ["Scheme Type", s => s.schemeType],
+      ["Prelims Architecture Trap", s => (s.upscLens && s.upscLens.fundingTrapNote) || s.schemeType],
       ["Nodal Ministry", s => s.ministry],
       ["Launch / Latest Update", s => `${s.launchDate} → ${s.lastMajorUpdate}`],
       ["Horizon", s => s.horizon],
@@ -680,15 +809,85 @@
     state.quiz.qIndex = 0; state.quiz.qScore = 0; state.quiz.qAnswered = false;
   }
 
+  // Authentic UPSC Statement-Based Prelims Trap Generator (100% verified real facts, zero invented numbers!)
+  function buildTrapList() {
+    const tf = state.quiz.tierFilter;
+    let pool = state.schemes.filter(s => tf === "all" ? true : tf === "bm" ? getProg(s.id).bookmarked : tf === "post" ? s.postMySchemeDelta : String(s.tier) === tf);
+    if (pool.length < 4) pool = state.schemes;
+    const picked = pool.slice().sort(() => Math.random() - 0.5).slice(0, Math.min(10, pool.length));
+    const patterns = [
+      [true, false], [false, true], [true, true], [false, false],
+      [true, true], [false, true], [true, false], [false, true],
+      [true, true], [false, false]
+    ].sort(() => Math.random() - 0.5);
+    state.quiz.qList = picked.map((s, idx) => {
+      const otherMin = state.schemes.find(x => x.ministry !== s.ministry && x.category === s.category) || state.schemes.find(x => x.ministry !== s.ministry);
+      const isCs = s.schemeType === "Central Sector Scheme";
+      const isCss = s.schemeType === "Centrally Sponsored Scheme";
+      const [s1True, s2True] = patterns[idx % patterns.length];
+
+      // Statement 1: Ministry trap
+      const s1Text = s1True
+        ? `It is implemented under the nodal administration of the ${s.ministry}.`
+        : `It is implemented under the nodal administration of the ${otherMin.ministry}.`;
+
+      // Statement 2: CS vs CSS architecture trap (or Status trap for non-CS/CSS)
+      let s2Text = "";
+      let s2Explain = "";
+      if (isCs || isCss) {
+        if (s2True) {
+          s2Text = `It is classified as a ${s.schemeType}.`;
+          s2Explain = `True — ${s.acronym} is a ${s.schemeType}.`;
+        } else {
+          const fakeType = isCs ? "Centrally Sponsored Scheme" : "Central Sector Scheme";
+          s2Text = `It is classified as a ${fakeType}.`;
+          s2Explain = `False — it is actually a ${s.schemeType}, NOT a ${fakeType}.`;
+        }
+      } else {
+        if (s2True) {
+          s2Text = `Its current verified status in the atlas is "${s.status}".`;
+          s2Explain = `True — status is "${s.status}".`;
+        } else {
+          if (s.status === "Concluded / Pilot Ended") {
+            s2Text = `It is currently a newly launched multi-year flagship with fresh FY 2026–27 allocations.`;
+          } else {
+            s2Text = `The initiative has been concluded with no active phase ongoing.`;
+          }
+          s2Explain = `False — its actual status is "${s.status}".`;
+        }
+      }
+
+      const answer = (s1True && s2True) ? "Both 1 and 2"
+        : (s1True && !s2True) ? "1 only"
+        : (!s1True && s2True) ? "2 only"
+        : "Neither 1 nor 2";
+
+      return {
+        scheme: s,
+        isTrap: true,
+        prompt: `Consider the following statements regarding "${s.name}" (${s.acronym}):`,
+        statements: [s1Text, s2Text],
+        options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+        answer,
+        explain: `Statement 1: ${s1True ? "Correct" : "Incorrect"} (Nodal Ministry: ${s.ministry}). Statement 2: ${s2Explain} Purpose: ${s.purpose}`
+      };
+    });
+    state.quiz.qIndex = 0; state.quiz.qScore = 0; state.quiz.qAnswered = false;
+  }
+
   function renderQuiz() {
     if (!state.quiz.deck.length) buildDeck();
-    if (!state.quiz.qList.length) buildQuizList();
+    if (!state.quiz.qList.length) {
+      if (state.quiz.mode === "trap") buildTrapList();
+      else buildQuizList();
+    }
     const qz = state.quiz;
 
     let body = "";
     if (qz.mode === "flashcard") {
       const card = qz.deck[qz.index % qz.deck.length];
       const cp = getProg(card.id);
+      const lens = card.upscLens || {};
       const pctDone = Math.round(((qz.index + 1) / qz.deck.length) * 100);
       body = `
         <div class="fc-progress-row">
@@ -701,20 +900,19 @@
             <div class="fc-face fc-front tier-${card.tier}">
               <div class="flashcard-front-meta">
                 <span class="badge badge-t${card.tier}">${tierLabel(card.tier)} · ${card.significanceScore}</span>
+                ${lens.primaryGs ? `<span class="badge ${gsBadgeClass(lens.primaryGs)}">${esc(lens.primaryGs)}</span>` : ''}
                 <span class="badge ${statusClass(card.status)}">${esc(card.status)}</span>
                 ${card.postMySchemeDelta ? '<span class="badge badge-delta">POST-18 SEP</span>' : ''}
-                ${card.mySchemeStatus === 'Missing on myScheme' ? '<span class="badge badge-missing">MISSING</span>' : ''}
                 <span class="badge badge-t4">${esc(cp.status)}</span>
               </div>
               <h3 class="flashcard-title">${esc(card.name)}</h3>
               <div class="fc-acr-pill">${esc(card.acronym)}</div>
-              <p style="margin:0 0 8px;color:var(--text-muted);font-size:12.5px;font-weight:600;">Try to recall before flipping:</p>
+              <p style="margin:0 0 8px;color:var(--text-muted);font-size:12.5px;font-weight:600;">Active Recall Checklist (Prelims + Mains):</p>
               <div class="fc-prompts">
-                <span class="fc-prompt-pill">Nodal Ministry</span>
-                <span class="fc-prompt-pill">FY 2026–27 / Outlay</span>
-                <span class="fc-prompt-pill">Eligibility &amp; Caps</span>
-                <span class="fc-prompt-pill">2 High-Yield Facts</span>
-                <span class="fc-prompt-pill">Key Implication</span>
+                <span class="fc-prompt-pill">GS Paper &amp; DPSP</span>
+                <span class="fc-prompt-pill">CS vs CSS &amp; Ministry</span>
+                <span class="fc-prompt-pill">Outlay &amp; Eligibility</span>
+                <span class="fc-prompt-pill">2 Challenges / Way Forward</span>
               </div>
               <div class="fc-flip-cta">
                 <span>Tap card anywhere to reveal answer</span>
@@ -727,17 +925,18 @@
                 <span style="color:var(--navy);font-size:11.5px;">${esc(card.ministry)}</span>
                 <span style="margin-left:auto;color:var(--saffron);font-size:11.5px;">${esc(card.acronym)}</span>
               </div>
+              <div style="font-size:11.5px;color:var(--indigo);font-weight:700;">${esc((lens.gsPapers || []).join(" · "))} &nbsp;|&nbsp; ${esc(lens.dpspArticles || "")}</div>
               <p style="margin:0;font-size:13.5px;line-height:1.45;"><strong>Purpose:</strong> ${esc(card.purpose)}</p>
               <div class="fc-back-grid">
                 <div class="fc-tile"><div class="lbl">FY 2026–27 (BE) &amp; Outlay</div><strong>${esc(card.budget.fy2026_27)}</strong><div style="font-size:11.5px;color:var(--text-muted);margin-top:2px;">${esc(card.budget.totalOutlay)}</div></div>
-                <div class="fc-tile"><div class="lbl">Funding &amp; Eligibility</div><strong>${esc(card.budget.fundingPattern)}</strong><div style="font-size:11.5px;color:var(--text-muted);margin-top:2px;">${esc(card.eligibility)}</div></div>
+                <div class="fc-tile"><div class="lbl">Type &amp; Eligibility</div><strong>${esc(card.schemeType)}</strong><div style="font-size:11.5px;color:var(--text-muted);margin-top:2px;">${esc(card.eligibility)}</div></div>
               </div>
               <div class="fc-facts-box">
-                <div style="font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:var(--navy);">High-Yield Exam Facts</div>
+                <div style="font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:var(--navy);">High-Yield Facts</div>
                 <ul>${(card.examPerspective.highYieldFacts || []).map(h => `<li>${esc(h)}</li>`).join("")}</ul>
               </div>
               <div class="fc-flip-cta" style="padding-top:10px;border-top-style:solid;">
-                <span style="color:var(--text-muted);">Latest: <strong>${esc(card.lastMajorUpdate)}</strong></span>
+                <span style="color:var(--text-muted);">Pillar: <strong>${esc(lens.policyPillar || card.category)}</strong></span>
                 <span style="color:var(--emerald);font-weight:800;">Tap to flip back ↺</span>
               </div>
             </div>
@@ -748,32 +947,36 @@
           <button class="btn btn-danger" onclick="window._app.cardRate('${esc(card.id)}','In Progress',2)">Needs Review</button>
           <button class="btn btn-primary" onclick="window._app.cardRate('${esc(card.id)}','Revised',4)">Revised ✓</button>
           <button class="btn btn-emerald" onclick="window._app.cardRate('${esc(card.id)}','Mastered',5)">Mastered ★</button>
-          <button class="btn" onclick="window._app.openDrawer('${esc(card.id)}')">Full Dossier</button>
+          <button class="btn" onclick="window._app.openDrawer('${esc(card.id)}')">Mains Studio</button>
           <button class="btn" onclick="window._app.cardAction('next')">Next →</button>
         </div>
-        <div class="fc-key-hint">Shortcuts: <kbd>Space</kbd> Flip · <kbd>←</kbd> Prev · <kbd>→</kbd> Next · Click <strong>Full Dossier</strong> for complete implications matrix</div>
+        <div class="fc-key-hint">Shortcuts: <kbd>Space</kbd> Flip · <kbd>←</kbd> Prev · <kbd>→</kbd> Next · Click <strong>Mains Studio</strong> for 10/15-mark practice</div>
       `;
     } else {
       if (qz.qIndex >= qz.qList.length) {
         const scorePct = Math.round((qz.qScore / qz.qList.length) * 100);
         body = `<div class="panel" style="text-align:center;padding:42px 24px;">
           <div style="font-size:48px;margin-bottom:8px;">${scorePct >= 80 ? "🏆" : scorePct >= 50 ? "👍" : "📚"}</div>
-          <h3 style="justify-content:center;font-size:24px;">Quiz Complete: ${qz.qScore} / ${qz.qList.length}</h3>
+          <h3 style="justify-content:center;font-size:24px;">Session Complete: ${qz.qScore} / ${qz.qList.length}</h3>
           <p style="color:var(--text-muted);font-size:14px;">Accuracy: <strong>${scorePct}%</strong></p>
           <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px;">
-            <button class="btn btn-primary" onclick="window._app.newQuiz()">Start New 10-Q Quiz</button>
+            <button class="btn btn-primary" onclick="window._app.newQuiz()">Start New 10-Q Round</button>
             <button class="btn" onclick="window._app.setQuizMode('flashcard')">Review Flashcards</button>
           </div>
         </div>`;
       } else {
         const q = qz.qList[qz.qIndex];
+        const stmtHtml = q.isTrap && q.statements
+          ? `<div class="stmt-box">${q.statements.map((st, i) => `<div class="stmt-item"><strong>${i+1}.</strong> ${esc(st)}</div>`).join("")}<div style="font-size:12px;color:var(--text-muted);margin-top:8px;font-style:italic;">Which of the statements given above is/are correct?</div></div>`
+          : "";
         body = `<div class="panel" style="padding:22px 24px;">
           <div class="fc-progress-row" style="margin-bottom:14px;">
-            <span style="color:var(--saffron);">QUESTION ${qz.qIndex + 1} / ${qz.qList.length}</span>
+            <span style="color:var(--saffron);">${q.isTrap ? "PRELIMS TRAP" : "QUICK RECALL"} · Q${qz.qIndex + 1} / ${qz.qList.length}</span>
             <div class="bar-track"><div class="bar-fill" style="width:${((qz.qIndex)/qz.qList.length)*100}%;background:var(--saffron);"></div></div>
             <span style="color:var(--emerald);">Score: ${qz.qScore}</span>
           </div>
-          <h3 style="font-size:17px;line-height:1.42;margin:0 0 16px;">${esc(q.prompt)}</h3>
+          <h3 style="font-size:16.5px;line-height:1.42;margin:0 0 8px;">${esc(q.prompt)}</h3>
+          ${stmtHtml}
           <div>${q.options.map((opt, idx) => `<button class="quiz-opt" data-opt="${idx}" onclick="window._app.answerQuiz(${idx})">${String.fromCharCode(65+idx)}. ${esc(opt)}</button>`).join("")}</div>
           <div id="quizFeedback" style="margin-top:12px;"></div>
         </div>`;
@@ -783,19 +986,20 @@
     document.getElementById("view-quiz").innerHTML = `
       <div class="study-shell">
         <div class="study-header">
-          <h2>Active Recall — Flashcards &amp; MCQ Quiz</h2>
-          <p>Quickly test ministry, outlay, purpose, and high-yield exam hooks across your deck.</p>
+          <h2>Prelims &amp; Mains Practice Lab</h2>
+          <p>Train on UPSC-style Statement Traps (Ministry / CS vs CSS / Status), 3D Flashcards &amp; Rapid Recall MCQs.</p>
         </div>
         <div class="study-toolbar">
           <div class="mode-switch">
+            <button class="${qz.mode==='trap'?'active':''}" onclick="window._app.setQuizMode('trap')">Prelims Trap Quiz</button>
             <button class="${qz.mode==='flashcard'?'active':''}" onclick="window._app.setQuizMode('flashcard')">3D Flashcards</button>
-            <button class="${qz.mode==='quiz'?'active':''}" onclick="window._app.setQuizMode('quiz')">MCQ Quiz</button>
+            <button class="${qz.mode==='quiz'?'active':''}" onclick="window._app.setQuizMode('quiz')">Quick MCQ</button>
           </div>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-            <button class="btn btn-sm" onclick="window._app.shuffleStudy()" title="Shuffle deck / new quiz">↻ Shuffle</button>
+            <button class="btn btn-sm" onclick="window._app.shuffleStudy()" title="Fresh shuffled set">↻ Shuffle</button>
             <select id="quizTierSel" style="padding:6px 10px;border-radius:8px;border:1px solid var(--border);background:var(--surface-alt);color:var(--text);font-size:12.5px;font-weight:600;">
               <option value="all" ${qz.tierFilter==='all'?'selected':''}>All ${state.schemes.length} Schemes</option>
-              <option value="1" ${qz.tierFilter==='1'?'selected':''}>Tier 1 Critical Only</option>
+              <option value="1" ${qz.tierFilter==='1'?'selected':''}>Tier 1 Flagships Only</option>
               <option value="2" ${qz.tierFilter==='2'?'selected':''}>Tier 2 High Priority</option>
               <option value="post" ${qz.tierFilter==='post'?'selected':''}>Post-18 Sep 2026 Only</option>
               <option value="bm" ${qz.tierFilter==='bm'?'selected':''}>Bookmarked Only</option>
@@ -806,7 +1010,12 @@
       </div>
     `;
     const qt = document.getElementById("quizTierSel");
-    if (qt) qt.addEventListener("change", () => { state.quiz.tierFilter = qt.value; buildDeck(); buildQuizList(); renderQuiz(); });
+    if (qt) qt.addEventListener("change", () => {
+      state.quiz.tierFilter = qt.value;
+      buildDeck();
+      if (state.quiz.mode === "trap") buildTrapList(); else buildQuizList();
+      renderQuiz();
+    });
   }
 
   // 7. CHANGELOG & PROGRESS BACKUP VIEW (Database Manager removed per user request)
@@ -855,6 +1064,7 @@
     const nextS = state.schemes[(idx + 1) % state.schemes.length];
     state.activeSchemeId = id;
     const p = getProg(id);
+    const lens = s.upscLens || {};
     const rels = (s.examPerspective && s.examPerspective.relatedSchemes) || [];
 
     document.getElementById("drawerContent").innerHTML = `
@@ -880,6 +1090,16 @@
           <span><strong>Launched:</strong> ${esc(s.launchDate)}</span>
           <span><strong>Latest Update:</strong> ${esc(s.lastMajorUpdate)}</span>
           <span><strong>Horizon:</strong> ${esc(s.horizon || "—")}</span>
+        </div>
+
+        <div class="upsc-ribbon">
+          <div class="upsc-ribbon-row">
+            <strong style="color:var(--navy);margin-right:2px;">GS Papers:</strong>
+            ${(lens.gsPapers || []).map(g => `<span class="badge ${gsBadgeClass(g.startsWith('GS-III') ? 'GS-III' : g.startsWith('GS-II') ? 'GS-II' : 'GS-I')}">${esc(g)}</span>`).join("")}
+            <span class="badge badge-t4" style="margin-left:auto;">${esc(lens.policyPillar || s.category)}</span>
+          </div>
+          <div><strong style="color:var(--navy);">Constitutional / DPSP Link:</strong> ${esc(lens.dpspArticles || "—")}</div>
+          <div style="color:var(--text-muted);font-size:11.5px;"><strong style="color:var(--saffron);">Prelims Trap:</strong> ${esc(lens.fundingTrapNote || s.schemeType)}</div>
         </div>
 
         <div class="tracker-box">
@@ -917,7 +1137,21 @@
             <div class="imp-card chal"><strong>Challenges / Critiques</strong><p>${esc(s.implications.challenges)}</p></div>
           </div>
         </div>
-        <div class="dossier-section"><h4>Exam Perspective &amp; High-Yield Facts</h4>
+        <div class="dossier-section">
+          <h4>Mains Answer-Writing Studio (GS Practice)</h4>
+          <div class="mains-studio">
+            <p class="mains-q-text">“${esc(lens.mainsPrompt || ('Critically evaluate ' + s.name + ' (' + s.acronym + ') in achieving inclusive development.'))}”</p>
+            <div class="mains-skeleton">
+              <div class="mains-step"><strong>1. Intro</strong>Launch (${esc(s.launchDate)}), Ministry, or DPSP link (${esc((lens.dpspArticles || "").split(",")[0])}).</div>
+              <div class="mains-step"><strong>2. Body · Provisions</strong>Key pillars, eligibility, FY26-27 outlay &amp; CS/CSS pattern.</div>
+              <div class="mains-step"><strong>3. Impact &amp; Data</strong>Use Economic/Social/Governance points &amp; milestones.</div>
+              <div class="mains-step"><strong>4. Conclusion</strong>Pair challenges with concrete way forward &amp; SDGs.</div>
+            </div>
+            <div class="way-forward-box"><strong>Way Forward Hook:</strong> ${esc(lens.wayForward || "")}</div>
+          </div>
+        </div>
+
+        <div class="dossier-section"><h4>Prelims High-Yield Facts &amp; Cross-Exam Overlap</h4>
           <p style="margin:0 0 6px;font-size:12px;"><strong>Target Exams:</strong> ${esc((s.examPerspective.exams || []).join(", "))} · <strong>SDG Link:</strong> ${esc(s.examPerspective.sdgLink || "—")}</p>
           <ul>${(s.examPerspective.highYieldFacts || []).map(f => `<li><strong>${esc(f)}</strong></li>`).join("")}</ul>
           ${rels.length ? `<div style="margin-top:8px;"><span style="font-size:11.5px;font-weight:700;color:var(--text-faint);margin-right:6px;">Related:</span>${rels.map(rid => { const rs = state.schemes.find(x => x.id === rid); return rs ? `<span class="pill-link" onclick="window._app.openDrawer('${esc(rs.id)}')">${esc(rs.acronym)}</span>` : ""; }).join("")}</div>` : ""}
@@ -962,6 +1196,7 @@
 
   function refreshCurrent() {
     if (state.view === "overview") renderOverview();
+    else if (state.view === "atlas") renderAtlas();
     else if (state.view === "explorer") renderExplorer();
     else if (state.view === "radar") renderRadar();
     else if (state.view === "matrix") renderMatrix();
@@ -986,7 +1221,7 @@
   function go(view, filterPatch) {
     state.view = view;
     if (filterPatch) {
-      state.filters = Object.assign(state.filters, { tier:"all", status:"all", ministry:"all", category:"all", schemeType:"all", delta:"all", prep:"all" }, filterPatch);
+      state.filters = Object.assign(state.filters, { tier:"all", status:"all", ministry:"all", category:"all", schemeType:"all", gs:"all", pillar:"all", delta:"all", prep:"all" }, filterPatch);
     }
     document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.view === view));
     document.querySelectorAll(".mob-nav-btn[data-view]").forEach(b => b.classList.toggle("active", b.dataset.view === view));
@@ -1031,20 +1266,32 @@
       closeDrawer(); go("compare");
     },
     startQuickQuiz(mode, tierFilter) {
-      state.quiz.mode = mode || "quiz";
+      state.quiz.mode = mode || "trap";
       if (tierFilter) state.quiz.tierFilter = tierFilter;
-      buildDeck(); buildQuizList();
+      buildDeck();
+      if (state.quiz.mode === "trap") buildTrapList(); else buildQuizList();
       go("quiz");
+    },
+    searchTerm(q) {
+      state.search = q;
+      const gsEl = document.getElementById("globalSearch");
+      if (gsEl) gsEl.value = q;
+      go("explorer");
     },
     setDelta(d) { state.filters.delta = d; renderExplorer(); },
     setLayout(l) { state.filters.layout = l; renderExplorer(); },
     resetFilters() {
       state.search = ""; document.getElementById("globalSearch").value = "";
-      state.filters = { tier:"all", status:"all", ministry:"all", category:"all", schemeType:"all", delta:"all", prep:"all", sort:"score-desc", layout: state.filters.layout };
+      state.filters = { tier:"all", status:"all", ministry:"all", category:"all", schemeType:"all", gs:"all", pillar:"all", delta:"all", prep:"all", sort:"score-desc", layout: state.filters.layout };
       renderExplorer();
     },
     setCompare(ids) { state.compareIds = ids; renderCompare(); },
-    setQuizMode(m) { state.quiz.mode = m; state.quiz.flipped = false; renderQuiz(); },
+    setQuizMode(m) {
+      state.quiz.mode = m; state.quiz.flipped = false;
+      if (m === "trap") buildTrapList();
+      else if (m === "quiz") buildQuizList();
+      renderQuiz();
+    },
     flipCard() {
       state.quiz.flipped = !state.quiz.flipped;
       const fc = document.getElementById("activeFlashcard");
@@ -1074,18 +1321,20 @@
       document.getElementById("quizFeedback").innerHTML = `
         <div style="padding:11px;border-radius:9px;background:${correct?'var(--emerald-soft)':'var(--crimson-soft)'};font-size:12.5px;">
           <strong>${correct ? "✓ Correct!" : "✗ Not quite."}</strong> Answer: <strong>${esc(q.answer)}</strong>
+          ${q.explain ? `<div style="margin-top:5px;color:var(--text);font-size:12px;">${esc(q.explain)}</div>` : ""}
           <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;">
             <button class="btn btn-sm btn-primary" onclick="window._app.nextQuizQ()">Next Question →</button>
-            <button class="btn btn-sm" onclick="window._app.openDrawer('${esc(q.scheme.id)}')">Inspect Dossier</button>
+            <button class="btn btn-sm" onclick="window._app.openDrawer('${esc(q.scheme.id)}')">Open Mains Studio</button>
           </div>
         </div>
       `;
     },
     nextQuizQ() { state.quiz.qIndex++; state.quiz.qAnswered = false; renderQuiz(); },
-    newQuiz() { buildQuizList(); renderQuiz(); },
+    newQuiz() { if (state.quiz.mode === "trap") buildTrapList(); else buildQuizList(); renderQuiz(); },
     shuffleStudy() {
-      buildDeck(); buildQuizList();
-      toast(state.quiz.mode === "flashcard" ? "Deck shuffled!" : "Fresh 10-Q quiz ready!");
+      buildDeck();
+      if (state.quiz.mode === "trap") buildTrapList(); else buildQuizList();
+      toast(state.quiz.mode === "flashcard" ? "Deck shuffled!" : state.quiz.mode === "trap" ? "Fresh Prelims Trap set!" : "Fresh Quick MCQ set!");
       renderQuiz();
     },
     exportProgress() {
@@ -1145,7 +1394,7 @@
         if (e.key === "ArrowRight") { window._app.cardAction("next"); return; }
         if (e.key === "ArrowLeft") { window._app.cardAction("prev"); return; }
       }
-      const tabMap = { "1":"overview","2":"explorer","3":"radar","4":"matrix","5":"compare","6":"quiz" };
+      const tabMap = { "1":"overview","2":"atlas","3":"explorer","4":"radar","5":"compare","6":"quiz" };
       if (tabMap[e.key]) go(tabMap[e.key]);
     });
   });

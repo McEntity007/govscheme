@@ -6,8 +6,8 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
-  <title>GoI Schemes Command Center — Exam Master Tracker (2026–27)</title>
-  <link rel="stylesheet" href="styles.css?v=20261228-v2-2233" />
+  <title>GoI Policy Atlas — UPSC CSE Schemes &amp; Governance Tracker</title>
+  <link rel="stylesheet" href="styles.css?v=20261228-v4-2302" />
 </head>
 <body>
   <div id="fallbackWarning" style="display:none;max-width:720px;margin:48px auto;padding:24px;border:2px solid #c97714;border-radius:12px;background:#fff8ec;font-family:Segoe UI,Arial,sans-serif;color:#18212b;">
@@ -27,16 +27,21 @@
     <aside class="sidebar" id="sidebar">
       <div class="brand">
         <div class="brand-tricolor"><span></span><span></span><span></span></div>
-        <h1>GoI Schemes Hub</h1>
-        <p class="brand-sub">Exam Master Cockpit · 28 Dec 2026</p>
+        <h1>GoI Policy Atlas</h1>
+        <p class="brand-sub">UPSC CSE · Prelims &amp; Mains · 28 Dec 2026</p>
       </div>
 
       <nav class="nav-list">
-        <div class="nav-section-label">Workspace</div>
+        <div class="nav-section-label">Policy Framework</div>
         <button class="nav-btn active" data-view="overview">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
           Overview
           <span class="nav-key">1</span>
+        </button>
+        <button class="nav-btn" data-view="atlas">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+          UPSC Policy Atlas
+          <span class="nav-key">2</span>
         </button>
         <button class="nav-btn" data-view="explorer">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
@@ -45,7 +50,7 @@
         </button>
         <button class="nav-btn" data-view="radar">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
-          Post-myScheme Radar
+          Updates Radar
           <span class="nav-badge alert" id="navDeltaCount">0</span>
         </button>
         <button class="nav-btn" data-view="matrix">
@@ -53,22 +58,22 @@
           Ministries &amp; Sectors
         </button>
 
-        <div class="nav-section-label">Active Study</div>
+        <div class="nav-section-label">Active Learning</div>
         <button class="nav-btn" data-view="compare">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="8" height="16" rx="1"/><rect x="13" y="4" width="8" height="16" rx="1"/></svg>
-          Compare Schemes
+          Compare Policies
           <span class="nav-key">5</span>
         </button>
         <button class="nav-btn" data-view="quiz">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-          Flashcards &amp; Quiz
+          Prelims &amp; Mains Lab
           <span class="nav-key">6</span>
         </button>
 
-        <div class="nav-section-label">Info &amp; Backup</div>
+        <div class="nav-section-label">Reference &amp; Backup</div>
         <button class="nav-btn" data-view="changelog">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg>
-          Budget &amp; Update Guide
+          Budget &amp; Backup
         </button>
       </nav>
 
@@ -88,7 +93,7 @@
         </button>
         <div class="topbar-search">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          <input type="text" id="globalSearch" placeholder="Search scheme, acronym, ministry, outlay (press / to focus)..." />
+          <input type="text" id="globalSearch" placeholder="Search scheme, GS paper, DPSP Art., ministry, outlay (press /)..." />
           <kbd class="search-kbd">/</kbd>
         </div>
         <div class="topbar-actions">
@@ -109,6 +114,7 @@
 
       <main class="content">
         <section class="view-panel active" id="view-overview"></section>
+        <section class="view-panel" id="view-atlas"></section>
         <section class="view-panel" id="view-explorer"></section>
         <section class="view-panel" id="view-radar"></section>
         <section class="view-panel" id="view-matrix"></section>
@@ -125,17 +131,17 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
       <span>Home</span>
     </button>
+    <button class="mob-nav-btn" data-view="atlas">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+      <span>Atlas</span>
+    </button>
     <button class="mob-nav-btn" data-view="explorer">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
       <span>Schemes</span>
     </button>
-    <button class="mob-nav-btn" data-view="radar">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
-      <span>Updates</span>
-    </button>
     <button class="mob-nav-btn" data-view="quiz">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-      <span>Quiz</span>
+      <span>Practice</span>
     </button>
     <button class="mob-nav-btn" id="mobMoreBtn">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="12" cy="19" r="1.5"/></svg>
@@ -150,8 +156,8 @@
 
   <div class="toast" id="toast"></div>
 
-  <script src="data/schemes_db.js?v=20261228-v2-2233"></script>
-  <script src="app.js?v=20261228-v2-2233"></script>
+  <script src="data/schemes_db.js?v=20261228-v4-2302"></script>
+  <script src="app.js?v=20261228-v4-2302"></script>
   <script>
     setTimeout(function () {
       if (!window.SCHEMES_DB || !window._app) {
