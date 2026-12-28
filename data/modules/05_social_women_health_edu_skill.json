@@ -1553,5 +1553,60 @@
                         "culture.gov.in"
                     ],
         "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id": "pm-setu",
+        "name": "Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs",
+        "acronym": "PM-SETU",
+        "formerName": null,
+        "ministry": "Ministry of Skill Development and Entrepreneurship",
+        "implementingAgency": "MSDE + State Governments + Industry Partners (Hub-and-Spoke SPVs)",
+        "category": "Skills & Employment",
+        "secondaryTags": ["POST-MYSCHEME UPDATE", "ITIs", "December 2026", "₹60,000 Cr", "Flagship"],
+        "schemeType": "Centrally Sponsored Scheme",
+        "status": "Newly Launched",
+        "tier": 1,
+        "significanceScore": 91,
+        "priorityRationale": "MASSIVE ₹60,000 cr ITI modernization flagship! PIB released detailed industry-partner operational guidelines in December 2026.",
+        "launchDate": "2025-10",
+        "lastMajorUpdate": "2026-12",
+        "horizon": "5-year nationwide transformation cycle",
+        "purpose": "Overhaul India's vocational education ecosystem by upgrading 1,000 government Industrial Training Institutes (ITIs) in a hub-and-spoke model and expanding National Skill Training Institute (NSTI) capacity with deep industry co-ownership.",
+        "keyFeatures": [
+            "Total outlay: ₹60,000 crore — ₹30,000 cr Central share + ₹20,000 cr State share + ₹10,000 cr Industry share.",
+            "Upgrades 1,000 government ITIs (200 Hub ITIs + 800 Spoke ITIs) alongside 5 National Skill Training Institutes (NSTIs) for trainer development.",
+            "Dec 2026 PIB operational guidelines formalize the role of industry anchor partners co-designing curricula, labs, internships & placements.",
+            "Aligned with Viksit Bharat @2047 manufacturing, EV, electronics, renewable, and semiconductor talent pipelines."
+        ],
+        "eligibility": "Selected government ITIs & NSTIs partnering with State Governments and eligible industry/consortia partners.",
+        "exclusions": "Private standalone ITIs outside the State-proposed hub-and-spoke clusters.",
+        "budget": {
+            "fy2026_27": "Phased releases under ₹60,000 cr tri-partite outlay (MSDE BE surged to ₹9,885.80 cr)",
+            "totalOutlay": "₹60,000 crore (Centre ₹30,000 cr + State ₹20,000 cr + Industry ₹10,000 cr)",
+            "fundingPattern": "50:33:17 (Centre : State : Industry co-funding)"
+        },
+        "latestMilestone": "PIB released detailed operational guidelines on industry-partner governance under PM-SETU (December 2026).",
+        "implications": {
+            "economic": "Closes India's acute technician/blue-collar skill deficit supporting ISM 2.0, EV, electronics, and BHAVYA industrial parks.",
+            "social": "Raises placement rates, wages, and social prestige of ITI vocational careers for non-degree rural/urban youth.",
+            "governance": "Outcome-oriented public-private SPV governance shifts ITIs away from obsolete machinery and outdated curricula.",
+            "challenges": "Ensuring equitable industry-partner participation in poorer/NE states lacking dense corporate clusters."
+        },
+        "examPerspective": {
+            "exams": ["UPSC Prelims/Mains", "NABARD Grade A", "RBI Grade B", "SSC CGL"],
+            "highYieldFacts": [
+                "Dec 2026 PIB guidelines on industry partners (post-myScheme 18/09/2026 update!).",
+                "Total outlay: ₹60,000 cr = ₹30,000 cr Centre + ₹20,000 cr State + ₹10,000 cr Industry.",
+                "Model: Hub-and-Spoke across 1,000 govt ITIs + NSTI trainer capacity."
+            ],
+            "sdgLink": "SDG 4.4 (Skills), SDG 8 (Decent Work), SDG 9",
+            "relatedSchemes": ["pmkvy-4", "navya-2", "pm-internship"]
+        },
+        "mySchemeStatus": "Updated After 18/09/2026",
+        "mySchemeUrl": null,
+        "inNabard75": false,
+        "postMySchemeDelta": true,
+        "sources": ["PIB (Dec 2026)"],
+        "recordUpdatedOn": "2026-12-28"
     }
 ]

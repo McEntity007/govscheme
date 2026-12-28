@@ -241,7 +241,7 @@
     document.getElementById("view-overview").innerHTML = `
       <div class="hero-banner">
         <div>
-          <div class="hero-eyebrow"><span class="hero-dot"></span> Live Offline Cockpit · myScheme Ref 18/09/2026 + Verified Updates to 26 Dec 2026</div>
+          <div class="hero-eyebrow"><span class="hero-dot"></span> myScheme Ref 18/09/2026 · Updated ${esc((BASE_DB.meta && BASE_DB.meta.lastUpdated) || "2026-12-28")}</div>
           <h2>Master India's ${all.length} High-Yield Schemes</h2>
           <p>Every card, metric, and chart bar below is interactive. Click any KPI or bar to drill straight into filtered schemes, cycle prep statuses right on cards, or jump into a 10-question quiz.</p>
           <div class="hero-actions">
@@ -761,109 +761,41 @@
     if (qt) qt.addEventListener("change", () => { state.quiz.tierFilter = qt.value; buildDeck(); buildQuizList(); renderQuiz(); });
   }
 
-  // 7. DATABASE MANAGER
-  function renderManage() {
-    const customCount = (state.customOverlay.added || []).length;
-    const updCount = Object.keys(state.customOverlay.updated || {}).length;
-    const categories = ((BASE_DB.meta && BASE_DB.meta.mySchemeReference && BASE_DB.meta.mySchemeReference.categories) || []).map(c => c.name);
-    document.getElementById("view-manage").innerHTML = `
-      <div class="page-header"><div><h2>Scalable Database Manager</h2><p>Add schemes locally, merge JSON update packs, export master JSON, or back up study progress.</p></div></div>
-      <div class="grid-2">
-        <div class="panel">
-          <h3>Export &amp; Backup Tools</h3>
-          <p style="font-size:12.5px;color:var(--text-muted);margin-top:0;">Local overlay currently holds <strong>${customCount}</strong> added and <strong>${updCount}</strong> edited scheme(s).</p>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;">
-            <button class="btn btn-primary" onclick="window._app.exportFullDb()">Export Merged schemes_db.json</button>
-            <button class="btn" onclick="window._app.exportProgress()">Backup Study Progress</button>
-            <button class="btn btn-danger" onclick="window._app.clearOverlay()">Clear Local Overlay</button>
-          </div>
-          <div class="form-group"><label>Restore Study Progress Backup (.json)</label><input type="file" accept=".json" id="importProgFile" /></div>
-        </div>
-        <div class="panel">
-          <h3>Merge JSON Update Pack</h3>
-          <p style="font-size:12.5px;color:var(--text-muted);margin-top:0;">Paste or upload a JSON array of new/updated scheme objects (matched by <code>id</code>).</p>
-          <textarea id="mergeJsonInput" style="width:100%;height:96px;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--surface-alt);color:var(--text);font-family:Consolas,monospace;font-size:11.5px;" placeholder='[{"id":"new-scheme-2027","name":"...","acronym":"..."}]'></textarea>
-          <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;align-items:center;">
-            <button class="btn btn-accent" onclick="window._app.mergeFromText()">Merge JSON Pack</button>
-            <input type="file" accept=".json" id="mergeFileInput" style="font-size:11.5px;" />
-          </div>
-        </div>
-      </div>
-      <div class="panel">
-        <h3>Add New Scheme Manually</h3>
-        <form id="addSchemeForm" class="form-grid">
-          <div class="form-group"><label>Unique ID (kebab-case) *</label><input name="id" required placeholder="e.g. pm-vikas-2027" /></div>
-          <div class="form-group"><label>Acronym *</label><input name="acronym" required placeholder="e.g. PM-VIKAS" /></div>
-          <div class="form-group full"><label>Full Scheme Name *</label><input name="name" required placeholder="Official Government of India scheme name" /></div>
-          <div class="form-group"><label>Nodal Ministry *</label><input name="ministry" required placeholder="e.g. Ministry of Finance" /></div>
-          <div class="form-group"><label>Category</label><select name="category">${categories.map(c => `<option>${esc(c)}</option>`).join("")}</select></div>
-          <div class="form-group"><label>Status</label><select name="status"><option>Newly Launched</option><option>Active</option><option>Revamped / Upgraded</option><option>Extended</option><option>Budget Announced</option><option>Merged / Replaced</option><option>Concluded / Pilot Ended</option></select></div>
-          <div class="form-group"><label>Importance Tier &amp; Score</label><div style="display:flex;gap:6px;"><select name="tier"><option value="1">Tier 1 Critical</option><option value="2">Tier 2 High</option><option value="3" selected>Tier 3 Important</option><option value="4">Tier 4 Specialized</option></select><input name="significanceScore" type="number" min="1" max="100" value="80" /></div></div>
-          <div class="form-group"><label>Launch Date</label><input name="launchDate" value="2026-12-26" /></div>
-          <div class="form-group"><label>FY 2026–27 / Annual BE</label><input name="fy2026_27" placeholder="e.g. ₹5,000 crore (BE)" /></div>
-          <div class="form-group"><label>Total Outlay</label><input name="totalOutlay" placeholder="e.g. ₹25,000 crore (2026–31)" /></div>
-          <div class="form-group"><label>Funding Pattern</label><input name="fundingPattern" placeholder="e.g. 100% Central Sector" /></div>
-          <div class="form-group full"><label>Core Purpose *</label><textarea name="purpose" required rows="2"></textarea></div>
-          <div class="form-group full"><label>Eligibility</label><textarea name="eligibility" rows="2"></textarea></div>
-          <div class="form-group full"><label>Key Features (one per line)</label><textarea name="keyFeatures" rows="3"></textarea></div>
-          <div class="form-group"><label>Economic Implication</label><input name="impEcon" /></div>
-          <div class="form-group"><label>Social Implication</label><input name="impSoc" /></div>
-          <div class="form-group full"><label>High-Yield Exam Facts (one per line)</label><textarea name="facts" rows="2"></textarea></div>
-          <div class="form-group full"><button class="btn btn-primary" type="submit">Add Scheme to Database</button></div>
-        </form>
-      </div>
-    `;
-    document.getElementById("importProgFile").addEventListener("change", e => {
-      const f = e.target.files[0]; if (!f) return;
-      f.text().then(txt => { try { state.progress = JSON.parse(txt); saveProgress(); toast("Study progress restored!"); renderOverview(); } catch { toast("Invalid progress JSON file."); } });
-    });
-    document.getElementById("mergeFileInput").addEventListener("change", e => {
-      const f = e.target.files[0]; if (!f) return;
-      f.text().then(txt => { document.getElementById("mergeJsonInput").value = txt; toast("Loaded file — click Merge JSON Pack."); });
-    });
-    document.getElementById("addSchemeForm").addEventListener("submit", e => {
-      e.preventDefault();
-      const fd = new FormData(e.target);
-      const id = fd.get("id").trim().toLowerCase().replace(/[^a-z0-9-]+/g, "-");
-      const newObj = {
-        id, name: fd.get("name").trim(), acronym: fd.get("acronym").trim(), formerName: null,
-        ministry: fd.get("ministry").trim(), implementingAgency: fd.get("ministry").trim(),
-        category: fd.get("category"), secondaryTags: ["Local Addition"], schemeType: "Central Sector Scheme",
-        status: fd.get("status"), tier: Number(fd.get("tier")) || 3, significanceScore: Number(fd.get("significanceScore")) || 75,
-        priorityRationale: "Added via local Database Manager.", launchDate: fd.get("launchDate") || "2026-12-26",
-        lastMajorUpdate: fd.get("launchDate") || "2026-12-26", horizon: "Ongoing", purpose: fd.get("purpose").trim(),
-        keyFeatures: String(fd.get("keyFeatures") || "").split("\n").map(x => x.trim()).filter(Boolean),
-        eligibility: fd.get("eligibility") || "Refer official guidelines.", exclusions: "—",
-        budget: { fy2026_27: fd.get("fy2026_27") || "Not specified", totalOutlay: fd.get("totalOutlay") || "Not specified", fundingPattern: fd.get("fundingPattern") || "Central Sector" },
-        latestMilestone: "Added locally on " + new Date().toISOString().slice(0, 10),
-        implications: { economic: fd.get("impEcon") || "—", social: fd.get("impSoc") || "—", governance: "—", challenges: "—" },
-        examPerspective: { exams: ["NABARD Grade A", "UPSC", "RBI Grade B"], highYieldFacts: String(fd.get("facts") || "").split("\n").map(x => x.trim()).filter(Boolean), sdgLink: "—", relatedSchemes: [] },
-        mySchemeStatus: "New After 18/09/2026", mySchemeUrl: null, inNabard75: false, postMySchemeDelta: true,
-        sources: ["User Entry"], recordUpdatedOn: new Date().toISOString().slice(0, 10)
-      };
-      state.customOverlay.added.push(newObj); saveOverlay();
-      toast(`Added "${newObj.acronym}" to your database!`); renderManage();
-    });
-  }
-
-  // 8. CHANGELOG VIEW
+  // 7. CHANGELOG & PROGRESS BACKUP VIEW (Database Manager removed per user request)
   function renderChangelog() {
     const log = (BASE_DB.meta && BASE_DB.meta.changeLog) || [];
     const macro = (BASE_DB.meta && BASE_DB.meta.budgetMacro2026_27) || {};
     document.getElementById("view-changelog").innerHTML = `
-      <div class="page-header"><div><h2>Future Update Guide &amp; Version History</h2><p>Keep this database &amp; PDF continuously fresh across Union Budgets and Cabinet approvals.</p></div></div>
-      <div class="panel" style="margin-bottom:16px;">
-        <h3>Copy-Paste Prompts for Future AI Updates</h3>
-        <div class="code-box">Update Govt_Schemes_Hub in g:\\My Drive\\ROSNET\\Tst_Bench\\Govt_Schemes_Hub: check PIB &amp; official sources for all Central schemes launched, Cabinet-approved, renamed, or discontinued AFTER ${esc(BASE_DB.meta.lastUpdated || "2026-12-26")}. Add/update them in data/modules/, bump meta.json changelog &amp; lastUpdated, run tools/build_and_validate.ps1, and regenerate GoI_Schemes_Exam_Compendium_2026.pdf.</div>
-        <div class="code-box" style="margin-top:10px;">Update all Union Budget 2027-28 scheme allocations (BE/RE) inside Govt_Schemes_Hub/data/modules/, add new Budget 2027-28 schemes, run validation, and rebuild the interactive app data bundle and structured PDF.</div>
-      </div>
+      <div class="page-header"><div><h2>Budget Macro, Version History &amp; Backup</h2><p>Updates are managed centrally and deployed automatically to GitHub Pages.</p></div></div>
       <div class="grid-2">
-        <div class="panel"><h3>Database Changelog</h3>${log.map(l => `<div style="padding:10px 0;border-bottom:1px solid var(--border);"><span class="badge badge-status-active">${esc(l.version)}</span> <strong style="margin-left:6px;">${esc(l.date)}</strong><p style="margin:6px 0 0;font-size:12.5px;color:var(--text-muted);">${esc(l.summary)}</p></div>`).join("")}</div>
-        <div class="panel"><h3>Union Budget 2026–27 Three Kartavyas</h3><ul>${(macro.threeKartavyas || []).map(k => `<li style="margin-bottom:6px;font-size:13px;">${esc(k)}</li>`).join("")}</ul>
-          <p style="font-size:12px;color:var(--text-muted);"><strong>Total Exp:</strong> ${esc(macro.totalExpenditure)}<br/><strong>Receipts (ex-borrowing):</strong> ${esc(macro.totalReceiptsExBorrowing)}<br/><strong>Nominal GDP assumption:</strong> ${esc(macro.nominalGdpGrowth)}</p>
+        <div class="panel">
+          <h3>Study Progress Backup</h3>
+          <p style="font-size:12.5px;color:var(--text-muted);margin-top:0;">Your notes, bookmarks, and mastered statuses are saved inside your browser. Back them up anytime or restore on another phone/laptop.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+            <button class="btn btn-primary" onclick="window._app.exportProgress()">Backup Progress (.json)</button>
+          </div>
+          <div class="form-group"><label>Restore Progress Backup (.json)</label><input type="file" accept=".json" id="importProgFile" /></div>
+        </div>
+        <div class="panel">
+          <h3>Union Budget 2026–27 Three Kartavyas</h3>
+          <ul>${(macro.threeKartavyas || []).map(k => `<li style="margin-bottom:6px;font-size:13px;">${esc(k)}</li>`).join("")}</ul>
+          <p style="font-size:12px;color:var(--text-muted);margin:0;"><strong>Total Exp:</strong> ${esc(macro.totalExpenditure)}<br/><strong>Receipts (ex-borrowing):</strong> ${esc(macro.totalReceiptsExBorrowing)}<br/><strong>Nominal GDP assumption:</strong> ${esc(macro.nominalGdpGrowth)}</p>
         </div>
       </div>
+      <div class="panel" style="margin-bottom:16px;">
+        <h3>Database Changelog</h3>
+        ${log.map(l => `<div style="padding:10px 0;border-bottom:1px solid var(--border);"><span class="badge badge-status-active">${esc(l.version)}</span> <strong style="margin-left:6px;">${esc(l.date)}</strong><p style="margin:6px 0 0;font-size:12.5px;color:var(--text-muted);">${esc(l.summary)}</p></div>`).join("")}
+      </div>
+      <div class="panel">
+        <h3>1-Command Future Update Prompt</h3>
+        <div class="code-box">Update Govt_Schemes_Hub in g:\\My Drive\\ROSNET\\Tst_Bench\\Govt_Schemes_Hub and push to McEntity007/govscheme: check PIB and official GoI sources for all Central schemes launched, Cabinet-approved, renamed, extended, or discontinued after ${esc(BASE_DB.meta.lastUpdated || "2026-12-28")}. Update data/modules/ and data/meta.json, run tools/build_and_validate.ps1 to rebuild the app bundle and PDF, and push to GitHub so https://mcentity007.github.io/govscheme/ updates automatically.</div>
+      </div>
     `;
+    const imp = document.getElementById("importProgFile");
+    if (imp) imp.addEventListener("change", e => {
+      const f = e.target.files[0]; if (!f) return;
+      f.text().then(txt => { try { state.progress = JSON.parse(txt); saveProgress(); toast("Study progress restored!"); renderOverview(); } catch { toast("Invalid progress JSON file."); } });
+    });
   }
 
   // DRAWER (with Prev/Next navigation!)
@@ -987,8 +919,20 @@
     else if (state.view === "matrix") renderMatrix();
     else if (state.view === "compare") renderCompare();
     else if (state.view === "quiz") renderQuiz();
-    else if (state.view === "manage") renderManage();
     else if (state.view === "changelog") renderChangelog();
+  }
+
+  function closeSidebar() {
+    document.getElementById("sidebar").classList.remove("open");
+    const bd = document.getElementById("sidebarBackdrop");
+    if (bd) bd.classList.remove("open");
+  }
+
+  function toggleSidebar() {
+    const sb = document.getElementById("sidebar");
+    const bd = document.getElementById("sidebarBackdrop");
+    const open = sb.classList.toggle("open");
+    if (bd) bd.classList.toggle("open", open);
   }
 
   function go(view, filterPatch) {
@@ -997,8 +941,9 @@
       state.filters = Object.assign(state.filters, { tier:"all", status:"all", ministry:"all", category:"all", schemeType:"all", delta:"all", prep:"all" }, filterPatch);
     }
     document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.view === view));
+    document.querySelectorAll(".mob-nav-btn[data-view]").forEach(b => b.classList.toggle("active", b.dataset.view === view));
     document.querySelectorAll(".view-panel").forEach(p => p.classList.toggle("active", p.id === "view-" + view));
-    document.getElementById("sidebar").classList.remove("open");
+    closeSidebar();
     refreshCurrent();
     window.scrollTo({ top: 0, behavior: "instant" });
   }
@@ -1090,39 +1035,9 @@
     },
     nextQuizQ() { state.quiz.qIndex++; state.quiz.qAnswered = false; renderQuiz(); },
     newQuiz() { buildQuizList(); renderQuiz(); },
-    exportFullDb() {
-      const merged = {
-        meta: Object.assign({}, BASE_DB.meta, { lastUpdated: new Date().toISOString().slice(0,10) }),
-        schemes: state.schemes.map(s => { const c = Object.assign({}, s); delete c._isLocalCustom; delete c._isLocalUpdate; return c; })
-      };
-      downloadFile("schemes_db.json", JSON.stringify(merged, null, 2));
-      toast("Exported merged schemes_db.json");
-    },
     exportProgress() {
       downloadFile("goi_study_progress_backup.json", JSON.stringify(state.progress, null, 2));
       toast("Exported study progress backup");
-    },
-    clearOverlay() {
-      if (!confirm("Clear locally added/merged schemes? (Study notes stay safe.)")) return;
-      state.customOverlay = { added: [], updated: {} }; saveOverlay();
-      toast("Cleared local overlay"); renderManage();
-    },
-    mergeFromText() {
-      const txt = document.getElementById("mergeJsonInput").value.trim();
-      if (!txt) return toast("Paste a JSON array first.");
-      try {
-        const arr = JSON.parse(txt);
-        const list = Array.isArray(arr) ? arr : (arr.schemes || []);
-        if (!list.length) return toast("No scheme records found in JSON.");
-        let added = 0, updated = 0;
-        const baseIds = new Set((BASE_DB.schemes || []).map(s => s.id));
-        list.forEach(item => {
-          if (!item || !item.id) return;
-          if (baseIds.has(item.id)) { state.customOverlay.updated[item.id] = item; updated++; }
-          else { state.customOverlay.added = state.customOverlay.added.filter(x => x.id !== item.id); state.customOverlay.added.push(item); added++; }
-        });
-        saveOverlay(); toast(`Merged: ${added} added, ${updated} updated!`); renderManage();
-      } catch (err) { toast("JSON Error: " + err.message); }
     }
   };
 
@@ -1131,7 +1046,12 @@
     renderOverview();
 
     document.querySelectorAll(".nav-btn").forEach(btn => { btn.addEventListener("click", () => go(btn.dataset.view)); });
-    document.getElementById("mobileMenuBtn").addEventListener("click", () => { document.getElementById("sidebar").classList.toggle("open"); });
+    document.querySelectorAll(".mob-nav-btn[data-view]").forEach(btn => { btn.addEventListener("click", () => go(btn.dataset.view)); });
+    const mobMore = document.getElementById("mobMoreBtn");
+    if (mobMore) mobMore.addEventListener("click", toggleSidebar);
+    const sbBackdrop = document.getElementById("sidebarBackdrop");
+    if (sbBackdrop) sbBackdrop.addEventListener("click", closeSidebar);
+    document.getElementById("mobileMenuBtn").addEventListener("click", toggleSidebar);
     document.getElementById("drawerBackdrop").addEventListener("click", e => { if (e.target.id === "drawerBackdrop") closeDrawer(); });
 
     document.getElementById("themeToggle").addEventListener("click", () => {

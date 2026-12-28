@@ -18,13 +18,14 @@
     </div>
   </noscript>
 
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
   <div class="app-shell" id="appShell">
     <!-- Sidebar -->
     <aside class="sidebar" id="sidebar">
       <div class="brand">
         <div class="brand-tricolor"><span></span><span></span><span></span></div>
         <h1>GoI Schemes Hub</h1>
-        <p class="brand-sub">Exam Master Cockpit · 26 Dec 2026</p>
+        <p class="brand-sub">Exam Master Cockpit · 28 Dec 2026</p>
       </div>
 
       <nav class="nav-list">
@@ -61,11 +62,7 @@
           <span class="nav-key">6</span>
         </button>
 
-        <div class="nav-section-label">Scalability &amp; Data</div>
-        <button class="nav-btn" data-view="manage">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
-          Database Manager
-        </button>
+        <div class="nav-section-label">Info &amp; Backup</div>
         <button class="nav-btn" data-view="changelog">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg>
           Budget &amp; Update Guide
@@ -114,11 +111,34 @@
         <section class="view-panel" id="view-matrix"></section>
         <section class="view-panel" id="view-compare"></section>
         <section class="view-panel" id="view-quiz"></section>
-        <section class="view-panel" id="view-manage"></section>
         <section class="view-panel" id="view-changelog"></section>
       </main>
     </div>
   </div>
+
+  <!-- Smartphone Bottom Navigation Bar -->
+  <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Primary mobile navigation">
+    <button class="mob-nav-btn active" data-view="overview">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      <span>Home</span>
+    </button>
+    <button class="mob-nav-btn" data-view="explorer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+      <span>Schemes</span>
+    </button>
+    <button class="mob-nav-btn" data-view="radar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+      <span>Updates</span>
+    </button>
+    <button class="mob-nav-btn" data-view="quiz">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      <span>Quiz</span>
+    </button>
+    <button class="mob-nav-btn" id="mobMoreBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="12" cy="19" r="1.5"/></svg>
+      <span>Menu</span>
+    </button>
+  </nav>
 
   <!-- Scheme Dossier Drawer -->
   <div class="drawer-backdrop" id="drawerBackdrop">

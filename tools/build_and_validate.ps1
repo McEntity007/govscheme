@@ -257,7 +257,7 @@ $html = @"
     size: A4 portrait;
     margin: 12mm 11mm 14mm 11mm;
     @bottom-left {
-      content: "GoI Schemes Exam Master Compendium (2026–27) · Verified 26 Dec 2026";
+      content: "GoI Schemes Exam Master Compendium (2026–27) · Verified 28 Dec 2026";
       font-family: "Segoe UI", Arial, sans-serif;
       font-size: 7.5pt;
       color: #64748b;
@@ -463,7 +463,7 @@ $html = @"
   <div class="tricolor"><span></span><span></span><span></span></div>
   <div class="cover-eyebrow">Competitive Exam Reference · NABARD · RBI · UPSC · SSC</div>
   <h1>Government of India<br/>Schemes Compendium</h1>
-  <p class="cover-sub">A significance-ranked, exam-ready master tracker combining the <strong>myScheme.gov.in</strong> catalog baseline with Union Budget 2026–27 allocations, missing national flagships, and all major Cabinet approvals through <strong>26 December 2026</strong>.</p>
+  <p class="cover-sub">A significance-ranked, exam-ready master tracker combining the <strong>myScheme.gov.in</strong> catalog baseline with Union Budget 2026–27 allocations, missing national flagships, and all major Cabinet approvals through <strong>28 December 2026</strong>.</p>
 
   <div class="cover-stats">
     <div class="c-stat"><div class="num">$($sortedSchemes.Count)</div><div class="lbl">Curated Core Schemes</div></div>
@@ -474,7 +474,7 @@ $html = @"
 
   <div class="cover-meta">
     <strong>myScheme.gov.in Baseline Verified:</strong> Last Updated On <strong>$($meta.mySchemeReference.lastUpdatedOnSite)</strong> ($($meta.mySchemeReference.version)) — $($meta.mySchemeReference.totalSchemes) total schemes ($($meta.mySchemeReference.centralSchemes) Central / $($meta.mySchemeReference.stateUtSchemes)+ State-UT across $($meta.mySchemeReference.totalCategories) categories &amp; $($meta.mySchemeReference.totalCentralMinistries) Central ministries).<br/>
-    <strong>Post-Cutoff Supplement Window:</strong> 18 September 2026 → <strong>26 December 2026</strong> (PIB / Union Cabinet / PFRDA / Union Budget 2026–27).<br/>
+    <strong>Post-Cutoff Supplement Window:</strong> 18 September 2026 → <strong>28 December 2026</strong> (PIB / Union Cabinet / PFRDA / Union Budget 2026–27).<br/>
     <strong>Database Version:</strong> $($meta.databaseVersion) &nbsp;|&nbsp; <strong>Scalable Source:</strong> <code>Govt_Schemes_Hub/data/modules/*.json</code>
   </div>
 
@@ -494,7 +494,7 @@ $html = @"
 
   <div class="cover-foot">
     <span>Companion Interactive App: <code>Govt_Schemes_Hub/index.html</code></span>
-    <span>Prepared: 26 December 2026</span>
+    <span>Prepared: 28 December 2026</span>
   </div>
 </div>
 

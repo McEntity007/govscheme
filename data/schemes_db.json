@@ -1,9 +1,9 @@
 {
     "meta":  {
                  "schemaVersion":  "1.0.0",
-                 "databaseVersion":  "2026.12.26-v1",
+                 "databaseVersion":  "2026.12.28-v2",
                  "title":  "Government of India Schemes — Exam Master Database",
-                 "lastUpdated":  "2026-12-26",
+                 "lastUpdated":  "2026-12-28",
                  "baselineCutoffNote":  "Built using myScheme.gov.in (Last Updated On: 18/09/2026 | v-3.1.27) as the catalog reference, supplemented with all major Cabinet approvals, Budget 2026-27 announcements, PFRDA/Ministry updates through 26 Dec 2026, missing national flagships (AB PM-JAY, UPS, PM Internship, PM E-DRIVE, Lakhpati Didi), and the NABARD Grade A 2026 priority list.",
                  "mySchemeReference":  {
                                            "url":  "https://www.myscheme.gov.in/",
@@ -330,6 +330,11 @@
                                             "fc16Cycle":  "FY 2026-27 to FY 2030-31 (₹4,35,236 crore recommended for Rural Local Bodies / PRIs)"
                                         },
                  "changeLog":  [
+                                   {
+                                       "version":  "2026.12.28-v2",
+                                       "date":  "2026-12-28",
+                                       "summary":  "Added PM-SETU (₹60,000 cr ITI upgradation scheme, Dec 2026 PIB industry-partner operational guidelines). Verified no new Union Cabinet scheme approvals on 27–28 Dec 2026. Upgraded mobile smartphone responsiveness (fixed bottom nav bar, full-width dossier drawer, backdrop scrim, touch-friendly controls) and streamlined menu by removing manual Database Manager."
+                                   },
                                    {
                                        "version":  "2026.12.26-v1",
                                        "date":  "2026-12-26",
@@ -1651,6 +1656,78 @@
                                         "Union Budget 2026-27"
                                     ],
                         "recordUpdatedOn":  "2026-12-26"
+                    },
+                    {
+                        "id":  "pm-setu",
+                        "name":  "Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs",
+                        "acronym":  "PM-SETU",
+                        "formerName":  null,
+                        "ministry":  "Ministry of Skill Development and Entrepreneurship",
+                        "implementingAgency":  "MSDE + State Governments + Industry Partners (Hub-and-Spoke SPVs)",
+                        "category":  "Skills \u0026 Employment",
+                        "secondaryTags":  [
+                                              "POST-MYSCHEME UPDATE",
+                                              "ITIs",
+                                              "December 2026",
+                                              "₹60,000 Cr",
+                                              "Flagship"
+                                          ],
+                        "schemeType":  "Centrally Sponsored Scheme",
+                        "status":  "Newly Launched",
+                        "tier":  1,
+                        "significanceScore":  91,
+                        "priorityRationale":  "MASSIVE ₹60,000 cr ITI modernization flagship! PIB released detailed industry-partner operational guidelines in December 2026.",
+                        "launchDate":  "2025-10",
+                        "lastMajorUpdate":  "2026-12",
+                        "horizon":  "5-year nationwide transformation cycle",
+                        "purpose":  "Overhaul India\u0027s vocational education ecosystem by upgrading 1,000 government Industrial Training Institutes (ITIs) in a hub-and-spoke model and expanding National Skill Training Institute (NSTI) capacity with deep industry co-ownership.",
+                        "keyFeatures":  [
+                                            "Total outlay: ₹60,000 crore — ₹30,000 cr Central share + ₹20,000 cr State share + ₹10,000 cr Industry share.",
+                                            "Upgrades 1,000 government ITIs (200 Hub ITIs + 800 Spoke ITIs) alongside 5 National Skill Training Institutes (NSTIs) for trainer development.",
+                                            "Dec 2026 PIB operational guidelines formalize the role of industry anchor partners co-designing curricula, labs, internships \u0026 placements.",
+                                            "Aligned with Viksit Bharat @2047 manufacturing, EV, electronics, renewable, and semiconductor talent pipelines."
+                                        ],
+                        "eligibility":  "Selected government ITIs \u0026 NSTIs partnering with State Governments and eligible industry/consortia partners.",
+                        "exclusions":  "Private standalone ITIs outside the State-proposed hub-and-spoke clusters.",
+                        "budget":  {
+                                       "fy2026_27":  "Phased releases under ₹60,000 cr tri-partite outlay (MSDE BE surged to ₹9,885.80 cr)",
+                                       "totalOutlay":  "₹60,000 crore (Centre ₹30,000 cr + State ₹20,000 cr + Industry ₹10,000 cr)",
+                                       "fundingPattern":  "50:33:17 (Centre : State : Industry co-funding)"
+                                   },
+                        "latestMilestone":  "PIB released detailed operational guidelines on industry-partner governance under PM-SETU (December 2026).",
+                        "implications":  {
+                                             "economic":  "Closes India\u0027s acute technician/blue-collar skill deficit supporting ISM 2.0, EV, electronics, and BHAVYA industrial parks.",
+                                             "social":  "Raises placement rates, wages, and social prestige of ITI vocational careers for non-degree rural/urban youth.",
+                                             "governance":  "Outcome-oriented public-private SPV governance shifts ITIs away from obsolete machinery and outdated curricula.",
+                                             "challenges":  "Ensuring equitable industry-partner participation in poorer/NE states lacking dense corporate clusters."
+                                         },
+                        "examPerspective":  {
+                                                "exams":  [
+                                                              "UPSC Prelims/Mains",
+                                                              "NABARD Grade A",
+                                                              "RBI Grade B",
+                                                              "SSC CGL"
+                                                          ],
+                                                "highYieldFacts":  [
+                                                                       "Dec 2026 PIB guidelines on industry partners (post-myScheme 18/09/2026 update!).",
+                                                                       "Total outlay: ₹60,000 cr = ₹30,000 cr Centre + ₹20,000 cr State + ₹10,000 cr Industry.",
+                                                                       "Model: Hub-and-Spoke across 1,000 govt ITIs + NSTI trainer capacity."
+                                                                   ],
+                                                "sdgLink":  "SDG 4.4 (Skills), SDG 8 (Decent Work), SDG 9",
+                                                "relatedSchemes":  [
+                                                                       "pmkvy-4",
+                                                                       "navya-2",
+                                                                       "pm-internship"
+                                                                   ]
+                                            },
+                        "mySchemeStatus":  "Updated After 18/09/2026",
+                        "mySchemeUrl":  null,
+                        "inNabard75":  false,
+                        "postMySchemeDelta":  true,
+                        "sources":  [
+                                        "PIB (Dec 2026)"
+                                    ],
+                        "recordUpdatedOn":  "2026-12-28"
                     },
                     {
                         "id":  "pmay-u-2",
