@@ -531,7 +531,7 @@
         </div>
       </div>
 
-      <h3 style="margin:10px 0 12px;color:var(--navy);">Chronological Approvals &amp; Launches (18 Sep 2026 – 26 Dec 2026) · ${delta.length} entries</h3>
+      <h3 style="margin:10px 0 12px;color:var(--navy);">Chronological Approvals &amp; Launches (18 Sep 2026 – ${esc((BASE_DB.meta && BASE_DB.meta.lastUpdated) || "2026-12-28")}) · ${delta.length} entries</h3>
       <div class="timeline">
         ${delta.map(s => `
           <div class="tl-item" onclick="window._app.openDrawer('${esc(s.id)}')">
@@ -688,50 +688,92 @@
     let body = "";
     if (qz.mode === "flashcard") {
       const card = qz.deck[qz.index % qz.deck.length];
+      const cp = getProg(card.id);
+      const pctDone = Math.round(((qz.index + 1) / qz.deck.length) * 100);
       body = `
+        <div class="fc-progress-row">
+          <span>Card ${qz.index + 1} of ${qz.deck.length}</span>
+          <div class="bar-track"><div class="bar-fill" style="width:${pctDone}%;background:linear-gradient(90deg,var(--saffron),var(--emerald));"></div></div>
+          <span>${pctDone}%</span>
+        </div>
         <div class="flashcard-scene">
           <div class="flashcard ${qz.flipped ? 'flipped' : ''}" id="activeFlashcard" onclick="window._app.flipCard()">
-            <div class="fc-face fc-front">
-              <div class="flashcard-front-meta">Card ${qz.index + 1} / ${qz.deck.length} · ${tierLabel(card.tier)} · ${esc(card.status)}</div>
+            <div class="fc-face fc-front tier-${card.tier}">
+              <div class="flashcard-front-meta">
+                <span class="badge badge-t${card.tier}">${tierLabel(card.tier)} · ${card.significanceScore}</span>
+                <span class="badge ${statusClass(card.status)}">${esc(card.status)}</span>
+                ${card.postMySchemeDelta ? '<span class="badge badge-delta">POST-18 SEP</span>' : ''}
+                ${card.mySchemeStatus === 'Missing on myScheme' ? '<span class="badge badge-missing">MISSING</span>' : ''}
+                <span class="badge badge-t4">${esc(cp.status)}</span>
+              </div>
               <h3 class="flashcard-title">${esc(card.name)}</h3>
-              <div style="font-size:16px;color:var(--saffron);font-weight:800;margin-bottom:16px;">${esc(card.acronym)}</div>
-              <p style="color:var(--text-muted);font-size:13px;">Recall: <strong>Nodal Ministry · Outlay · Eligibility · 2 High-Yield Numbers · Implications</strong></p>
-              <div style="margin-top:18px;font-size:11.5px;color:var(--text-faint);">Click card or press <kbd style="background:var(--surface-alt);color:var(--text);border-color:var(--border-strong);">Space</kbd> to flip ↻</div>
+              <div class="fc-acr-pill">${esc(card.acronym)}</div>
+              <p style="margin:0 0 8px;color:var(--text-muted);font-size:12.5px;font-weight:600;">Try to recall before flipping:</p>
+              <div class="fc-prompts">
+                <span class="fc-prompt-pill">Nodal Ministry</span>
+                <span class="fc-prompt-pill">FY 2026–27 / Outlay</span>
+                <span class="fc-prompt-pill">Eligibility &amp; Caps</span>
+                <span class="fc-prompt-pill">2 High-Yield Facts</span>
+                <span class="fc-prompt-pill">Key Implication</span>
+              </div>
+              <div class="fc-flip-cta">
+                <span>Tap card anywhere to reveal answer</span>
+                <span style="color:var(--saffron);font-weight:800;">Flip Card ↻</span>
+              </div>
             </div>
             <div class="fc-face fc-back">
-              <div class="flashcard-front-meta" style="color:var(--emerald);">ANSWER · ${esc(card.ministry)}</div>
-              <p style="margin:0 0 8px;font-size:13px;"><strong>Purpose:</strong> ${esc(card.purpose)}</p>
-              <p style="margin:0 0 8px;font-size:12.5px;"><strong>Outlay / BE 2026-27:</strong> ${esc(card.budget.fy2026_27)} | ${esc(card.budget.totalOutlay)}</p>
-              <p style="margin:0 0 8px;font-size:12.5px;"><strong>Eligibility:</strong> ${esc(card.eligibility)}</p>
-              <ul style="margin:4px 0 0;padding-left:18px;font-size:12.5px;">${(card.examPerspective.highYieldFacts || []).map(h => `<li>${esc(h)}</li>`).join("")}</ul>
+              <div class="flashcard-front-meta" style="color:var(--emerald);margin-bottom:2px;">
+                <span class="badge badge-status-new">ANSWER</span>
+                <span style="color:var(--navy);font-size:11.5px;">${esc(card.ministry)}</span>
+                <span style="margin-left:auto;color:var(--saffron);font-size:11.5px;">${esc(card.acronym)}</span>
+              </div>
+              <p style="margin:0;font-size:13.5px;line-height:1.45;"><strong>Purpose:</strong> ${esc(card.purpose)}</p>
+              <div class="fc-back-grid">
+                <div class="fc-tile"><div class="lbl">FY 2026–27 (BE) &amp; Outlay</div><strong>${esc(card.budget.fy2026_27)}</strong><div style="font-size:11.5px;color:var(--text-muted);margin-top:2px;">${esc(card.budget.totalOutlay)}</div></div>
+                <div class="fc-tile"><div class="lbl">Funding &amp; Eligibility</div><strong>${esc(card.budget.fundingPattern)}</strong><div style="font-size:11.5px;color:var(--text-muted);margin-top:2px;">${esc(card.eligibility)}</div></div>
+              </div>
+              <div class="fc-facts-box">
+                <div style="font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:var(--navy);">High-Yield Exam Facts</div>
+                <ul>${(card.examPerspective.highYieldFacts || []).map(h => `<li>${esc(h)}</li>`).join("")}</ul>
+              </div>
+              <div class="fc-flip-cta" style="padding-top:10px;border-top-style:solid;">
+                <span style="color:var(--text-muted);">Latest: <strong>${esc(card.lastMajorUpdate)}</strong></span>
+                <span style="color:var(--emerald);font-weight:800;">Tap to flip back ↺</span>
+              </div>
             </div>
           </div>
         </div>
-        <div style="display:flex;justify-content:center;gap:9px;margin-top:18px;flex-wrap:wrap;">
+        <div class="fc-controls">
           <button class="btn" onclick="window._app.cardAction('prev')">← Prev</button>
           <button class="btn btn-danger" onclick="window._app.cardRate('${esc(card.id)}','In Progress',2)">Needs Review</button>
           <button class="btn btn-primary" onclick="window._app.cardRate('${esc(card.id)}','Revised',4)">Revised ✓</button>
           <button class="btn btn-emerald" onclick="window._app.cardRate('${esc(card.id)}','Mastered',5)">Mastered ★</button>
+          <button class="btn" onclick="window._app.openDrawer('${esc(card.id)}')">Full Dossier</button>
           <button class="btn" onclick="window._app.cardAction('next')">Next →</button>
         </div>
+        <div class="fc-key-hint">Shortcuts: <kbd>Space</kbd> Flip · <kbd>←</kbd> Prev · <kbd>→</kbd> Next · Click <strong>Full Dossier</strong> for complete implications matrix</div>
       `;
     } else {
       if (qz.qIndex >= qz.qList.length) {
         const scorePct = Math.round((qz.qScore / qz.qList.length) * 100);
-        body = `<div class="panel" style="text-align:center;padding:38px;">
-          <div style="font-size:44px;margin-bottom:6px;">${scorePct >= 80 ? "🏆" : scorePct >= 50 ? "👍" : "📚"}</div>
+        body = `<div class="panel" style="text-align:center;padding:42px 24px;">
+          <div style="font-size:48px;margin-bottom:8px;">${scorePct >= 80 ? "🏆" : scorePct >= 50 ? "👍" : "📚"}</div>
           <h3 style="justify-content:center;font-size:24px;">Quiz Complete: ${qz.qScore} / ${qz.qList.length}</h3>
           <p style="color:var(--text-muted);font-size:14px;">Accuracy: <strong>${scorePct}%</strong></p>
-          <button class="btn btn-primary" onclick="window._app.newQuiz()">Start New 10-Q Quiz</button>
+          <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px;">
+            <button class="btn btn-primary" onclick="window._app.newQuiz()">Start New 10-Q Quiz</button>
+            <button class="btn" onclick="window._app.setQuizMode('flashcard')">Review Flashcards</button>
+          </div>
         </div>`;
       } else {
         const q = qz.qList[qz.qIndex];
-        body = `<div class="panel">
-          <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--saffron);font-weight:800;margin-bottom:8px;">
-            <span>QUESTION ${qz.qIndex + 1} / ${qz.qList.length}</span><span>SCORE: ${qz.qScore}</span>
+        body = `<div class="panel" style="padding:22px 24px;">
+          <div class="fc-progress-row" style="margin-bottom:14px;">
+            <span style="color:var(--saffron);">QUESTION ${qz.qIndex + 1} / ${qz.qList.length}</span>
+            <div class="bar-track"><div class="bar-fill" style="width:${((qz.qIndex)/qz.qList.length)*100}%;background:var(--saffron);"></div></div>
+            <span style="color:var(--emerald);">Score: ${qz.qScore}</span>
           </div>
-          <div class="bar-track" style="margin-bottom:14px;height:6px;"><div class="bar-fill" style="width:${((qz.qIndex)/qz.qList.length)*100}%;background:var(--saffron);"></div></div>
-          <h3 style="font-size:16.5px;line-height:1.4;margin-bottom:16px;">${esc(q.prompt)}</h3>
+          <h3 style="font-size:17px;line-height:1.42;margin:0 0 16px;">${esc(q.prompt)}</h3>
           <div>${q.options.map((opt, idx) => `<button class="quiz-opt" data-opt="${idx}" onclick="window._app.answerQuiz(${idx})">${String.fromCharCode(65+idx)}. ${esc(opt)}</button>`).join("")}</div>
           <div id="quizFeedback" style="margin-top:12px;"></div>
         </div>`;
@@ -739,20 +781,26 @@
     }
 
     document.getElementById("view-quiz").innerHTML = `
-      <div class="page-header"><div><h2>Active Recall — 3D Flashcards &amp; MCQ Quiz</h2><p>Keys in Flashcards: <strong>Space</strong> flip · <strong>←/→</strong> previous/next card.</p></div></div>
       <div class="study-shell">
-        <div class="panel" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px;">
-          <div style="display:flex;gap:6px;">
-            <button class="btn btn-sm ${qz.mode==='flashcard'?'btn-primary':''}" onclick="window._app.setQuizMode('flashcard')">3D Flashcards</button>
-            <button class="btn btn-sm ${qz.mode==='quiz'?'btn-primary':''}" onclick="window._app.setQuizMode('quiz')">MCQ Quiz</button>
+        <div class="study-header">
+          <h2>Active Recall — Flashcards &amp; MCQ Quiz</h2>
+          <p>Quickly test ministry, outlay, purpose, and high-yield exam hooks across your deck.</p>
+        </div>
+        <div class="study-toolbar">
+          <div class="mode-switch">
+            <button class="${qz.mode==='flashcard'?'active':''}" onclick="window._app.setQuizMode('flashcard')">3D Flashcards</button>
+            <button class="${qz.mode==='quiz'?'active':''}" onclick="window._app.setQuizMode('quiz')">MCQ Quiz</button>
           </div>
-          <select id="quizTierSel" style="padding:5px 9px;border-radius:7px;border:1px solid var(--border);background:var(--surface-alt);color:var(--text);font-size:12px;">
-            <option value="all" ${qz.tierFilter==='all'?'selected':''}>All ${state.schemes.length} Schemes</option>
-            <option value="1" ${qz.tierFilter==='1'?'selected':''}>Tier 1 Critical Only</option>
-            <option value="2" ${qz.tierFilter==='2'?'selected':''}>Tier 2 High Priority</option>
-            <option value="post" ${qz.tierFilter==='post'?'selected':''}>Post-18 Sep 2026 Only</option>
-            <option value="bm" ${qz.tierFilter==='bm'?'selected':''}>Bookmarked Only</option>
-          </select>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-sm" onclick="window._app.shuffleStudy()" title="Shuffle deck / new quiz">↻ Shuffle</button>
+            <select id="quizTierSel" style="padding:6px 10px;border-radius:8px;border:1px solid var(--border);background:var(--surface-alt);color:var(--text);font-size:12.5px;font-weight:600;">
+              <option value="all" ${qz.tierFilter==='all'?'selected':''}>All ${state.schemes.length} Schemes</option>
+              <option value="1" ${qz.tierFilter==='1'?'selected':''}>Tier 1 Critical Only</option>
+              <option value="2" ${qz.tierFilter==='2'?'selected':''}>Tier 2 High Priority</option>
+              <option value="post" ${qz.tierFilter==='post'?'selected':''}>Post-18 Sep 2026 Only</option>
+              <option value="bm" ${qz.tierFilter==='bm'?'selected':''}>Bookmarked Only</option>
+            </select>
+          </div>
         </div>
         ${body}
       </div>
@@ -1035,6 +1083,11 @@
     },
     nextQuizQ() { state.quiz.qIndex++; state.quiz.qAnswered = false; renderQuiz(); },
     newQuiz() { buildQuizList(); renderQuiz(); },
+    shuffleStudy() {
+      buildDeck(); buildQuizList();
+      toast(state.quiz.mode === "flashcard" ? "Deck shuffled!" : "Fresh 10-Q quiz ready!");
+      renderQuiz();
+    },
     exportProgress() {
       downloadFile("goi_study_progress_backup.json", JSON.stringify(state.progress, null, 2));
       toast("Exported study progress backup");

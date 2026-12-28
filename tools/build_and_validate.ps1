@@ -93,7 +93,19 @@ $masterObj = [ordered]@{
 $masterJson = $masterObj | ConvertTo-Json -Depth 20
 [System.IO.File]::WriteAllText((Join-Path $DataDir "schemes_db.json"), $masterJson, $Utf8NoBom)
 [System.IO.File]::WriteAllText((Join-Path $DataDir "schemes_db.js"), "window.SCHEMES_DB = $masterJson;`n", $Utf8NoBom)
-Write-Host "2) Wrote data/schemes_db.json and data/schemes_db.js" -ForegroundColor Cyan
+# Auto-bump cache-busting query string in index.html so browsers never serve stale CSS/JS!
+$indexPath = Join-Path $Root "index.html"
+if (Test-Path $indexPath) {
+  $cacheVer = "$(($meta.databaseVersion -replace '[^a-zA-Z0-9-]', ''))-$(Get-Date -Format 'HHmm')"
+  $idxHtml = Get-Content -Path $indexPath -Raw -Encoding UTF8
+  $idxHtml = $idxHtml -replace 'styles\.css(\?v=[^"]*)?', "styles.css?v=$cacheVer"
+  $idxHtml = $idxHtml -replace 'data/schemes_db\.js(\?v=[^"]*)?', "data/schemes_db.js?v=$cacheVer"
+  $idxHtml = $idxHtml -replace 'app\.js(\?v=[^"]*)?', "app.js?v=$cacheVer"
+  [System.IO.File]::WriteAllText($indexPath, $idxHtml, $Utf8NoBom)
+  Write-Host "2) Wrote data/schemes_db.json, schemes_db.js & stamped cache-buster ?v=$cacheVer in index.html" -ForegroundColor Cyan
+} else {
+  Write-Host "2) Wrote data/schemes_db.json and data/schemes_db.js" -ForegroundColor Cyan
+}
 
 # 3) Compute stats for PDF
 $t1 = @($sortedSchemes | Where-Object { $_.tier -eq 1 })
