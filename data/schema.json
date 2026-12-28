@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.govt-schemes-hub/schema.json",
+  "title": "Government of India Schemes Exam Database Schema",
+  "description": "Scalable schema for tracking Central Government schemes from an exam perspective (NABARD, RBI, UPSC, SSC, Regulatory Bodies). Designed to integrate with myScheme.gov.in snapshots and post-snapshot updates.",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "acronym",
+    "ministry",
+    "category",
+    "schemeType",
+    "status",
+    "tier",
+    "significanceScore",
+    "launchDate",
+    "lastMajorUpdate",
+    "purpose",
+    "keyFeatures",
+    "eligibility",
+    "budget",
+    "implications",
+    "examPerspective",
+    "mySchemeStatus",
+    "sources"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "Unique kebab-case identifier used for deduplication and future merge/updates." },
+    "name": { "type": "string" },
+    "acronym": { "type": "string" },
+    "formerName": { "type": ["string", "null"], "description": "Predecessor or earlier scheme name if renamed/merged." },
+    "ministry": { "type": "string" },
+    "implementingAgency": { "type": "string" },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Agriculture, Rural & Environment",
+        "Banking, Financial Services and Insurance",
+        "Business & Entrepreneurship",
+        "Education & Learning",
+        "Health & Wellness",
+        "Housing & Shelter",
+        "Public Safety, Law & Justice",
+        "Science, IT & Communications",
+        "Skills & Employment",
+        "Social welfare & Empowerment",
+        "Sports & Culture",
+        "Transport & Infrastructure",
+        "Travel & Tourism",
+        "Utility & Sanitation",
+        "Women and Child"
+      ]
+    },
+    "secondaryTags": { "type": "array", "items": { "type": "string" } },
+    "schemeType": {
+      "type": "string",
+      "enum": [
+        "Central Sector Scheme",
+        "Centrally Sponsored Scheme",
+        "Statutory / Act-Based",
+        "Policy / Mission / Fund",
+        "Institutional / PSU-Led"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Active",
+        "Newly Launched",
+        "Revamped / Upgraded",
+        "Extended",
+        "Merged / Replaced",
+        "Concluded / Pilot Ended",
+        "Budget Announced"
+      ]
+    },
+    "tier": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4,
+      "description": "1=Critical Flagship (Must-Master), 2=High Priority, 3=Important Sectoral, 4=Emerging / Specialized"
+    },
+    "significanceScore": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "description": "Composite exam significance score based on budget size, beneficiary scale, recent 2025-26 policy news, statutory weight, and multi-exam recurrence."
+    },
+    "priorityRationale": { "type": "string" },
+    "launchDate": { "type": "string", "description": "YYYY-MM-DD or YYYY-MM or YYYY" },
+    "lastMajorUpdate": { "type": "string", "description": "YYYY-MM-DD or YYYY-MM describing latest verified milestone/update." },
+    "horizon": { "type": "string", "description": "Active implementation period or sunset target (e.g., FY 2026-27 to FY 2030-31)." },
+    "purpose": { "type": "string" },
+    "keyFeatures": { "type": "array", "items": { "type": "string" } },
+    "eligibility": { "type": "string" },
+    "exclusions": { "type": "string" },
+    "budget": {
+      "type": "object",
+      "required": ["fy2026_27", "totalOutlay", "fundingPattern"],
+      "properties": {
+        "fy2026_27": { "type": "string" },
+        "totalOutlay": { "type": "string" },
+        "fundingPattern": { "type": "string" }
+      }
+    },
+    "latestMilestone": { "type": "string" },
+    "implications": {
+      "type": "object",
+      "required": ["economic", "social", "governance", "challenges"],
+      "properties": {
+        "economic": { "type": "string" },
+        "social": { "type": "string" },
+        "governance": { "type": "string" },
+        "challenges": { "type": "string" }
+      }
+    },
+    "examPerspective": {
+      "type": "object",
+      "required": ["exams", "highYieldFacts", "sdgLink", "relatedSchemes"],
+      "properties": {
+        "exams": { "type": "array", "items": { "type": "string" } },
+        "highYieldFacts": { "type": "array", "items": { "type": "string" } },
+        "sdgLink": { "type": "string" },
+        "relatedSchemes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "mySchemeStatus": {
+      "type": "string",
+      "enum": [
+        "Listed on myScheme",
+        "Missing on myScheme",
+        "New After 18/09/2026",
+        "Updated After 18/09/2026",
+        "Not Verified on myScheme"
+      ]
+    },
+    "mySchemeUrl": { "type": ["string", "null"] },
+    "inNabard75": { "type": "boolean" },
+    "postMySchemeDelta": { "type": "boolean", "description": "True if launched, Cabinet-approved, renamed, or substantially updated after 2026-09-18." },
+    "sources": { "type": "array", "items": { "type": "string" } },
+    "recordUpdatedOn": { "type": "string", "description": "YYYY-MM-DD when this database record was verified." }
+  }
+}

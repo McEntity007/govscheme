@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GoI Schemes Command Center — Exam Master Tracker (2026–27)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="fallbackWarning" style="display:none;max-width:720px;margin:48px auto;padding:24px;border:2px solid #c97714;border-radius:12px;background:#fff8ec;font-family:Segoe UI,Arial,sans-serif;color:#18212b;">
+    <h2 style="margin:0 0 8px;color:#0f2744;">Interactive Scripts Were Blocked or Missing</h2>
+    <p style="margin:0 0 10px;">It looks like this file was opened inside a preview pane that blocks local JavaScript, or without its sibling files.</p>
+    <p style="margin:0;"><strong>How to open properly:</strong> Double-click <code>Open_App.bat</code> (or right-click <code>index.html</code> → <em>Open with → Google Chrome / Microsoft Edge</em>) directly inside <code>g:\My Drive\ROSNET\Tst_Bench\Govt_Schemes_Hub\</code>.</p>
+  </div>
+  <noscript>
+    <div style="max-width:720px;margin:48px auto;padding:24px;border:2px solid #b4322a;border-radius:12px;background:#fdeceb;font-family:Segoe UI,Arial,sans-serif;">
+      JavaScript is required to run GoI Schemes Hub. Please open <strong>Open_App.bat</strong> or <strong>index.html</strong> in Chrome or Edge.
+    </div>
+  </noscript>
+
+  <div class="app-shell" id="appShell">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-tricolor"><span></span><span></span><span></span></div>
+        <h1>GoI Schemes Hub</h1>
+        <p class="brand-sub">Exam Master Cockpit · 26 Dec 2026</p>
+      </div>
+
+      <nav class="nav-list">
+        <div class="nav-section-label">Workspace</div>
+        <button class="nav-btn active" data-view="overview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          Overview
+          <span class="nav-key">1</span>
+        </button>
+        <button class="nav-btn" data-view="explorer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+          Schemes Explorer
+          <span class="nav-badge" id="navTotalCount">0</span>
+        </button>
+        <button class="nav-btn" data-view="radar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          Post-myScheme Radar
+          <span class="nav-badge alert" id="navDeltaCount">0</span>
+        </button>
+        <button class="nav-btn" data-view="matrix">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 16v-5M12 16V8M17 16v-3"/></svg>
+          Ministries &amp; Sectors
+        </button>
+
+        <div class="nav-section-label">Active Study</div>
+        <button class="nav-btn" data-view="compare">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="8" height="16" rx="1"/><rect x="13" y="4" width="8" height="16" rx="1"/></svg>
+          Compare Schemes
+          <span class="nav-key">5</span>
+        </button>
+        <button class="nav-btn" data-view="quiz">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          Flashcards &amp; Quiz
+          <span class="nav-key">6</span>
+        </button>
+
+        <div class="nav-section-label">Scalability &amp; Data</div>
+        <button class="nav-btn" data-view="manage">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+          Database Manager
+        </button>
+        <button class="nav-btn" data-view="changelog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg>
+          Budget &amp; Update Guide
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-footer-row"><span>myScheme Ref</span><strong>18/09/2026</strong></div>
+        <div class="sidebar-footer-row"><span>DB Version</span><strong id="footerDbVer">v1</strong></div>
+        <div class="sidebar-footer-row"><span>Mastered</span><strong id="footerMastered">0%</strong></div>
+        <div class="sidebar-hint">Shortcuts: <kbd>/</kbd> Search · <kbd>1-6</kbd> Tabs</div>
+      </div>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+        <div class="topbar-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="text" id="globalSearch" placeholder="Search scheme, acronym, ministry, outlay (press / to focus)..." />
+          <kbd class="search-kbd">/</kbd>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn" id="quickRandomBtn" title="Open a random Tier 1/2 scheme to revise">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/></svg>
+            Surprise Me
+          </button>
+          <button class="btn" id="openPdfBtn" title="Open structured PDF compendium">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></svg>
+            PDF
+          </button>
+          <button class="btn" id="themeToggle" title="Toggle Light/Dark theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            Theme
+          </button>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="view-panel active" id="view-overview"></section>
+        <section class="view-panel" id="view-explorer"></section>
+        <section class="view-panel" id="view-radar"></section>
+        <section class="view-panel" id="view-matrix"></section>
+        <section class="view-panel" id="view-compare"></section>
+        <section class="view-panel" id="view-quiz"></section>
+        <section class="view-panel" id="view-manage"></section>
+        <section class="view-panel" id="view-changelog"></section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Scheme Dossier Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop">
+    <aside class="drawer" id="drawerContent" role="dialog" aria-modal="true"></aside>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="data/schemes_db.js"></script>
+  <script src="app.js"></script>
+  <script>
+    setTimeout(function () {
+      if (!window.SCHEMES_DB || !window._app) {
+        var fw = document.getElementById("fallbackWarning");
+        var sh = document.getElementById("appShell");
+        if (fw) fw.style.display = "block";
+        if (sh) sh.style.display = "none";
+      }
+    }, 600);
+  </script>
+</body>
+</html>

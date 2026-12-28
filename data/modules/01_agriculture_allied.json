@@ -1,0 +1,1417 @@
+[
+    {
+        "id":  "pm-kisan",
+        "name":  "Pradhan Mantri Kisan Samman Nidhi",
+        "acronym":  "PM-KISAN",
+        "formerName":  null,
+        "ministry":  "Ministry of Agriculture and Farmers Welfare",
+        "implementingAgency":  "Department of Agriculture \u0026 Farmers Welfare (DBT via PFMS)",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Income Support",
+                              "DBT",
+                              "Small Farmers",
+                              "Flagship"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Extended",
+        "tier":  1,
+        "significanceScore":  98,
+        "priorityRationale":  "India\u0027s largest universal farmer DBT income-support scheme; Cabinet approved 5-year continuation (₹3.15 lakh cr) in July 2026.",
+        "launchDate":  "2019-02-24",
+        "lastMajorUpdate":  "2026-07",
+        "horizon":  "FY 2026-27 to FY 2030-31 (extended)",
+        "purpose":  "Supplement the financial needs of landholding farmer families for procuring agricultural inputs and allied expenses via assured direct income transfers.",
+        "keyFeatures":  [
+                            "₹6,000 per year transferred in 3 equal four-monthly installments of ₹2,000 directly into Aadhaar-seeded bank accounts.",
+                            "100% funded by the Central Government; States/UTs identify eligible landholding families.",
+                            "Mandatory e-KYC (OTP, biometric at CSC, or facial authentication) and land-seeding for installments.",
+                            "AI-powered Kisan e-Mitra chatbot supports multilingual grievance redressal in 11+ languages.",
+                            "Integrated with AgriStack Farmer ID registry under the Digital Agriculture Mission."
+                        ],
+        "eligibility":  "All cultivable landholding farmer families (husband, wife, and minor children) across India, subject to exclusion criteria.",
+        "exclusions":  "Institutional landholders; constitutional post holders; serving/retired Group A/B/C govt employees (except MTS/Group D); pensioners with ≥₹10,000/month; income tax payers; registered professionals (doctors, engineers, lawyers, CAs, architects).",
+        "budget":  {
+                       "fy2026_27":  "₹63,500 crore (BE)",
+                       "totalOutlay":  "₹3,15,000 crore approved for FY 2026-27 to FY 2030-31",
+                       "fundingPattern":  "100% Central Sector (DBT)"
+                   },
+        "latestMilestone":  "Union Cabinet approved continuation for FY 2026-27 to FY 2030-31 with ₹3.15 lakh crore outlay (July 2026).",
+        "implications":  {
+                             "economic":  "Provides liquidity buffer for input purchase (seeds, fertilizers) and lowers distress borrowing from informal moneylenders; fuels rural consumption demand.",
+                             "social":  "Reduces vulnerability of small \u0026 marginal farmers (~86% of Indian holdings); protects dignity with unconditional cash transfer.",
+                             "governance":  "Sets gold standard for leak-proof DBT using JAM Trinity (Jan Dhan–Aadhaar–Mobile) and AgriStack validation.",
+                             "challenges":  "Excludes tenant farmers and landless agricultural labourers; ₹6,000 nominal value has eroded in real terms since 2019; e-KYC \u0026 land-record mismatches cause occasional delays."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "RBI Grade B",
+                                              "UPSC Prelims/Mains",
+                                              "IBPS AFO",
+                                              "SSC CGL"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 24 Feb 2019 from Gorakhpur, UP (effective 1 Dec 2018).",
+                                                       "₹6,000/yr = 3 × ₹2,000 installments.",
+                                                       "FY 2026-27 BE: ₹63,500 cr; 5-yr extension outlay: ₹3.15 lakh cr.",
+                                                       "Exclusion pension cap: ₹10,000/month."
+                                                   ],
+                                "sdgLink":  "SDG 1 (No Poverty), SDG 2 (Zero Hunger)",
+                                "relatedSchemes":  [
+                                                       "pm-kmy",
+                                                       "kcc",
+                                                       "digital-agriculture-mission"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pm-kisan",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "myScheme.gov.in",
+                        "PIB (July 2026)",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-ddky",
+        "name":  "Prime Minister Dhan-Dhaanya Krishi Yojana",
+        "acronym":  "PM-DDKY",
+        "formerName":  null,
+        "ministry":  "Ministry of Agriculture and Farmers Welfare",
+        "implementingAgency":  "DA\u0026FW + NITI Aayog + 11 Central Ministries",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Aspirational Districts",
+                              "Convergence",
+                              "Crop Productivity",
+                              "Flagship"
+                          ],
+        "schemeType":  "Policy / Mission / Fund",
+        "status":  "Newly Launched",
+        "tier":  1,
+        "significanceScore":  94,
+        "priorityRationale":  "Brand-new 6-year flagship agriculture transformation mission modeled on Aspirational Districts Programme; major focus of NABARD/UPSC 2025-26.",
+        "launchDate":  "2025-10-11",
+        "lastMajorUpdate":  "2025-10-11",
+        "horizon":  "FY 2025-26 to FY 2030-31 (6 years)",
+        "purpose":  "Transform 100 low-performing Aspirational Agricultural Districts through saturation-based convergence of 36 existing schemes across 11 ministries.",
+        "keyFeatures":  [
+                            "Covers 100 districts selected on low crop productivity, low cropping intensity, and low agricultural credit disbursement.",
+                            "Every State/UT has at least one district (UP highest with 12, Maharashtra 9, Rajasthan 8, MP 8).",
+                            "Converges 36 Central schemes across 11 Ministries/Departments plus State schemes and private sector partnerships.",
+                            "Five pillars: productivity enhancement, crop diversification \u0026 sustainability, panchayat/block-level storage, irrigation improvement, and short/long-term credit access.",
+                            "District Action Plans (DAPs) prepared by District Dhan-Dhaanya Krishi Samiti chaired by District Collector; ranked monthly by NITI Aayog."
+                        ],
+        "eligibility":  "Farmers and allied-sector producers residing in the 100 notified Aspirational Agricultural Districts (estimated ~1.7 crore farmers).",
+        "exclusions":  "Non-notified districts receive component schemes individually but not PM-DDKY convergence package.",
+        "budget":  {
+                       "fy2026_27":  "₹24,000 crore (annual convergence outlay)",
+                       "totalOutlay":  "₹24,000 crore per year over 6 years (converged outlay)",
+                       "fundingPattern":  "Multi-ministry scheme convergence + State \u0026 private sector"
+                   },
+        "latestMilestone":  "Cabinet approved 16 July 2025; formally launched 11 October 2025; district dashboards active in 2026.",
+        "implications":  {
+                             "economic":  "Raises farm yields and reduces regional agricultural inequality without creating siloed fiscal liabilities.",
+                             "social":  "Targets ~1.7 crore farmers in lagging rainfed/low-credit districts, curbing distress migration.",
+                             "governance":  "Cooperative federalism benchmark: replicates Aspirational Districts competitive dashboard model in agriculture.",
+                             "challenges":  "Complex inter-ministerial coordination across 11 departments; ensuring credit deepening in weak RRB/cooperative belts."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B",
+                                              "IBPS AFO"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "100 districts, 36 schemes, 11 Ministries, 6-year period.",
+                                                       "Annual outlay: ₹24,000 crore; ~1.7 crore farmers.",
+                                                       "3 criteria: low productivity, low cropping intensity, low credit.",
+                                                       "Launched 11 Oct 2025 (approved 16 July 2025)."
+                                                   ],
+                                "sdgLink":  "SDG 2 (Zero Hunger), SDG 10 (Reduced Inequalities)",
+                                "relatedSchemes":  [
+                                                       "pm-kisan",
+                                                       "aif",
+                                                       "pmksy",
+                                                       "kcc"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (July \u0026 Oct 2025)",
+                        "NITI Aayog"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pmfby",
+        "name":  "Pradhan Mantri Fasal Bima Yojana",
+        "acronym":  "PMFBY",
+        "formerName":  "NAIS / MNAIS",
+        "ministry":  "Ministry of Agriculture and Farmers Welfare",
+        "implementingAgency":  "DA\u0026FW + Empanelled General Insurance Companies",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Crop Insurance",
+                              "Climate Resilience",
+                              "Risk Transfer"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  1,
+        "significanceScore":  91,
+        "priorityRationale":  "Cornerstone agricultural risk-mitigation scheme protecting farmers against climate shocks with tech upgrades (YES-TECH, WINDS, CROPIC).",
+        "launchDate":  "2016-01-13",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "Ongoing (revamped voluntary regime since Kharif 2020)",
+        "purpose":  "Provide comprehensive, affordable crop insurance coverage against non-preventable natural risks from pre-sowing to post-harvest stages.",
+        "keyFeatures":  [
+                            "Uniform farmer premium caps: 2% for Kharif, 1.5% for Rabi, and 5% for annual commercial/horticultural crops; balance shared 50:50 by Centre \u0026 States (90:10 for NE States).",
+                            "Voluntary for all farmers including loanee farmers since Kharif 2020 (PMFBY 2.0).",
+                            "Covers prevented sowing, standing crop losses, post-harvest losses (up to 14 days), and localized calamities (hailstorm, landslide, inundation).",
+                            "Tech pillars: YES-TECH (remote sensing yield estimation), WINDS (Weather Information Network Data Systems), CROPIC (crowd-sourced crop photos), and DigiClaim."
+                        ],
+        "eligibility":  "All farmers including sharecroppers and tenant farmers growing notified crops in notified areas.",
+        "exclusions":  "Losses arising from war, nuclear risks, malicious damage, preventable risks, or unnotified crops/areas.",
+        "budget":  {
+                       "fy2026_27":  "₹12,200 crore (BE)",
+                       "totalOutlay":  "Annual subsidy-based allocation (FIIT fund for tech innovations)",
+                       "fundingPattern":  "50:50 Centre–State premium subsidy (90:10 for NE States)"
+                   },
+        "latestMilestone":  "Union Budget 2026-27 allocated ₹12,200 crore; rapid rollout of YES-TECH and WINDS weather stations.",
+        "implications":  {
+                             "economic":  "Stabilizes farm income and protects rural bank balance sheets from weather-induced NPAs.",
+                             "social":  "Shields marginal cultivators from climate disasters and prevents debt traps.",
+                             "governance":  "Shift to satellite/weather-station triggers cuts moral hazard and speeds up claim settlement via DigiClaim.",
+                             "challenges":  "State-level delays in releasing premium share stall claims; high actuarial premiums in drought-prone belts; limited awareness among non-loanee farmers."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS AFO",
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Premium caps: 2% Kharif, 1.5% Rabi, 5% Commercial/Horticulture.",
+                                                       "FY 2026-27 BE: ₹12,200 crore.",
+                                                       "Post-harvest cover: up to 14 days after harvest.",
+                                                       "Tech tools: YES-TECH, WINDS, CROPIC, FIIT (Fund for Innovation \u0026 Technology)."
+                                                   ],
+                                "sdgLink":  "SDG 2 (Zero Hunger), SDG 13 (Climate Action)",
+                                "relatedSchemes":  [
+                                                       "kcc",
+                                                       "pmksy",
+                                                       "mission-mausam"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmfby",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "kcc",
+        "name":  "Kisan Credit Card Scheme (with Modified Interest Subvention Scheme)",
+        "acronym":  "KCC / MISS",
+        "formerName":  null,
+        "ministry":  "Ministry of Agriculture and Farmers Welfare",
+        "implementingAgency":  "Commercial Banks, RRBs, Cooperative Banks (monitored by RBI \u0026 NABARD)",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Agri Credit",
+                              "Interest Subvention",
+                              "Animal Husbandry",
+                              "Fisheries"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Revamped / Upgraded",
+        "tier":  1,
+        "significanceScore":  92,
+        "priorityRationale":  "Backbone of short-term institutional agri-credit; collateral-free limit raised to ₹2 lakh and MISS limit proposed up to ₹5 lakh.",
+        "launchDate":  "1998-08",
+        "lastMajorUpdate":  "2025-02",
+        "horizon":  "Ongoing",
+        "purpose":  "Deliver timely, adequate, hassle-free short-term institutional credit for crop cultivation, post-harvest needs, and allied activities at concessional rates.",
+        "keyFeatures":  [
+                            "Collateral-free short-term agricultural loan limit enhanced to ₹2 lakh per borrower (effective Jan 2025).",
+                            "Union Budget 2025-26 announced enhancing MISS short-term KCC loan limit from ₹3 lakh to ₹5 lakh.",
+                            "Under MISS: banks receive 1.5% interest subvention; prompt repayers get 3% Prompt Repayment Incentive (PRI), yielding an effective 4% p.a. interest rate.",
+                            "Extended to Animal Husbandry \u0026 Fisheries farmers (₹2 lakh standalone allied limit) and integrated with Kisan Rin Portal (KRP) for digital claims."
+                        ],
+        "eligibility":  "Individual/joint owner-cultivators, tenant farmers, oral lessees, sharecroppers, SHGs/JLGs of farmers, dairy/poultry/fishery farmers.",
+        "exclusions":  "Willful defaulters or borrowers without eligible farming/allied activity certification.",
+        "budget":  {
+                       "fy2026_27":  "Covered under MISS annual budgetary allocation",
+                       "totalOutlay":  "Demand-driven short-term credit subvention (crores of accounts active)",
+                       "fundingPattern":  "100% Central Interest Subvention via RBI \u0026 NABARD"
+                   },
+        "latestMilestone":  "Collateral-free limit enhanced to ₹2 lakh; Budget 2025-26 announced raising MISS limit to ₹5 lakh; Kisan Rin Portal scaling.",
+        "implications":  {
+                             "economic":  "Formalizes rural credit, reduces reliance on high-cost moneylenders, and boosts working capital in allied sectors.",
+                             "social":  "Empowers smallholders, dairy farmers, and fishers with flexible revolving credit and RuPay Kisan Card access.",
+                             "governance":  "Kisan Rin Portal eliminates manual claim backlog and speeds reconciliation between banks and Centre.",
+                             "challenges":  "Misuse of subsidized credit for non-farm purposes; regional concentration (South/West vs East/NE); documentation barriers for oral tenants."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "RBI Grade B",
+                                              "IBPS AFO",
+                                              "UPSC Prelims"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 1998 on R.V. Gupta Committee recommendation.",
+                                                       "Effective interest rate on prompt repayment: 4% p.a. (7% − 3% PRI).",
+                                                       "Collateral-free limit raised to ₹2 lakh; MISS limit hiked from ₹3L to ₹5L.",
+                                                       "Portal: Kisan Rin Portal (KRP)."
+                                                   ],
+                                "sdgLink":  "SDG 2 (Zero Hunger), SDG 8 (Decent Work)",
+                                "relatedSchemes":  [
+                                                       "pm-kisan",
+                                                       "pmfby",
+                                                       "pm-ddky"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/kcc",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)",
+                        "RBI",
+                        "Union Budget 2025-26"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "digital-agriculture-mission",
+        "name":  "Digital Agriculture Mission",
+        "acronym":  "DAM",
+        "formerName":  null,
+        "ministry":  "Ministry of Agriculture and Farmers Welfare",
+        "implementingAgency":  "DA\u0026FW + State Govts + NIC/ISRO",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "AgriStack",
+                              "DPI",
+                              "AI",
+                              "Precision Farming"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  89,
+        "priorityRationale":  "Creates Digital Public Infrastructure (AgriStack / Farmer ID) for Indian agriculture — foundational reform across credit, insurance \u0026 DBT.",
+        "launchDate":  "2024-09-02",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "FY 2021-22 to FY 2025-26 (active rollout continuing into 2026-27)",
+        "purpose":  "Build an inclusive Digital Public Infrastructure (DPI) for agriculture enabling paperless crop loans, accurate insurance claims, and AI-driven advisories.",
+        "keyFeatures":  [
+                            "Three core DPI pillars: AgriStack, Krishi Decision Support System (DSS), and Comprehensive Soil Fertility \u0026 Profile Maps.",
+                            "AgriStack comprises 3 registries: Farmers\u0027 Registry (unique \u0027Kisan Ki Pehchaan\u0027 / Farmer ID), Geo-referenced Village Maps, and Crop Sown Registry (Digital Crop Survey).",
+                            "Targets 11 crore Farmer IDs across States/UTs (linked with PM-KISAN \u0026 land records).",
+                            "Krishi DSS integrates satellite, weather, groundwater, and soil data for drought monitoring and crop-yield modeling."
+                        ],
+        "eligibility":  "Open to all farmers through State AgriStack registries; Krishi DSS accessible to researchers, banks, insurers, and Agri-tech startups.",
+        "exclusions":  "Federated consent-based architecture protects individual data privacy.",
+        "budget":  {
+                       "fy2026_27":  "Phased outlay release from approved ₹2,817 crore",
+                       "totalOutlay":  "₹2,817 crore (Central share: ₹1,940 crore; State share: ₹877 crore)",
+                       "fundingPattern":  "Central Sector Scheme with State implementation support"
+                   },
+        "latestMilestone":  "Rapid scaling of Farmer IDs and Digital Crop Surveys across major agrarian states during 2025-26.",
+        "implications":  {
+                             "economic":  "Enables instant KCC sanction (~30 min), cuts crop-insurance verification costs, and powers precision input application.",
+                             "social":  "Empowers small farmers with tailored multilingual advisories and transparent eligibility across schemes.",
+                             "governance":  "Applies Aadhaar/UPI-style DPI paradigm to agriculture, eliminating ghost beneficiaries and manual patwari errors.",
+                             "challenges":  "Data privacy safeguards; digital literacy gaps; uneven land-record digitization in NE and hill states."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "RBI Grade B",
+                                              "UPSC Prelims/Mains",
+                                              "IBPS AFO"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Total outlay: ₹2,817 cr (Central ₹1,940 cr).",
+                                                       "3 pillars: AgriStack, Krishi DSS, Soil Profile Maps.",
+                                                       "3 AgriStack registries: Farmers\u0027 Registry, Geo-referenced Village Maps, Crop Sown Registry.",
+                                                       "Target: 11 crore Farmer IDs."
+                                                   ],
+                                "sdgLink":  "SDG 2, SDG 9 (Industry, Innovation \u0026 Infrastructure)",
+                                "relatedSchemes":  [
+                                                       "pm-kisan",
+                                                       "soil-health-card",
+                                                       "dilrmp"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "aif",
+        "name":  "Agriculture Infrastructure Fund",
+        "acronym":  "AIF",
+        "formerName":  null,
+        "ministry":  "Ministry of Agriculture and Farmers Welfare",
+        "implementingAgency":  "DA\u0026FW + NABARD + Participating Lending Institutions",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Post-Harvest",
+                              "Cold Storage",
+                              "Credit Guarantee",
+                              "Infrastructure"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Extended",
+        "tier":  2,
+        "significanceScore":  84,
+        "priorityRationale":  "₹1 lakh crore medium-to-long-term financing facility for post-harvest \u0026 community farm assets; expanded to FPOs, PACS \u0026 viable farming assets.",
+        "launchDate":  "2020-07-08",
+        "lastMajorUpdate":  "2025-12",
+        "horizon":  "FY 2020-21 to FY 2032-33 (interest subvention up to 7 years)",
+        "purpose":  "Mobilize medium-to-long-term debt financing for post-harvest management infrastructure and community farming assets to cut farm-gate losses.",
+        "keyFeatures":  [
+                            "₹1 lakh crore loan corpus disbursed via banks/FIs with 3% p.a. interest subvention (up to ₹2 crore loan limit per project for max 7 years).",
+                            "Credit guarantee coverage under CGTMSE/NABSanrakshan for loans up to ₹2 crore (fee borne by Government).",
+                            "Expanded scope (2024): includes viable farming assets for community use, integrated primary-secondary processing, and PM-KUSUM Component A convergence.",
+                            "Convergence pillar for World\u0027s Largest Grain Storage Plan at PACS level."
+                        ],
+        "eligibility":  "Farmers, FPOs, PACS, SHGs, JLGs, Agri-entrepreneurs, Startups, Marketing Cooperative Societies, APMCs, State/Central agencies, PPPs.",
+        "exclusions":  "Individual-only standalone production assets not forming viable community/post-harvest infrastructure.",
+        "budget":  {
+                       "fy2026_27":  "Central interest subvention \u0026 CGTMSE fee support (~₹10,736 cr budgetary envelope over life)",
+                       "totalOutlay":  "₹1,00,000 crore credit facility (budgetary support ₹10,736 cr)",
+                       "fundingPattern":  "100% Central interest subvention \u0026 credit guarantee fee"
+                   },
+        "latestMilestone":  "Expanded eligible projects list and deep convergence with PACS godown construction across states.",
+        "implications":  {
+                             "economic":  "Curtails post-harvest losses (~15-16% in perishables) and crowds in private capital into cold chains \u0026 warehouses.",
+                             "social":  "Creates rural off-farm jobs and raises farmers\u0027 price realization through storage instead of distress sale.",
+                             "governance":  "Leverages bank credit appraisal + digital portal transparency rather than pure grant giveaways.",
+                             "challenges":  "Concentration in top agri states (MP, Maharashtra, UP); smaller PACS struggle with bankable DPRs."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS AFO",
+                                              "RBI Grade B",
+                                              "UPSC Prelims"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "₹1 lakh crore financing facility; 3% interest subvention up to ₹2 crore.",
+                                                       "Tenure: FY 2020-21 to FY 2032-33; max subvention 7 years.",
+                                                       "Credit guarantee fee borne by GoI up to ₹2 crore."
+                                                   ],
+                                "sdgLink":  "SDG 2, SDG 9, SDG 12 (Responsible Consumption)",
+                                "relatedSchemes":  [
+                                                       "worlds-largest-grain-storage",
+                                                       "pm-fme",
+                                                       "fpo-10000"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/aif",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pmksy-agri",
+        "name":  "Pradhan Mantri Krishi Sinchayee Yojana",
+        "acronym":  "PMKSY",
+        "formerName":  null,
+        "ministry":  "Ministry of Agriculture and Farmers Welfare",
+        "implementingAgency":  "Ministry of Jal Shakti (AIBP/HKKP) + DoLR (Watershed) + DA\u0026FW (PDMC)",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Irrigation",
+                              "Micro-Irrigation",
+                              "Watershed",
+                              "Per Drop More Crop"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  82,
+        "priorityRationale":  "Flagship irrigation \u0026 water-use efficiency mission (\u0027Har Khet Ko Pani\u0027 \u0026 \u0027Per Drop More Crop\u0027) vital for NABARD ARD \u0026 climate resilience.",
+        "launchDate":  "2015-07-01",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "Extended through 2025-26 with active FY 2026-27 BE",
+        "purpose":  "Expand cultivable area under assured irrigation, improve on-farm water use efficiency, and promote precision micro-irrigation and watershed conservation.",
+        "keyFeatures":  [
+                            "Three main components: AIBP (Accelerated Irrigation Benefits Programme), Har Khet Ko Pani (HKKP — CADWM, SMI, RRR), and Watershed Development (WDC-PMKSY 2.0).",
+                            "Per Drop More Crop (PDMC) promoted under RKVY for drip \u0026 sprinkler micro-irrigation (55% subsidy for small/marginal, 45% for others).",
+                            "Dedicated Micro Irrigation Fund (MIF) of ₹10,000 crore hosted with NABARD.",
+                            "Convergence with VB-G RAM G / water security works at Gram Panchayat level."
+                        ],
+        "eligibility":  "State Governments for AIBP/HKKP/Watershed; all farmers eligible for PDMC micro-irrigation subsidies (priority to small/marginal).",
+        "exclusions":  "Beneficiaries who already availed micro-irrigation subsidy on same land within locked cooling period (typically 7 years).",
+        "budget":  {
+                       "fy2026_27":  "₹6,587 crore (BE)",
+                       "totalOutlay":  "₹93,068.56 crore (15th FC cycle 2021-26 approved outlay)",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 100% UTs)"
+                   },
+        "latestMilestone":  "Union Budget 2026-27 allocated ₹6,587 crore for PMKSY.",
+        "implications":  {
+                             "economic":  "Raises cropping intensity, reduces drought shocks, and saves 30-50% water \u0026 fertilizer via fertigation.",
+                             "social":  "Uplifts rainfed smallholders in semi-arid peninsular and central India.",
+                             "governance":  "Integrated water basin approach combining supply (AIBP) and demand (PDMC) management.",
+                             "challenges":  "Time/cost overruns in major AIBP projects; uneven adoption of drip systems due to high upfront capital cost."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "IBPS AFO"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 1 July 2015; motto: \u0027Har Khet Ko Pani\u0027 \u0026 \u0027More Crop Per Drop\u0027.",
+                                                       "FY 2026-27 BE: ₹6,587 crore.",
+                                                       "Micro Irrigation Fund (NABARD): ₹10,000 cr (doubled from ₹5,000 cr).",
+                                                       "PDMC subsidy: 55% small/marginal, 45% other farmers."
+                                                   ],
+                                "sdgLink":  "SDG 6 (Clean Water), SDG 2 (Zero Hunger)",
+                                "relatedSchemes":  [
+                                                       "atal-bhujal",
+                                                       "pm-ddky",
+                                                       "vb-g-ram-g"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmksy-pdmc",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "fpo-10000",
+        "name":  "Formation and Promotion of 10,000 Farmer Producer Organizations",
+        "acronym":  "10,000 FPOs",
+        "formerName":  null,
+        "ministry":  "Ministry of Agriculture and Farmers Welfare",
+        "implementingAgency":  "SFAC, NCDCs, NABARD \u0026 State Implementing Agencies (CBBOs)",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "FPO",
+                              "Collectivization",
+                              "Market Linkage",
+                              "Milestone Achieved"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Extended",
+        "tier":  2,
+        "significanceScore":  80,
+        "priorityRationale":  "Hit its landmark 10,000 registered FPO milestone; key institutional reform for aggregating smallholders \u0026 NABARD flagship.",
+        "launchDate":  "2020-02-29",
+        "lastMajorUpdate":  "2025-12",
+        "horizon":  "FY 2019-20 to FY 2027-28 (5-year handholding per FPO)",
+        "purpose":  "Organize small and marginal farmers into collective FPOs to unlock economies of scale in input procurement, processing, credit access, and direct marketing.",
+        "keyFeatures":  [
+                            "Target of registering 10,000 FPOs achieved; handholding support continues via Cluster-Based Business Organizations (CBBOs).",
+                            "Financial package per FPO: up to ₹18 lakh management cost support over 3 years.",
+                            "Matching Equity Grant up to ₹2,000 per farmer member, capped at ₹15 lakh per FPO.",
+                            "Credit Guarantee Facility up to ₹2 crore project loan per FPO (via NABSanrakshan / NCDC).",
+                            "Active onboarding onto e-NAM, ONDC, and GeM for direct buyer-seller trade."
+                        ],
+        "eligibility":  "Minimum 300 farmer members per FPO in plain areas and 100 in NE/Hilly areas; registered under Companies Act or Cooperative Societies Act.",
+        "exclusions":  "Non-farmer commercial traders cannot control FPO shareholding.",
+        "budget":  {
+                       "fy2026_27":  "Ongoing handholding from ₹6,865 crore total outlay",
+                       "totalOutlay":  "₹6,865 crore (FY 2019-20 to FY 2027-28)",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "Crossed 10,000 registered FPOs milestone; rapid integration with ONDC and e-NAM.",
+        "implications":  {
+                             "economic":  "Raises farmer bargaining power, lowers input costs 15–20%, and improves farm-gate price realization.",
+                             "social":  "Empowers women farmers (dedicated women-led FPOs) and promotes democratic rural entrepreneurship.",
+                             "governance":  "Builds institutional social capital beyond subsidies via corporate-style compliance.",
+                             "challenges":  "Weak professional management, working-capital bottlenecks, and commercial sustainability after 3-year handholding ends."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS AFO",
+                                              "UPSC Prelims/Mains"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Total outlay: ₹6,865 crore.",
+                                                       "Min members: 300 (plains), 100 (hilly/NE).",
+                                                       "Support: ₹18L management (3 yrs), ₹15L equity grant, ₹2 cr credit guarantee.",
+                                                       "Milestone: 10,000 FPOs registered."
+                                                   ],
+                                "sdgLink":  "SDG 2, SDG 8, SDG 10",
+                                "relatedSchemes":  [
+                                                       "e-nam",
+                                                       "aif",
+                                                       "pm-fme"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "soil-health-card",
+        "name":  "Soil Health Card Scheme (Soil Health \u0026 Fertility)",
+        "acronym":  "SHC",
+        "formerName":  null,
+        "ministry":  "Ministry of Agriculture and Farmers Welfare",
+        "implementingAgency":  "DA\u0026FW + State Agriculture Departments",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Soil Health",
+                              "Fertilizer Balance",
+                              "Krishi Sakhi",
+                              "Sustainability"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  77,
+        "priorityRationale":  "Crossed 25–26 crore cards issued; merged under RKVY Soil Health \u0026 Fertility component with Krishi Sakhi integration.",
+        "launchDate":  "2015-02-19",
+        "lastMajorUpdate":  "2026-03",
+        "horizon":  "Ongoing (under RKVY-RAFTAAR umbrella)",
+        "purpose":  "Assess soil nutrient status periodically and issue crop-wise fertilizer recommendations to promote balanced nutrient use and curb overuse of urea.",
+        "keyFeatures":  [
+                            "Tests 12 soil parameters: Macronutrients (N, P, K), Secondary (S), Micronutrients (Zn, Fe, Cu, Mn, Bo), and Physical (pH, EC, OC).",
+                            "Village-level soil testing labs operated by rural youth and Krishi Sakhis (SHG women).",
+                            "GIS-based digital soil fertility mapping at 1:10,000 scale integrated into Digital Agriculture Mission.",
+                            "Cumulative distribution crossed 25–26 crore Soil Health Cards."
+                        ],
+        "eligibility":  "All landholding farmers across India.",
+        "exclusions":  "Non-agricultural commercial plots.",
+        "budget":  {
+                       "fy2026_27":  "Funded under RKVY Soil Health \u0026 Fertility vertical",
+                       "totalOutlay":  "Annual RKVY allocations to States/UTs",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly)"
+                   },
+        "latestMilestone":  "Crossed 25–26 crore Soil Health Cards issued; Krishi Sakhi integration driving village-level testing.",
+        "implications":  {
+                             "economic":  "Saves fertilizer cost and optimizes crop yields while easing Centre\u0027s massive fertilizer subsidy bill.",
+                             "social":  "Creates livelihood opportunities for rural youth and SHG women as Village Lab entrepreneurs.",
+                             "governance":  "Data-driven agronomy moving away from blanket fertilizer application.",
+                             "challenges":  "Urea subsidy distortion still tilts N:P:K ratio away from ideal 4:2:1; follow-up adoption by small farmers remains patchy."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS AFO",
+                                              "UPSC Prelims"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 19 Feb 2015 at Suratgarh, Rajasthan (slogan: \u0027Swasth Dhara, Khet Hara\u0027).",
+                                                       "12 parameters tested (N, P, K, S, Zn, Fe, Cu, Mn, Bo, pH, EC, OC).",
+                                                       "25–26+ crore cards distributed."
+                                                   ],
+                                "sdgLink":  "SDG 2, SDG 15 (Life on Land)",
+                                "relatedSchemes":  [
+                                                       "digital-agriculture-mission",
+                                                       "pm-ddky"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/shcs",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "e-nam",
+        "name":  "National Agriculture Market",
+        "acronym":  "e-NAM",
+        "formerName":  null,
+        "ministry":  "Ministry of Agriculture and Farmers Welfare",
+        "implementingAgency":  "Small Farmers\u0027 Agribusiness Consortium (SFAC)",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Agri Marketing",
+                              "Digital Mandi",
+                              "Price Discovery"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  76,
+        "priorityRationale":  "Pan-India electronic trading portal unifying physical APMC mandis for transparent price discovery.",
+        "launchDate":  "2016-04-14",
+        "lastMajorUpdate":  "2026-01",
+        "horizon":  "Ongoing (Platform of Platforms expansion)",
+        "purpose":  "Create a unified national market for agricultural commodities by networking existing APMC mandis electronically (\u0027One Nation, One Market\u0027).",
+        "keyFeatures":  [
+                            "Networks 1,400+ physical APMC mandis across States/UTs for online bidding, assaying, and e-payments.",
+                            "Launched \u0027Platform of Platforms (PoP)\u0027 integrating private agri-tech service providers (logistics, assaying, warehousing, fintech).",
+                            "Supports FPO module (direct trading from collection centers without bringing produce to mandi).",
+                            "Inter-state trade enabled alongside WDRA warehouse-based trading (e-NWR)."
+                        ],
+        "eligibility":  "Farmers, FPOs, licensed traders, commission agents, and institutional buyers in participating States/UTs (states must amend APMC acts for single licence, single-point levy, e-trading).",
+        "exclusions":  "Mandis in states that have not adopted mandatory APMC reform prerequisites.",
+        "budget":  {
+                       "fy2026_27":  "Funded under Central Sector Market Support (₹75L hardware grant per mandi)",
+                       "totalOutlay":  "Demand-driven mandi onboarding grants (₹75 lakh/mandi)",
+                       "fundingPattern":  "100% Central Sector (free software + ₹75L grant/APMC)"
+                   },
+        "latestMilestone":  "Expanding Platform of Platforms and FPO/e-NWR integration across participating states.",
+        "implications":  {
+                             "economic":  "Reduces intermediation spreads, lowers cartelization, and improves price discovery.",
+                             "social":  "Empowers remote producers with direct e-payment into bank accounts.",
+                             "governance":  "Digitizes archaic mandi auctions without forcing wholesale statutory abolition.",
+                             "challenges":  "Physical assaying bottlenecks; low inter-state trade volumes due to logistics \u0026 trust barriers."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS AFO",
+                                              "UPSC Prelims/Mains"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 14 April 2016; Lead agency: SFAC.",
+                                                       "3 mandatory state reforms: single trading licence, single-point levy, e-auction.",
+                                                       "₹75 lakh hardware/assaying grant per APMC mandi.",
+                                                       "Includes Platform of Platforms (PoP)."
+                                                   ],
+                                "sdgLink":  "SDG 2, SDG 9",
+                                "relatedSchemes":  [
+                                                       "fpo-10000",
+                                                       "worlds-largest-grain-storage"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/e-nam",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)",
+                        "enam.gov.in"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "smam",
+        "name":  "Sub-Mission on Agricultural Mechanization",
+        "acronym":  "SMAM",
+        "formerName":  null,
+        "ministry":  "Ministry of Agriculture and Farmers Welfare",
+        "implementingAgency":  "DA\u0026FW + State Agriculture Departments (via RKVY)",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Mechanization",
+                              "Drones",
+                              "Custom Hiring Centres"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  4,
+        "significanceScore":  71,
+        "priorityRationale":  "Drives farm mechanization \u0026 Kisan Drone adoption among smallholders via Custom Hiring Centres.",
+        "launchDate":  "2014-04",
+        "lastMajorUpdate":  "2025-12",
+        "horizon":  "Ongoing (under RKVY umbrella)",
+        "purpose":  "Increase reach of farm mechanization to small/marginal farmers and low-power regions via subsidies, Custom Hiring Centres (CHCs), and drone technology.",
+        "keyFeatures":  [
+                            "Subsidy up to 40–50% for individuals (50% for SC/ST/small/marginal/women) on agricultural machinery.",
+                            "40% subsidy for establishing Custom Hiring Centres (CHCs) and Farm Machinery Banks (up to 80% for village FMBs up to ₹10L).",
+                            "Dedicated Kisan Drone grants: 100% up to ₹10L for public institutes, 75% for FPOs, 50% (max ₹5L) for SC/ST/women/small farmers, 40% (max ₹4L) for others.",
+                            "Complements Namo Drone Didi for women SHGs."
+                        ],
+        "eligibility":  "Individual farmers, FPOs, Cooperatives, SHGs, rural entrepreneurs, and State agencies.",
+        "exclusions":  "Duplicate subsidy on identical equipment within specified cooling period.",
+        "budget":  {
+                       "fy2026_27":  "Integrated under RKVY allocations",
+                       "totalOutlay":  "Annual demand-driven State allocations under RKVY",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 100% Central for institutes)"
+                   },
+        "latestMilestone":  "Integrated with PACS grain-storage convergence and scaling Kisan Drone demonstrations.",
+        "implications":  {
+                             "economic":  "Mitigates rural labour shortages and raises cropping timeliness \u0026 yields.",
+                             "social":  "Reduces drudgery, especially for women agricultural workers.",
+                             "governance":  "CHC model solves the fragmentation barrier of buying expensive machines on tiny plots.",
+                             "challenges":  "Uneven farm-power availability (Punjab/Haryana high vs East/NE low); maintenance ecosystems for drones."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS AFO"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Kisan Drone subsidy: 75% FPOs, 50% (up to ₹5L) SC/ST/women/small farmers, 100% (up to ₹10L) institutes.",
+                                                       "Farm Machinery Bank subsidy up to 80%."
+                                                   ],
+                                "sdgLink":  "SDG 2, SDG 9",
+                                "relatedSchemes":  [
+                                                       "worlds-largest-grain-storage",
+                                                       "day-nrlm"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/smam",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-kmy",
+        "name":  "Pradhan Mantri Kisan Maan-Dhan Yojana",
+        "acronym":  "PM-KMY",
+        "formerName":  null,
+        "ministry":  "Ministry of Agriculture and Farmers Welfare",
+        "implementingAgency":  "LIC of India (Fund Manager) + CSCs",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Farmer Pension",
+                              "Social Security",
+                              "Voluntary"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  75,
+        "priorityRationale":  "Assured ₹3,000/month old-age pension for small \u0026 marginal farmers; crossed ~24.96 lakh enrolments.",
+        "launchDate":  "2019-09-12",
+        "lastMajorUpdate":  "2026-03",
+        "horizon":  "Ongoing",
+        "purpose":  "Provide old-age social security through an assured monthly pension of ₹3,000 after attaining age 60 to small and marginal landholding farmers.",
+        "keyFeatures":  [
+                            "Voluntary \u0026 contributory: farmer pays ₹55 to ₹200/month (depending on entry age 18–40); Central Govt contributes equal 1:1 matching share.",
+                            "Assured pension of ₹3,000/month after age 60; 50% family pension to spouse after beneficiary\u0027s death.",
+                            "PM-KISAN beneficiaries can opt to pay contribution directly from PM-KISAN installments."
+                        ],
+        "eligibility":  "Small and marginal farmers (up to 2 hectares cultivable land) aged 18 to 40 years.",
+        "exclusions":  "Farmers covered under NPS, ESIC, EPFO, PM-SYM, PM-LVM, income-tax payers, or high-income institutional/professional exclusions matching PM-KISAN.",
+        "budget":  {
+                       "fy2026_27":  "Annual Central matching contribution grant",
+                       "totalOutlay":  "Matching contribution (₹10,774.5 cr initial 3-yr approval; ongoing)",
+                       "fundingPattern":  "50:50 Farmer + Central Government (100% Central subsidy portion)"
+                   },
+        "latestMilestone":  "Crossed ~24.96 lakh farmer enrolments nationwide.",
+        "implications":  {
+                             "economic":  "Formalizes long-term pension savings in informal agrarian households.",
+                             "social":  "Dignified old-age income floor preventing elderly poverty.",
+                             "governance":  "Uses LIC fund management \u0026 CSC grassroots outreach.",
+                             "challenges":  "Enrolment still modest relative to ~12 crore small/marginal farmers; ₹3,000 nominal value faces inflation erosion."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS AFO",
+                                              "RBI Grade B",
+                                              "SSC"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 12 Sept 2019 from Ranchi, Jharkhand.",
+                                                       "Entry age: 18–40 yrs; land ≤ 2 ha; monthly contribution ₹55–₹200.",
+                                                       "Assured pension: ₹3,000/month at age 60; Fund Manager: LIC.",
+                                                       "Enrolments: ~24.96 lakh+."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 2",
+                                "relatedSchemes":  [
+                                                       "pm-kisan",
+                                                       "pm-sym",
+                                                       "apy"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmkmy",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pmmsy",
+        "name":  "Pradhan Mantri Matsya Sampada Yojana",
+        "acronym":  "PMMSY",
+        "formerName":  null,
+        "ministry":  "Ministry of Fisheries, Animal Husbandry and Dairying",
+        "implementingAgency":  "Department of Fisheries",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Blue Economy",
+                              "Fisheries",
+                              "Aquaculture",
+                              "Flagship"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Extended",
+        "tier":  2,
+        "significanceScore":  87,
+        "priorityRationale":  "India\u0027s largest-ever fisheries scheme driving the Blue Revolution; received highest-ever annual allocation of ₹2,500 cr in Budget 2026-27.",
+        "launchDate":  "2020-09-10",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "FY 2020-21 to FY 2025-26 (extended operational works \u0026 record FY26-27 BE)",
+        "purpose":  "Bring ecologically healthy, economically viable, and socially inclusive growth to India\u0027s fisheries \u0026 aquaculture sector (\u0027Blue Revolution\u0027).",
+        "keyFeatures":  [
+                            "Targets doubling fishers\u0027 incomes, cutting post-harvest losses from 20–25% to ~10%, boosting exports to ₹1 lakh crore, and creating ~55 lakh jobs.",
+                            "Integrates Climate Resilient Coastal Fishermen Villages (CRCFVs), Sagar Mitras, and Fisheries Start-up incubation.",
+                            "Subsidy: 40% General, 60% SC/ST/Women under beneficiary-oriented projects.",
+                            "Complementary sub-scheme PM-MKSSY formalizes unorganized value chains."
+                        ],
+        "eligibility":  "Fishers, fish farmers, SHGs/JLGs, Fish Farmers Producer Organizations (FFPOs), cooperatives, startups, and private entrepreneurs.",
+        "exclusions":  "Unsustainable/banned destructive fishing gear projects.",
+        "budget":  {
+                       "fy2026_27":  "₹2,500 crore (BE — highest-ever annual allocation)",
+                       "totalOutlay":  "₹20,050 crore total investment (Central ₹9,407 cr, State ₹4,880 cr, Beneficiary ₹5,763 cr)",
+                       "fundingPattern":  "CS + CSS components (60:40 general, 90:10 NE/Hilly, 100% UTs)"
+                   },
+        "latestMilestone":  "Union Budget 2026-27 provided record ₹2,500 crore allocation for PMMSY.",
+        "implications":  {
+                             "economic":  "Transforms India into a top global seafood exporter and boosts inland aquaculture productivity.",
+                             "social":  "Uplifts marginalized coastal communities and women fish vendors through insurance \u0026 safety kits.",
+                             "governance":  "Combines beneficiary subsidies with cold-chain infrastructure and digital traceability.",
+                             "challenges":  "Disease outbreaks in shrimp farming, coastal climate risk, and fragmented cold-chain compliance."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS AFO",
+                                              "UPSC Prelims/Mains"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Total outlay: ₹20,050 crore (launched 10 Sept 2020).",
+                                                       "FY 2026-27 BE: ₹2,500 crore (highest-ever).",
+                                                       "Subsidy: 40% General, 60% SC/ST/Women.",
+                                                       "Exports target: ₹1 lakh crore; post-harvest loss reduction to 10%."
+                                                   ],
+                                "sdgLink":  "SDG 14 (Life Below Water), SDG 1, SDG 2",
+                                "relatedSchemes":  [
+                                                       "pm-mkssy",
+                                                       "fidf"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmmsy",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-mkssy",
+        "name":  "Pradhan Mantri Matsya Kisan Samridhi Sah-Yojana",
+        "acronym":  "PM-MKSSY",
+        "formerName":  null,
+        "ministry":  "Ministry of Fisheries, Animal Husbandry and Dairying",
+        "implementingAgency":  "Department of Fisheries (via NFDP)",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Fisheries",
+                              "NFDP",
+                              "Aquaculture Insurance",
+                              "Formalization"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  81,
+        "priorityRationale":  "Central sector sub-scheme of PMMSY creating National Fisheries Digital Platform (NFDP) \u0026 aquaculture insurance incentives.",
+        "launchDate":  "2024-02-08",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "FY 2023-24 to FY 2026-27 (4 years)",
+        "purpose":  "Formalize the unorganized fisheries sector through digital identities, institutional credit access, aquaculture insurance, and value-chain performance grants.",
+        "keyFeatures":  [
+                            "Establishes National Fisheries Digital Platform (NFDP) to register 40 lakh small/micro fisheries enterprises.",
+                            "One-time aquaculture insurance incentive: 40% of premium (capped at ₹25,000/ha, max ₹1 lakh per farmer; extra 10% for SC/ST/women).",
+                            "Performance grants to incentivize adoption of food-safety, traceability, and job creation (₹10,000–₹15,000 per job created).",
+                            "50% World Bank/AFD external financing + 50% beneficiary/private leverage."
+                        ],
+        "eligibility":  "Fishers, fish farmers, fish workers, vendors, micro/small fisheries enterprises, cooperatives, and FFPOs registered on NFDP.",
+        "exclusions":  "Unregistered operators without NFDP digital ID.",
+        "budget":  {
+                       "fy2026_27":  "Phased disbursement under ₹6,000 crore envelope",
+                       "totalOutlay":  "₹6,000 crore (₹3,000 cr public/external + ₹3,000 cr private/beneficiary)",
+                       "fundingPattern":  "Central Sector sub-scheme under PMMSY (50% WB/AFD financed)"
+                   },
+        "latestMilestone":  "Active scaling of NFDP registrations and aquaculture insurance enrollments across coastal and inland states.",
+        "implications":  {
+                             "economic":  "Unlocks formal credit and risk cover for previously unbankable micro fish enterprises.",
+                             "social":  "Brings informal fish vendors and women processors into formal social-security visibility.",
+                             "governance":  "Mirrors Udyam/DPI formalization blueprint tailored to fisheries.",
+                             "challenges":  "Low digital onboarding awareness in remote coastal hamlets; actuarial pricing of shrimp/fish insurance."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS AFO",
+                                              "UPSC Prelims"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Outlay: ₹6,000 crore over 4 years (FY 2023-24 to 2026-27).",
+                                                       "Platform: National Fisheries Digital Platform (NFDP) — target 40 lakh micro enterprises.",
+                                                       "Insurance incentive: 40% of premium (max ₹25,000/ha, cap ₹1 lakh)."
+                                                   ],
+                                "sdgLink":  "SDG 14, SDG 8",
+                                "relatedSchemes":  [
+                                                       "pmmsy",
+                                                       "fidf"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmmkssy",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "fidf",
+        "name":  "Fisheries and Aquaculture Infrastructure Development Fund",
+        "acronym":  "FIDF",
+        "formerName":  null,
+        "ministry":  "Ministry of Fisheries, Animal Husbandry and Dairying",
+        "implementingAgency":  "NABARD, NCDC \u0026 Scheduled Commercial Banks",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Fisheries",
+                              "Infrastructure",
+                              "Interest Subvention"
+                          ],
+        "schemeType":  "Policy / Mission / Fund",
+        "status":  "Extended",
+        "tier":  4,
+        "significanceScore":  70,
+        "priorityRationale":  "Long-term concessional finance fund for fishing harbours, cold chains \u0026 aquaculture infrastructure (extended to 2026).",
+        "launchDate":  "2018-10-24",
+        "lastMajorUpdate":  "2025-12",
+        "horizon":  "Extended up to FY 2025-26 (active loan repayment window ongoing)",
+        "purpose":  "Fill critical marine and inland fisheries infrastructure gaps via concessional financing for harbours, landing centers, ice plants, and cold storage.",
+        "keyFeatures":  [
+                            "Corpus of ₹7,522.48 crore providing up to 3% interest subvention (min 5% p.a. effective interest rate for borrowers).",
+                            "Repayment tenure up to 12 years including 2-year moratorium.",
+                            "Nodal Loaning Entities: NABARD (State Govts/entities), NCDC (Cooperatives), and Scheduled Banks (Private).",
+                            "Expanded to cover aquaculture insurance support \u0026 credit guarantee via NABSanrakshan."
+                        ],
+        "eligibility":  "State/UT Governments, Cooperatives, Fisheries Development Corporations, SHGs, NGOs, and private entrepreneurs.",
+        "exclusions":  "Non-fisheries commercial real estate projects.",
+        "budget":  {
+                       "fy2026_27":  "Ongoing interest subvention on sanctioned portfolio",
+                       "totalOutlay":  "₹7,522.48 crore concessional fund size",
+                       "fundingPattern":  "Up to 3% Central interest subvention (min 5% borrower rate)"
+                   },
+        "latestMilestone":  "Extension approved through FY 2025-26 with credit guarantee integration.",
+        "implications":  {
+                             "economic":  "Modernizes landing centers \u0026 cold chains, lifting export competitiveness.",
+                             "social":  "Improves safety and earnings of traditional artisanal fishermen.",
+                             "governance":  "Blended public-private infrastructure financing model.",
+                             "challenges":  "State-level delays in harbour environmental clearances."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS AFO"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Fund size: ₹7,522.48 crore.",
+                                                       "Interest subvention: up to 3% (effective min 5% p.a.).",
+                                                       "NLEs: NABARD, NCDC, Scheduled Banks."
+                                                   ],
+                                "sdgLink":  "SDG 14, SDG 9",
+                                "relatedSchemes":  [
+                                                       "pmmsy",
+                                                       "pm-mkssy"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "ahidf",
+        "name":  "Animal Husbandry Infrastructure Development Fund (incl. merged DIDF)",
+        "acronym":  "AHIDF",
+        "formerName":  "Merged Dairy Processing \u0026 Infrastructure Development Fund (DIDF)",
+        "ministry":  "Ministry of Fisheries, Animal Husbandry and Dairying",
+        "implementingAgency":  "DAHD + Scheduled Banks + NABARD + NCDC",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Dairy",
+                              "Livestock",
+                              "Interest Subvention",
+                              "Merged Scheme"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Revamped / Upgraded",
+        "tier":  3,
+        "significanceScore":  79,
+        "priorityRationale":  "Doubled outlay to ₹29,610.25 cr after subsuming DIDF; major private-sector catalyst in dairy, meat \u0026 feed processing.",
+        "launchDate":  "2020-06-24",
+        "lastMajorUpdate":  "2025-12",
+        "horizon":  "Extended through FY 2025-26 (active disbursements \u0026 Budget 2026-27 allied push)",
+        "purpose":  "Incentivize private, cooperative, and MSME investments in dairy/meat processing, animal feed plants, breed multiplication, veterinary vaccines, and waste-to-wealth.",
+        "keyFeatures":  [
+                            "Subsumed erstwhile Dairy Processing and Infrastructure Development Fund (DIDF) with revised total outlay of ₹29,610.25 crore.",
+                            "3% interest subvention on term loans (up to 90% project cost loan; min 10% margin for MSMEs).",
+                            "Credit Guarantee Fund (₹750 crore via NABSanrakshan) covers 25% of credit facility for MSMEs.",
+                            "Added veterinary vaccine/drug manufacturing, breed multiplication farms, and compressed biogas/waste-to-wealth."
+                        ],
+        "eligibility":  "FPOs, Private Companies, Individual Entrepreneurs, Section 8 Companies, MSMEs, and Dairy Cooperatives (post-DIDF merger).",
+        "exclusions":  "Projects lacking environmental/food safety compliance.",
+        "budget":  {
+                       "fy2026_27":  "Ongoing interest subvention; Budget 2026-27 also announced private vet college/hospital loan-linked capital subsidy",
+                       "totalOutlay":  "₹29,610.25 crore (realigned total outlay incl. DIDF)",
+                       "fundingPattern":  "Central Sector (3% interest subvention + 25% MSME credit guarantee)"
+                   },
+        "latestMilestone":  "DIDF merged into realigned AHIDF (₹29,610.25 cr); Budget 2026-27 added loan-linked capital subsidy for private veterinary institutions.",
+        "implications":  {
+                             "economic":  "Raises value addition in India\u0027s world-largest milk sector and cuts feed inflation.",
+                             "social":  "Creates rural livestock entrepreneurship and veterinary capacity (~20,000+ vet professionals targeted in Budget 2026-27).",
+                             "governance":  "Consolidates fragmented livestock funds (AHIDF + DIDF) under single window.",
+                             "challenges":  "Feed-cost volatility, cold-chain gaps in rural milksheds, and low processing share outside cooperatives."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS AFO",
+                                              "RBI Grade B"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Realigned total outlay: ₹29,610.25 crore (subsumed DIDF).",
+                                                       "Interest subvention: 3%; Credit guarantee: ₹750 cr corpus (25% cover for MSMEs).",
+                                                       "Dairy Cooperative eligibility added post-merger."
+                                                   ],
+                                "sdgLink":  "SDG 2, SDG 8, SDG 9",
+                                "relatedSchemes":  [
+                                                       "rashtriya-gokul-mission",
+                                                       "pm-fme"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/ahidf",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "rashtriya-gokul-mission",
+        "name":  "Rashtriya Gokul Mission",
+        "acronym":  "RGM",
+        "formerName":  null,
+        "ministry":  "Ministry of Fisheries, Animal Husbandry and Dairying",
+        "implementingAgency":  "DAHD + State Implementing Agencies (SIAs)",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Indigenous Cattle",
+                              "Dairy",
+                              "IVF",
+                              "Breeding"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Revamped / Upgraded",
+        "tier":  3,
+        "significanceScore":  76,
+        "priorityRationale":  "Outlay revised upward by ₹1,000 cr to ₹3,400 cr adding Heifer Rearing Centres \u0026 IVF interest subvention.",
+        "launchDate":  "2014-12-16",
+        "lastMajorUpdate":  "2025-12",
+        "horizon":  "15th FC cycle 2021-22 to 2025-26 (extended activities)",
+        "purpose":  "Develop and conserve indigenous bovine breeds, enhance milk productivity via scientific breeding, and raise dairy farm profitability.",
+        "keyFeatures":  [
+                            "Revised total outlay ₹3,400 crore (+₹1,000 crore enhancement approved by Cabinet).",
+                            "Two new additions: 35% one-time capital assistance for Heifer Rearing Centres (up to 30 units/15,000 heifers), and 3% interest subvention for IVF High Genetic Merit (HGM) heifers.",
+                            "Nationwide free Artificial Insemination (NAIP), sex-sorted semen, Gokul Grams, and Rashtriya Gopal Ratna Awards.",
+                            "Supports MAITRIs (Multi-Purpose AI Technicians in Rural India)."
+                        ],
+        "eligibility":  "State Livestock Boards, Milk Unions, Cooperatives, FPOs, SHGs, and private dairy entrepreneurs (component-specific).",
+        "exclusions":  "Non-indigenous cross-breeding outside approved breeding policy.",
+        "budget":  {
+                       "fy2026_27":  "Continued funding under Dairy Development umbrella",
+                       "totalOutlay":  "₹3,400 crore (revised 15th FC cycle outlay, up from ₹2,400 cr)",
+                       "fundingPattern":  "100% Central Sector Grant (except beneficiary equity in IVF/HRC)"
+                   },
+        "latestMilestone":  "Revised outlay raised to ₹3,400 crore; Rashtriya Gopal Ratna Awards conferred for indigenous dairy excellence.",
+        "implications":  {
+                             "economic":  "Boosts bovine milk yield, reducing per-litre cost and raising farmer margins.",
+                             "social":  "Safeguards resilient indigenous cattle genetics adapted to climate heat stress.",
+                             "governance":  "Combines biotechnology (IVF, genomics) with rural youth employment (MAITRIs).",
+                             "challenges":  "Fodder deficit, stray-cattle pressure, and uneven AI penetration in remote tribal areas."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS AFO",
+                                              "UPSC Prelims"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Revised outlay: ₹3,400 crore (+₹1,000 crore).",
+                                                       "New: 35% capital subsidy for Heifer Rearing Centres; 3% interest subvention on IVF HGM heifers.",
+                                                       "Awards: Rashtriya Gopal Ratna Awards."
+                                                   ],
+                                "sdgLink":  "SDG 2, SDG 15",
+                                "relatedSchemes":  [
+                                                       "ahidf",
+                                                       "white-revolution-2"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/rgm",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-kisan-sampada",
+        "name":  "Pradhan Mantri Kisan SAMPADA Yojana",
+        "acronym":  "PMKSY (SAMPADA)",
+        "formerName":  "SAMPADA",
+        "ministry":  "Ministry of Food Processing Industries",
+        "implementingAgency":  "MoFPI",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Food Processing",
+                              "Cold Chain",
+                              "Mega Food Parks",
+                              "Irradiation"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Extended",
+        "tier":  3,
+        "significanceScore":  77,
+        "priorityRationale":  "Umbrella farm-to-fork food processing scheme expanded to ₹6,520 crore with food irradiation \u0026 NABL testing lab push.",
+        "launchDate":  "2017-05",
+        "lastMajorUpdate":  "2025-07",
+        "horizon":  "15th FC cycle 2021-22 to 2025-26 (expanded ₹6,520 cr outlay)",
+        "purpose":  "Create modern food processing infrastructure with efficient farm-gate-to-retail supply chains to cut wastage, boost value addition, and double farmer returns.",
+        "keyFeatures":  [
+                            "Umbrella components: Mega Food Parks, Integrated Cold Chain \u0026 Value Addition, Agro-Processing Clusters (APCs), Backward/Forward Linkages, Food Safety/QA Labs, Operation Greens, and Human Resources.",
+                            "Expanded outlay to ₹6,520 crore (incl. ₹1,920 crore addition) approving 50 multi-product food irradiation units and 100 NABL-accredited testing labs.",
+                            "Grants-in-aid generally 35% (50% for difficult areas/SC/ST) of eligible project cost."
+                        ],
+        "eligibility":  "PSUs, Cooperatives, FPOs, SHGs, NGOs, Partnerships, Private Companies, and State Agencies.",
+        "exclusions":  "Trading-only entities without value-addition/processing facilities.",
+        "budget":  {
+                       "fy2026_27":  "Phased releases under expanded ₹6,520 crore umbrella",
+                       "totalOutlay":  "₹6,520 crore (expanded from ₹4,600 crore)",
+                       "fundingPattern":  "100% Central Sector (capital grants-in-aid)"
+                   },
+        "latestMilestone":  "Approved ₹1,920 crore hike taking total outlay to ₹6,520 crore for 50 irradiation units \u0026 100 NABL labs.",
+        "implications":  {
+                             "economic":  "Reduces post-harvest waste in perishables (TOP crops) and raises processed food share in exports.",
+                             "social":  "Generates non-farm rural manufacturing jobs, heavily employing women in grading/packaging.",
+                             "governance":  "Integrated cluster-based value-chain model replacing isolated processing subsidies.",
+                             "challenges":  "Capacity under-utilization at some Mega Food Parks; strict SPS export compliance."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS AFO",
+                                              "UPSC Prelims"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Expanded outlay: ₹6,520 crore (add-on ₹1,920 cr).",
+                                                       "New additions: 50 multi-product irradiation units + 100 NABL food testing labs.",
+                                                       "Includes Operation Greens (expanded from TOP to 22 perishables)."
+                                                   ],
+                                "sdgLink":  "SDG 2, SDG 9, SDG 12",
+                                "relatedSchemes":  [
+                                                       "pm-fme",
+                                                       "aif"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmksy-mofpi",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-fme",
+        "name":  "Pradhan Mantri Formalisation of Micro Food Processing Enterprises",
+        "acronym":  "PMFME",
+        "formerName":  null,
+        "ministry":  "Ministry of Food Processing Industries",
+        "implementingAgency":  "MoFPI + State Nodal Agencies",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "ODOP",
+                              "Micro Enterprises",
+                              "SHG Seed Capital",
+                              "Food Processing"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  78,
+        "priorityRationale":  "Flagship ODOP-based ₹10,000 crore credit-linked subsidy scheme formalizing unorganized micro food units.",
+        "launchDate":  "2020-06-29",
+        "lastMajorUpdate":  "2025-12",
+        "horizon":  "FY 2020-21 to FY 2025-26 (extended disbursements continuing)",
+        "purpose":  "Enhance competitiveness and formalize 2 lakh existing/new micro food processing enterprises via the One District One Product (ODOP) approach.",
+        "keyFeatures":  [
+                            "Individual micro-enterprises get 35% credit-linked capital subsidy (max ₹10 lakh/unit; beneficiary min 10% contribution).",
+                            "SHG members receive ₹40,000/member seed capital for working capital \u0026 small tools (max ₹4L per federation).",
+                            "Common Infrastructure, Branding \u0026 Marketing grants up to 50% (max ₹3 cr) for FPOs/SHGs/Cooperatives.",
+                            "Integrates tightly with World\u0027s Largest Grain Storage Plan and Lakhpati Didis."
+                        ],
+        "eligibility":  "Existing and new micro food processing units (\u003c10 workers, ₹10L–₹1 cr typical scale), FPOs, SHGs, and Producer Cooperatives.",
+        "exclusions":  "Large/medium enterprises outside micro-unit definition.",
+        "budget":  {
+                       "fy2026_27":  "Ongoing subsidy releases within ₹10,000 crore envelope",
+                       "totalOutlay":  "₹10,000 crore",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 100% UTs)"
+                   },
+        "latestMilestone":  "Over 1 lakh+ micro-enterprises sanctioned; strong convergence with ODOP and SHG seed capital.",
+        "implications":  {
+                             "economic":  "Formalizes unorganized food processors (~66% of India\u0027s food sector) raising tax base \u0026 credit access.",
+                             "social":  "Empowers rural women SHGs and micro-artisans into branded food entrepreneurs.",
+                             "governance":  "ODOP clusters concentrate branding, packaging, and export certification economies.",
+                             "challenges":  "FSSAI compliance hurdles and intense supermarket competition for micro brands."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS AFO",
+                                              "RBI Grade B"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Outlay: ₹10,000 crore; Approach: ODOP (One District One Product).",
+                                                       "Subsidy: 35% credit-linked, capped at ₹10 lakh.",
+                                                       "SHG seed capital: ₹40,000 per member."
+                                                   ],
+                                "sdgLink":  "SDG 8, SDG 9, SDG 5 (Gender Equality)",
+                                "relatedSchemes":  [
+                                                       "pm-kisan-sampada",
+                                                       "day-nrlm",
+                                                       "worlds-largest-grain-storage"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmfme",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "worlds-largest-grain-storage",
+        "name":  "World\u0027s Largest Grain Storage Plan in Cooperative Sector",
+        "acronym":  "WLGSP (PACS)",
+        "formerName":  null,
+        "ministry":  "Ministry of Cooperation",
+        "implementingAgency":  "MoC + NABARD + NCDC + FCI + WDRA (Inter-Ministerial Committee)",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "PACS",
+                              "Cooperation",
+                              "Food Storage",
+                              "e-NWR"
+                          ],
+        "schemeType":  "Policy / Mission / Fund",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  85,
+        "priorityRationale":  "Historic 700-lakh-MT decentralized storage plan at PACS level converging AIF, AMI, SMAM \u0026 PMFME — top Ministry of Cooperation flagship.",
+        "launchDate":  "2023-05-31",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "5-year rollout (pilot completed, scaling nationwide)",
+        "purpose":  "Build 700 lakh MT of decentralized scientific grain storage and allied agri-infrastructure at Primary Agricultural Credit Societies (PACS) level to prevent distress sales and cut post-harvest losses.",
+        "keyFeatures":  [
+                            "Targets expanding India\u0027s grain storage capacity from ~1,450 LMT to ~2,150 LMT (2,000 MT godowns per PACS).",
+                            "Convergence model (zero standalone new subsidy budget): combines AIF (repayment extended 2+8 yrs), AMI (up to 33.33% subsidy), SMAM, PMFME, PMKSY, and Agri Infrastructure.",
+                            "FCI/State agencies provide hiring assurance for completed godowns.",
+                            "WDRA registration unlocks digital electronic Negotiable Warehouse Receipts (e-NWRs) for pledge financing."
+                        ],
+        "eligibility":  "Viable/revived PACS across India registered with State Cooperative Departments.",
+        "exclusions":  "Non-viable defunct PACS pending computerization/model bye-law adoption.",
+        "budget":  {
+                       "fy2026_27":  "Convergence-funded (~₹1.25 lakh cr estimated aggregate investment via AIF/AMI/SMAM/PMFME)",
+                       "totalOutlay":  "~₹1.25 lakh crore (converged outlay over 5 years)",
+                       "fundingPattern":  "Multi-ministry scheme convergence + institutional loans"
+                   },
+        "latestMilestone":  "Thousands of PACS identified; hundreds of godowns built and actively linking with FCI hiring \u0026 WDRA e-NWRs.",
+        "implications":  {
+                             "economic":  "Saves transport costs (~40% savings on grain movement) and enables pledge loans so farmers avoid harvest-time distress selling.",
+                             "social":  "Transforms PACS into multipurpose rural economic hubs serving smallholders.",
+                             "governance":  "Flagship cooperative federalism convergence across 4 ministries under new Ministry of Cooperation.",
+                             "challenges":  "Land availability at PACS, operational management capacity, and FCI hiring delays in non-procurement states."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Ministry of Cooperation; Approved 31 May 2023.",
+                                                       "Target: 700 LMT additional capacity (raising total to ~2,150 LMT).",
+                                                       "Converged schemes: AIF, AMI (33.33% subsidy), SMAM, PMFME, PMKSY.",
+                                                       "e-NWR linkage via WDRA; AIF repayment extended from 2+5 to 2+8 yrs."
+                                                   ],
+                                "sdgLink":  "SDG 2, SDG 9, SDG 12",
+                                "relatedSchemes":  [
+                                                       "aif",
+                                                       "e-nam",
+                                                       "pm-fme",
+                                                       "smam"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    }
+]

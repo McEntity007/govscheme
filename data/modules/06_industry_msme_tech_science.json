@@ -1,0 +1,1219 @@
+[
+    {
+        "id":  "pm-vishwakarma",
+        "name":  "PM Vishwakarma Scheme",
+        "acronym":  "PMV",
+        "formerName":  null,
+        "ministry":  "Ministry of Micro, Small and Medium Enterprises",
+        "implementingAgency":  "MoMSME + MSDE + DFS (Banks/CSCs)",
+        "category":  "Business \u0026 Entrepreneurship",
+        "secondaryTags":  [
+                              "Artisans",
+                              "18 Trades",
+                              "5% Loan",
+                              "Flagship"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  87,
+        "priorityRationale":  "₹13,000 cr flagship empowering 18 traditional artisan trades (5% loans, ₹15k toolkit); Budget 2026-27 BE ₹1,619 cr.",
+        "launchDate":  "2023-09-17",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "FY 2023-24 to FY 2027-28 (5 years)",
+        "purpose":  "Provide end-to-end holistic support (recognition, skilling, toolkits, cheap credit, digital incentives, marketing) to traditional craftspeople working with hands and tools.",
+        "keyFeatures":  [
+                            "Covers 18 traditional trades (carpenter, blacksmith, goldsmith, potter, cobbler, mason, barber, tailor, weaver, boat-maker, etc.).",
+                            "PM Vishwakarma Certificate \u0026 ID; 5–7 day basic + 15-day advanced skilling with ₹500/day stipend.",
+                            "₹15,000 e-voucher toolkit incentive.",
+                            "Collateral-free loans at 5% fixed interest (8% GoI interest subvention): 1st tranche ₹1 lakh (18 mo), 2nd tranche ₹2 lakh (30 mo).",
+                            "₹1 per digital transaction incentive (max 100 transactions/month) + ONDC/GeM marketing."
+                        ],
+        "eligibility":  "Artisans aged 18+ practicing one of 18 listed trades in the unorganized sector (one member per family).",
+        "exclusions":  "Govt employees \u0026 their family members; persons who availed PMEGP/PM SVANidhi/MUDRA loans in past 5 years (unless fully repaid).",
+        "budget":  {
+                       "fy2026_27":  "₹1,619 crore (BE)",
+                       "totalOutlay":  "₹13,000 crore (FY 2023-24 to FY 2027-28)",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "Union Budget 2026-27 allocated ₹1,619 crore; lakhs of artisans onboarded nationwide.",
+        "implications":  {
+                             "economic":  "Formalizes traditional rural craft supply chains and integrates them with modern e-commerce.",
+                             "social":  "Protects vulnerable OBC/SC/ST artisan communities preserving intangible heritage.",
+                             "governance":  "3-tier verification (Gram Panchayat → District → State) stops fraudulent non-artisan enrolment.",
+                             "challenges":  "Bank loan sanction bottlenecks for low-CIBIL first-time borrowers; scaling market demand post-training."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B",
+                                              "SSC"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 17 Sep 2023 (Vishwakarma Jayanti); Outlay: ₹13,000 cr (2023-28).",
+                                                       "FY 2026-27 BE: ₹1,619 cr; 18 traditional trades.",
+                                                       "Loan: ₹1L + ₹2L @ 5% fixed interest; ₹15,000 toolkit; ₹500/day stipend."
+                                                   ],
+                                "sdgLink":  "SDG 8, SDG 1, SDG 9",
+                                "relatedSchemes":  [
+                                                       "pmegp",
+                                                       "pmmy",
+                                                       "sri-fund"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmv",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "myScheme.gov.in",
+                        "Union Budget 2026-27",
+                        "PIB (2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pmegp",
+        "name":  "Prime Minister\u0027s Employment Generation Programme",
+        "acronym":  "PMEGP",
+        "formerName":  "Merged PMRY + REGP",
+        "ministry":  "Ministry of Micro, Small and Medium Enterprises",
+        "implementingAgency":  "KVIC (National Nodal) + State KVIBs + DICs",
+        "category":  "Business \u0026 Entrepreneurship",
+        "secondaryTags":  [
+                              "Micro Enterprise",
+                              "Margin Money Subsidy",
+                              "KVIC",
+                              "Rural Jobs"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Extended",
+        "tier":  2,
+        "significanceScore":  81,
+        "priorityRationale":  "Surpassed 15th FC target (4,03,706 units, 36.33L jobs, ₹13,554 cr utilized); upgraded with PMEGP Portal 2.0!",
+        "launchDate":  "2008-08",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "15th FC cycle completed (target exceeded); Portal 2.0 active",
+        "purpose":  "Generate continuous self-employment opportunities in rural \u0026 urban areas via credit-linked margin-money subsidies for new non-farm micro-enterprises.",
+        "keyFeatures":  [
+                            "Max project cost raised: ₹50 lakh (manufacturing) and ₹20 lakh (services); 2nd upgradation loan up to ₹1 cr (mfg) / ₹25L (services).",
+                            "Margin money subsidy: General 15% urban / 25% rural; Special (SC/ST/OBC/Women/Minorities/Ex-servicemen/PwD/NE) 25% urban / 35% rural.",
+                            "15th FC milestone: 4,03,706 units established (~80% rural, 40% women, 54% SC/ST/OBC) creating 36.33 lakh jobs.",
+                            "PMEGP Portal 2.0 launched streamlining online DPR/bank tracking."
+                        ],
+        "eligibility":  "Any individual aged 18+ (Class VIII pass required for mfg \u003e₹10L / service \u003e₹5L), SHGs, cooperatives, charitable trusts.",
+        "exclusions":  "Existing units (except eligible 2nd upgradation); beneficiaries already subsidized under PMRY/REGP/PMMY overlaps.",
+        "budget":  {
+                       "fy2026_27":  "Continuation allocations under MSME employment vertical",
+                       "totalOutlay":  "₹13,554.42 crore utilized in FY 2021-22 to 2025-26 cycle",
+                       "fundingPattern":  "100% Central Sector margin money subsidy + bank credit"
+                   },
+        "latestMilestone":  "Exceeded 15th FC targets (4,03,706 units, 36.33L jobs); PMEGP Portal 2.0 live.",
+        "implications":  {
+                             "economic":  "Catalyzes rural non-farm industrialization (~80% units rural) checking distress urban migration.",
+                             "social":  "Strong representation: 40% women-owned \u0026 54% SC/ST/OBC-owned enterprises.",
+                             "governance":  "3-year subsidy lock-in (FD) ensures unit survival before final adjustment.",
+                             "challenges":  "Bank rejection rates on first-time entrepreneurs \u0026 post-subsidy scaling gaps."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "RBI Grade B",
+                                              "IBPS PO"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Nodal Agency: KVIC; Project cap: ₹50L mfg / ₹20L services.",
+                                                       "Subsidy: 35% rural special / 25% rural general (15–25% urban).",
+                                                       "15th FC milestone: 4.03L+ units, 36.33L jobs, ₹13,554.42 cr."
+                                                   ],
+                                "sdgLink":  "SDG 8, SDG 5, SDG 10",
+                                "relatedSchemes":  [
+                                                       "pm-vishwakarma",
+                                                       "pmmy",
+                                                       "stand-up-india"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmegp",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "sme-growth-fund",
+        "name":  "SME Growth Fund",
+        "acronym":  "SME-GF",
+        "formerName":  null,
+        "ministry":  "Ministry of Finance",
+        "implementingAgency":  "MoF + MoMSME (Fund-of-Funds / Direct Equity Vehicle)",
+        "category":  "Business \u0026 Entrepreneurship",
+        "secondaryTags":  [
+                              "POST-MYSCHEME UPDATE",
+                              "MSME Equity",
+                              "October 2026",
+                              "Budget 2026-27"
+                          ],
+        "schemeType":  "Policy / Mission / Fund",
+        "status":  "Newly Launched",
+        "tier":  2,
+        "significanceScore":  89,
+        "priorityRationale":  "POST-18/09/2026 CABINET APPROVAL (Oct 2026)! Announced in Union Budget 2026-27 — ₹10,000 cr GoI equity commitment to scale SMEs into global champions!",
+        "launchDate":  "2026-10",
+        "lastMajorUpdate":  "2026-10",
+        "horizon":  "Long-term patient equity fund",
+        "purpose":  "Provide direct equity growth capital to high-potential Small \u0026 Medium Enterprises (SMEs) in manufacturing, tech, and strategic value chains to become global champions.",
+        "keyFeatures":  [
+                            "Proposed in Union Budget 2026-27 (\u0027First Kartavya\u0027); formally approved by Union Cabinet in October 2026.",
+                            "Government commitment of ₹10,000 crore anchoring direct equity investments (avoiding excessive debt leverage).",
+                            "Targets scaling mid-sized Indian manufacturers, exporters, and deep-tech SMEs."
+                        ],
+        "eligibility":  "Growth-stage Indian SMEs meeting revenue, governance, and strategic-sector parameters.",
+        "exclusions":  "Distressed/non-viable units or pure real-estate/speculative trading.",
+        "budget":  {
+                       "fy2026_27":  "Initial FY 2026-27 capitalization",
+                       "totalOutlay":  "₹10,000 crore GoI commitment",
+                       "fundingPattern":  "Government anchor equity + co-investors"
+                   },
+        "latestMilestone":  "Union Cabinet approved ₹10,000 cr commitment in October 2026.",
+        "implications":  {
+                             "economic":  "Solves India\u0027s \u0027missing middle\u0027 dwarfism — helps micro/small firms cross the equity threshold into mid/large exporters.",
+                             "social":  "Creates formal high-productivity industrial jobs across Tier-2/3 hubs.",
+                             "governance":  "Builds corporate governance standards as SMEs prepare for SME-IPO/public listings.",
+                             "challenges":  "Selecting winners transparently without crowding out private VC/PE capital."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "RBI Grade B",
+                                              "UPSC Prelims/Mains",
+                                              "NABARD Grade A"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Budget 2026-27 announcement; Cabinet approved Oct 2026 (post-myScheme cutoff!).",
+                                                       "GoI commitment: ₹10,000 crore (equity investments)."
+                                                   ],
+                                "sdgLink":  "SDG 8, SDG 9",
+                                "relatedSchemes":  [
+                                                       "sri-fund",
+                                                       "bhavya",
+                                                       "stand-up-india"
+                                                   ]
+                            },
+        "mySchemeStatus":  "New After 18/09/2026",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  true,
+        "sources":  [
+                        "PIB (Oct 2026)",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "sri-fund",
+        "name":  "Self Reliant India (SRI) Fund Scheme",
+        "acronym":  "SRI Fund",
+        "formerName":  null,
+        "ministry":  "Ministry of Micro, Small and Medium Enterprises",
+        "implementingAgency":  "NSIC Venture Capital Fund Ltd (NVCFL) + SBICAP Ventures",
+        "category":  "Business \u0026 Entrepreneurship",
+        "secondaryTags":  [
+                              "MSME Equity",
+                              "Fund of Funds",
+                              "Venture Capital"
+                          ],
+        "schemeType":  "Policy / Mission / Fund",
+        "status":  "Active",
+        "tier":  4,
+        "significanceScore":  72,
+        "priorityRationale":  "₹50,000 cr equity Fund-of-Funds (₹10k cr GoI anchor) supporting viable MSMEs to grow big.",
+        "launchDate":  "2021-10-12",
+        "lastMajorUpdate":  "2026-03",
+        "horizon":  "15-year fund lifecycle",
+        "purpose":  "Inject equity/quasi-equity capital into viable, high-growth MSMEs via SEBI-registered daughter funds to overcome debt-only financing constraints.",
+        "keyFeatures":  [
+                            "Total target corpus: ₹50,000 crore (₹10,000 cr GoI anchor + ₹40,000 cr private/PE/VC daughter funds).",
+                            "Mother Fund: NVCFL (wholly owned by NSIC); Investment Manager: SBICAP Ventures Ltd.",
+                            "Operates in 1:4 anchor-to-private leverage ratio."
+                        ],
+        "eligibility":  "Registered Indian MSMEs (Udyam) with viable scalable business models seeking equity capital.",
+        "exclusions":  "Non-MSME large corporates; pure financial trading.",
+        "budget":  {
+                       "fy2026_27":  "Ongoing daughter-fund drawdowns",
+                       "totalOutlay":  "₹50,000 crore corpus (₹10,000 cr GoI equity)",
+                       "fundingPattern":  "20% GoI + 80% Private/Institutional (1:4 ratio)"
+                   },
+        "latestMilestone":  "Operating alongside newly approved ₹10,000 cr SME Growth Fund (Oct 2026).",
+        "implications":  {
+                             "economic":  "Deepens India\u0027s domestic VC/PE ecosystem specifically tailored to non-unicorn industrial MSMEs.",
+                             "social":  "Creates sustainable formal jobs in smaller manufacturing towns.",
+                             "governance":  "Professional daughter-fund screening protects public capital.",
+                             "challenges":  "Exit liquidity for smaller unlisted MSMEs outside SME stock exchanges."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "RBI Grade B"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "₹50,000 cr corpus = ₹10,000 cr GoI + ₹40,000 cr daughter funds.",
+                                                       "Mother fund: NVCFL (NSIC); Manager: SBICAP Ventures."
+                                                   ],
+                                "sdgLink":  "SDG 8, SDG 9",
+                                "relatedSchemes":  [
+                                                       "sme-growth-fund",
+                                                       "pmegp"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/sri-fund",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "bhavya",
+        "name":  "Bharat Audyogik Vikas Yojana (BHAVYA)",
+        "acronym":  "BHAVYA",
+        "formerName":  null,
+        "ministry":  "Ministry of Commerce and Industry",
+        "implementingAgency":  "DPIIT + National Industrial Corridor Development Corporation (NICDC)",
+        "category":  "Business \u0026 Entrepreneurship",
+        "secondaryTags":  [
+                              "Industrial Parks",
+                              "100 Cities",
+                              "Plug \u0026 Play",
+                              "Flagship"
+                          ],
+        "schemeType":  "Policy / Mission / Fund",
+        "status":  "Newly Launched",
+        "tier":  2,
+        "significanceScore":  89,
+        "priorityRationale":  "Flagship 2026 nationwide industrial-park mission building 100 investment-ready plug-and-play manufacturing hubs via NICDC!",
+        "launchDate":  "2026",
+        "lastMajorUpdate":  "2026-10",
+        "horizon":  "FY 2026-27 to FY 2030-31",
+        "purpose":  "Build 100 investment-ready, plug-and-play smart industrial parks in and around urban centres to accelerate domestic manufacturing \u0026 global supply-chain integration.",
+        "keyFeatures":  [
+                            "Implemented through NICDC with multimodal PM Gati Shakti logistics connectivity.",
+                            "Integrates worker housing, reliable green utilities, digital fiber, and single-window environmental clearances.",
+                            "Anchor platform converging sector sub-schemes like BHAVYA-Rasayan (chemical parks) and Khelo India Sports Goods Manufacturing Zones (SGMZs)."
+                        ],
+        "eligibility":  "State Governments / SPVs proposing land parcels in partnership with NICDC and private developers.",
+        "exclusions":  "Unserviced speculative land banks lacking industrial zoning.",
+        "budget":  {
+                       "fy2026_27":  "Phased industrial corridor \u0026 park outlays",
+                       "totalOutlay":  "Multi-year NICDC + State equity convergence (incl. ₹3,030 cr BHAVYA-Rasayan)",
+                       "fundingPattern":  "Joint GoI–State equity SPVs + PPP"
+                   },
+        "latestMilestone":  "Anchored BHAVYA-Rasayan approval (July 2026) and Sports Goods Manufacturing Zones (Oct 2026).",
+        "implications":  {
+                             "economic":  "Slashes factory commissioning timelines \u0026 China+1 relocation friction for global manufacturers.",
+                             "social":  "Walk-to-work worker housing improves female manufacturing workforce safety \u0026 retention.",
+                             "governance":  "Cooperative federalism pairing State land with Central trunk infrastructure.",
+                             "challenges":  "Land acquisition timelines \u0026 legacy state industrial-area power tariff disparities."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B",
+                                              "NABARD Grade A"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "100 plug-and-play industrial parks; Agency: NICDC (DPIIT).",
+                                                       "Sub-schemes converged: BHAVYA-Rasayan, Khelo India SGMZs."
+                                                   ],
+                                "sdgLink":  "SDG 9, SDG 8",
+                                "relatedSchemes":  [
+                                                       "bhavya-rasayan",
+                                                       "khelo-india-sgm",
+                                                       "sme-growth-fund"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)",
+                        "nicdc.in"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "bhavya-rasayan",
+        "name":  "Bharat Audyogik Vikas Yojana – Rasayan",
+        "acronym":  "BHAVYA-Rasayan",
+        "formerName":  null,
+        "ministry":  "Ministry of Chemicals and Fertilizers",
+        "implementingAgency":  "Department of Chemicals \u0026 Petrochemicals + State SPVs",
+        "category":  "Business \u0026 Entrepreneurship",
+        "secondaryTags":  [
+                              "Chemical Parks",
+                              "2026 Launch",
+                              "Atmanirbhar"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Newly Launched",
+        "tier":  2,
+        "significanceScore":  80,
+        "priorityRationale":  "Approved July 2026 (₹3,030 cr) to build 3 mega Chemical Parks (≥2,000 acres each) slashing chemical import dependence.",
+        "launchDate":  "2026-07",
+        "lastMajorUpdate":  "2026-07",
+        "horizon":  "FY 2026-27 to FY 2030-31",
+        "purpose":  "Establish 3 dedicated large-scale Chemical Parks via challenge mode with world-class shared effluent \u0026 hazardous waste facilities.",
+        "keyFeatures":  [
+                            "3 parks (≥2,000 acres / 8 sq. km each) selected competitively across States.",
+                            "Central grant: up to ₹1,000 crore per park (matched by min ₹500 crore State contribution).",
+                            "Core shared infrastructure: Central Effluent Treatment Plants (CETPs), Hazardous Waste Management, pipeline corridors \u0026 testing labs."
+                        ],
+        "eligibility":  "State Governments proposing ≥2,000-acre contiguous industrial land with port/rail logistics.",
+        "exclusions":  "Non-chemical parks.",
+        "budget":  {
+                       "fy2026_27":  "Initial park selection \u0026 DPR phase",
+                       "totalOutlay":  "₹3,030 crore (FY 2026-27 to FY 2030-31)",
+                       "fundingPattern":  "Central grant (₹1,000 cr/park) + min ₹500 cr State match"
+                   },
+        "latestMilestone":  "Approved by Union Cabinet in July 2026.",
+        "implications":  {
+                             "economic":  "Lowers specialty-chemical/API feedstock import costs and improves port-linked chemical exports.",
+                             "social":  "Centralized CETPs sharply lower industrial toxic pollution risks to nearby communities.",
+                             "governance":  "Challenge-mode competition encourages fast environmental readiness.",
+                             "challenges":  "Zero-Liquid-Discharge (ZLD) costs \u0026 public NIMBY opposition to chemical zones."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B",
+                                              "NABARD Grade A"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Approved July 2026; Outlay: ₹3,030 cr (2026-31).",
+                                                       "3 Mega Chemical Parks (≥2,000 acres each); ₹1,000 cr Central + ₹500 cr State/park."
+                                                   ],
+                                "sdgLink":  "SDG 9, SDG 12",
+                                "relatedSchemes":  [
+                                                       "bhavya",
+                                                       "biopharma-shakti"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (July 2026)",
+                        "chemicals.gov.in"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "biopharma-shakti",
+        "name":  "Biopharma SHAKTI",
+        "acronym":  "Biopharma SHAKTI",
+        "formerName":  null,
+        "ministry":  "Ministry of Chemicals and Fertilizers",
+        "implementingAgency":  "Department of Pharmaceuticals + DBT/CDSCO",
+        "category":  "Health \u0026 Wellness",
+        "secondaryTags":  [
+                              "Budget 2026-27",
+                              "Biologics",
+                              "Biosimilars",
+                              "₹10,000 Cr"
+                          ],
+        "schemeType":  "Policy / Mission / Fund",
+        "status":  "Budget Announced",
+        "tier":  2,
+        "significanceScore":  86,
+        "priorityRationale":  "Flagship Union Budget 2026-27 announcement — ₹10,000 cr over 5 years building India\u0027s biologics \u0026 biosimilars hub!",
+        "launchDate":  "2026-02-01",
+        "lastMajorUpdate":  "2026-02-01",
+        "horizon":  "5 years (FY 2026-27 to FY 2030-31)",
+        "purpose":  "Move India\u0027s pharma sector from low-margin generics (\u0027Pharmacy of the World\u0027) to high-value biologics, biosimilars, vaccines, and global clinical trials.",
+        "keyFeatures":  [
+                            "₹10,000 crore outlay over 5 years announced in Union Budget 2026-27.",
+                            "Strengthens biologics/biosimilars R\u0026D, biomanufacturing plants, clinical-trial networks, and medical-device innovation.",
+                            "Synergizes with BioE3 policy and Budget 2026-27 customs duty exemption on 17 critical drugs."
+                        ],
+        "eligibility":  "Domestic biopharma companies, startups, clinical research hubs, and public/private R\u0026D institutes (guidelines evolving).",
+        "exclusions":  "Low-value commodity API traders outside biologics scope.",
+        "budget":  {
+                       "fy2026_27":  "Initial FY 2026-27 launch allocation",
+                       "totalOutlay":  "₹10,000 crore (5 years)",
+                       "fundingPattern":  "100% Central budgetary outlay"
+                   },
+        "latestMilestone":  "Announced in Union Budget 2026-27 (\u0027First Kartavya\u0027).",
+        "implications":  {
+                             "economic":  "Captures surging global biologics market (cancer/autoimmune therapies) boosting pharma export value.",
+                             "social":  "Makes pricey biologic drugs drastically more affordable for Indian patients.",
+                             "governance":  "Elevates CDSCO regulatory credibility alongside clinical-trial speed.",
+                             "challenges":  "Complex GMP biologics talent shortages \u0026 long Phase-I–III trial timelines."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B",
+                                              "NABARD Grade A"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Announced Union Budget 2026-27; Outlay: ₹10,000 cr / 5 yrs.",
+                                                       "Focus: Biologics, biosimilars, clinical trials."
+                                                   ],
+                                "sdgLink":  "SDG 3, SDG 9",
+                                "relatedSchemes":  [
+                                                       "bioe3",
+                                                       "pmbjp",
+                                                       "bhavya-rasayan"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (Union Budget 2026-27)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pmbjp",
+        "name":  "Pradhan Mantri Bhartiya Janaushadhi Pariyojana",
+        "acronym":  "PMBJP",
+        "formerName":  "Jan Aushadhi Scheme",
+        "ministry":  "Ministry of Chemicals and Fertilizers",
+        "implementingAgency":  "PMBI (Pharmaceuticals \u0026 Medical Devices Bureau of India)",
+        "category":  "Health \u0026 Wellness",
+        "secondaryTags":  [
+                              "Generic Medicines",
+                              "Affordable Healthcare",
+                              "Kendra"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  79,
+        "priorityRationale":  "Network delivering quality generics 50–90% cheaper; generated ~₹30,000 cr cumulative citizen savings!",
+        "launchDate":  "2008-11",
+        "lastMajorUpdate":  "2026-03",
+        "horizon":  "Ongoing (target expanding toward 25,000 Kendras)",
+        "purpose":  "Make quality generic medicines, surgicals, and nutraceuticals available at 50–90% lower prices through dedicated PM Bhartiya Janaushadhi Kendras.",
+        "keyFeatures":  [
+                            "~₹30,000 crore cumulative out-of-pocket savings delivered to citizens.",
+                            "Stocks 2,000+ medicines and 300+ surgical items; sanitary pads \u0027Suvidha\u0027 at ₹1/pad.",
+                            "Kendra owners get 20% trade margin + up to ₹5 lakh incentive (extra ₹2L special for women, SC/ST, PwD, NE/Aspirational districts)."
+                        ],
+        "eligibility":  "Pharmacists (D.Pharma/B.Pharma), doctors, NGOs, cooperatives, SHGs, and PACS applying to open Kendras.",
+        "exclusions":  "Entities lacking licensed pharmacist / valid drug licence.",
+        "budget":  {
+                       "fy2026_27":  "PMBI operational \u0026 incentive support within Dept of Pharma grants",
+                       "totalOutlay":  "Self-sustaining supply chain + GoI expansion grants",
+                       "fundingPattern":  "Central Sector + Entrepreneur-operated Kendras"
+                   },
+        "latestMilestone":  "Citizen savings scaled near ₹30,000 cr; expanding PACS-hosted Janaushadhi Kendras.",
+        "implications":  {
+                             "economic":  "Slashes chronic-disease drug expenditure (diabetes/cardiac/cancer) for middle \u0026 poor classes.",
+                             "social":  "Women\u0027s menstrual hygiene boost via ₹1 Suvidha pads; creates youth pharma entrepreneurship.",
+                             "governance":  "NABL-batch testing ensures therapeutic equivalence matching branded drugs.",
+                             "challenges":  "Branded prescription habits of private doctors \u0026 occasional stock-outs."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims",
+                                              "SSC"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Agency: PMBI; Savings: ~₹30,000 cr; Suvidha pad: ₹1.",
+                                                       "Margin: 20%; Incentive: ₹5L (+₹2L special)."
+                                                   ],
+                                "sdgLink":  "SDG 3.8 (Universal Health Coverage)",
+                                "relatedSchemes":  [
+                                                       "ab-pmjay",
+                                                       "biopharma-shakti"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmbjp",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "critical-mineral-processing",
+        "name":  "Capex Support Scheme for Critical Mineral Processing",
+        "acronym":  "CMP-Capex",
+        "formerName":  null,
+        "ministry":  "Ministry of Mines",
+        "implementingAgency":  "Ministry of Mines",
+        "category":  "Business \u0026 Entrepreneurship",
+        "secondaryTags":  [
+                              "POST-MYSCHEME UPDATE",
+                              "Lithium",
+                              "Nickel",
+                              "November 2026"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Newly Launched",
+        "tier":  2,
+        "significanceScore":  87,
+        "priorityRationale":  "POST-18/09/2026 CABINET APPROVAL (Nov 2026)! ₹2,814 cr offering up to 30% capex subsidy for domestic lithium \u0026 nickel processing!",
+        "launchDate":  "2026-11",
+        "lastMajorUpdate":  "2026-11",
+        "horizon":  "FY 2026-27 to FY 2030-31 (5 years)",
+        "purpose":  "Establish domestic refining and processing plants for critical minerals (especially lithium and nickel) to cut import dependency for EV batteries, electronics, and defence.",
+        "keyFeatures":  [
+                            "Approved by Union Cabinet in November 2026 (complements National Critical Mineral Mission \u0026 Budget 2026-27 Rare Earth Corridors in OD, KL, AP, TN).",
+                            "Up to 30% capital subsidy on eligible investments.",
+                            "Project subsidy caps: ₹500 crore per lithium processing project; ₹900 crore per nickel processing project."
+                        ],
+        "eligibility":  "Domestic/JV mineral processing companies setting up eligible lithium/nickel refining plants in India.",
+        "exclusions":  "Raw ore export-only mining operations.",
+        "budget":  {
+                       "fy2026_27":  "Initial FY 2026-27 launch outlay",
+                       "totalOutlay":  "₹2,814 crore (FY 2026-27 to FY 2030-31)",
+                       "fundingPattern":  "100% Central Sector (up to 30% capex grant)"
+                   },
+        "latestMilestone":  "Approved by Union Cabinet in November 2026.",
+        "implications":  {
+                             "economic":  "Breaks strategic vulnerability to China-dominated midstream mineral refining (critical for EV/BESS).",
+                             "social":  "High-value metallurgy \u0026 industrial jobs in mineral-bearing eastern/southern states.",
+                             "governance":  "Directly reinforces domestic-content rules in VGF Energy Storage (40%) \u0026 PM E-DRIVE.",
+                             "challenges":  "Securing steady overseas raw-ore off-take \u0026 managing toxic tailings waste safely."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B",
+                                              "NABARD Grade A"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Cabinet approved Nov 2026 (post-myScheme 18/09/2026 cutoff!).",
+                                                       "Outlay: ₹2,814 cr (2026-31); 30% capex subsidy.",
+                                                       "Caps: ₹500 cr (lithium), ₹900 cr (nickel)."
+                                                   ],
+                                "sdgLink":  "SDG 9, SDG 7, SDG 13",
+                                "relatedSchemes":  [
+                                                       "vgf-energy-storage",
+                                                       "pm-e-drive",
+                                                       "ism-2"
+                                                   ]
+                            },
+        "mySchemeStatus":  "New After 18/09/2026",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  true,
+        "sources":  [
+                        "PIB (Nov 2026)",
+                        "Chronicle India"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "ecms-40000",
+        "name":  "Electronics Components Manufacturing Scheme",
+        "acronym":  "ECMS",
+        "formerName":  null,
+        "ministry":  "Ministry of Electronics and Information Technology",
+        "implementingAgency":  "MeitY",
+        "category":  "Science, IT \u0026 Communications",
+        "secondaryTags":  [
+                              "Budget 2026-27",
+                              "Electronics",
+                              "₹40,000 Cr",
+                              "Atmanirbhar"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Revamped / Upgraded",
+        "tier":  2,
+        "significanceScore":  88,
+        "priorityRationale":  "Union Budget 2026-27 expanded outlay dramatically to ₹40,000 crore — deepening value addition beyond final smartphone assembly!",
+        "launchDate":  "2025",
+        "lastMajorUpdate":  "2026-02-01",
+        "horizon":  "Multi-year component manufacturing window",
+        "purpose":  "Anchor domestic manufacturing of passive/active electronic components, sub-assemblies, PCBs, displays, and camera modules to raise domestic value addition (DVA).",
+        "keyFeatures":  [
+                            "Union Budget 2026-27 hiked scheme outlay to ₹40,000 crore (from ~₹22,919 cr initial approval).",
+                            "Provides turnover-linked \u0026 capex-linked incentives plus employment linkage.",
+                            "Complements India Semiconductor Mission (ISM) 2.0."
+                        ],
+        "eligibility":  "Domestic and global electronic component/sub-assembly manufacturers investing in India.",
+        "exclusions":  "CKD/SKD final assembly-only units without component localization.",
+        "budget":  {
+                       "fy2026_27":  "Scaled allocation inside ₹40,000 crore expanded envelope",
+                       "totalOutlay":  "₹40,000 crore (expanded Union Budget 2026-27)",
+                       "fundingPattern":  "100% Central Sector incentives"
+                   },
+        "latestMilestone":  "Outlay sharply raised to ₹40,000 crore in Union Budget 2026-27.",
+        "implications":  {
+                             "economic":  "Lifts India\u0027s electronics DVA from ~18–20% toward 35–40% and narrows trade deficit.",
+                             "social":  "Large-scale skilled factory employment (high female share in precision assembly).",
+                             "governance":  "Shifts policy focus from assembly-PLI toward deep upstream supply-chain resilience.",
+                             "challenges":  "Zero-duty FTA imports, high precision power/water requirements, \u0026 tooling ecosystems."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Budget 2026-27 expanded outlay: ₹40,000 crore.",
+                                                       "Ministry: MeitY; Target: PCBs, camera modules, displays, passive components."
+                                                   ],
+                                "sdgLink":  "SDG 9, SDG 8",
+                                "relatedSchemes":  [
+                                                       "ism-2",
+                                                       "indiaai-mission"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (Union Budget 2026-27)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "ism-2",
+        "name":  "India Semiconductor Mission 2.0 (Semicon 2.0)",
+        "acronym":  "ISM 2.0",
+        "formerName":  "India Semiconductor Mission 1.0 (₹76,000 cr)",
+        "ministry":  "Ministry of Electronics and Information Technology",
+        "implementingAgency":  "India Semiconductor Mission (MeitY)",
+        "category":  "Science, IT \u0026 Communications",
+        "secondaryTags":  [
+                              "Semiconductors",
+                              "Budget 2026-27",
+                              "Full-Stack IP"
+                          ],
+        "schemeType":  "Policy / Mission / Fund",
+        "status":  "Budget Announced",
+        "tier":  2,
+        "significanceScore":  89,
+        "priorityRationale":  "Flagship Union Budget 2026-27 launch expanding from fabs/OSATs into chip equipment, materials \u0026 full-stack Indian IP!",
+        "launchDate":  "2026-02-01",
+        "lastMajorUpdate":  "2026-02-01",
+        "horizon":  "Multi-year Semicon 2.0 roadmap",
+        "purpose":  "Expand India\u0027s semiconductor ecosystem beyond fabs/ATMPs into wafer/chemical materials, lithography/test equipment, and full-stack indigenous chip IP design.",
+        "keyFeatures":  [
+                            "Builds upon ISM 1.0 (₹76,000 cr approved, multiple commercial fabs \u0026 OSAT units underway in Gujarat, Assam, etc.).",
+                            "Budget 2026-27 prioritizes: (1) equipment \u0026 specialty material localization, (2) full-stack Indian IP design, (3) supply-chain resilience \u0026 skilling.",
+                            "Integrates with DLI (Design Linked Incentive) \u0026 Chips-to-Startup (C2S)."
+                        ],
+        "eligibility":  "Semiconductor fabs, OSAT/ATMP, equipment/materials suppliers, and Indian chip design startups.",
+        "exclusions":  "Non-semiconductor software IT services.",
+        "budget":  {
+                       "fy2026_27":  "Union Budget 2026-27 launch funding",
+                       "totalOutlay":  "Follows ₹76,000 cr ISM 1.0 baseline (ISM 2.0 multi-year allocations)",
+                       "fundingPattern":  "Central fiscal support + State pari-passu subsidies"
+                   },
+        "latestMilestone":  "ISM 2.0 announced in Union Budget 2026-27.",
+        "implications":  {
+                             "economic":  "Strategic insulation from Taiwan-Strait / geopolitical chip shocks; captures high-margin IP royalties.",
+                             "social":  "Positions India\u0027s ~20% share of global chip-design engineers into domestic IP ownership.",
+                             "governance":  "Dedicated independent ISM division enabling rapid global-fab negotiations.",
+                             "challenges":  "Ultra-pure water/power continuity, extreme capex intensity, \u0026 lagging-vs-leading node economics."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "ISM 2.0 announced Budget 2026-27; builds on ₹76,000 cr ISM 1.0.",
+                                                       "Focus: equipment, materials, full-stack Indian IP."
+                                                   ],
+                                "sdgLink":  "SDG 9",
+                                "relatedSchemes":  [
+                                                       "ecms-40000",
+                                                       "indiaai-mission",
+                                                       "critical-mineral-processing"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (Union Budget 2026-27)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "indiaai-mission",
+        "name":  "IndiaAI Mission",
+        "acronym":  "IndiaAI",
+        "formerName":  null,
+        "ministry":  "Ministry of Electronics and Information Technology",
+        "implementingAgency":  "IndiaAI Independent Business Division (Digital India Corp)",
+        "category":  "Science, IT \u0026 Communications",
+        "secondaryTags":  [
+                              "AI",
+                              "Sovereign GPUs",
+                              "LLMs",
+                              "Deep Tech"
+                          ],
+        "schemeType":  "Policy / Mission / Fund",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  86,
+        "priorityRationale":  "₹10,371.92 cr national AI mission building sovereign GPU compute, Indian foundational LLMs \u0026 Safe AI!",
+        "launchDate":  "2024-03-07",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "5 years (2024–2029)",
+        "purpose":  "Establish a comprehensive, sovereign, safe, and inclusive AI ecosystem democratizing compute access, Indian datasets, and indigenous foundation models.",
+        "keyFeatures":  [
+                            "7 pillars: IndiaAI Compute (subsidized GPU pool), Innovation Centre (indigenous LLMs/SLMs), Datasets Platform (AIKosh), Application Dev, FutureSkills, Startup Financing, Safe \u0026 Trusted AI.",
+                            "Union Budget 2026-27 added tax holiday until 2047 for foreign cloud firms serving global customers from Indian data centres (via Indian reseller)."
+                        ],
+        "eligibility":  "Startups, academia, researchers, public-sector agencies, and Indian AI innovators.",
+        "exclusions":  "Unvetted high-risk unsafe AI deployments lacking guardrails.",
+        "budget":  {
+                       "fy2026_27":  "Phased releases under ₹10,371.92 cr 5-yr envelope",
+                       "totalOutlay":  "₹10,371.92 crore (5 years)",
+                       "fundingPattern":  "100% Central Sector + PPP compute empanelment"
+                   },
+        "latestMilestone":  "Rapid GPU empanelment, AIKosh dataset expansion \u0026 Budget 2026-27 cloud data-centre tax holiday to 2047.",
+        "implications":  {
+                             "economic":  "Lowers prohibitive GPU barrier for Indian startups and spurs AI-led productivity across agri/health/governance.",
+                             "social":  "Multilingual Indian-language LLMs bridge digital divides across 22 scheduled languages.",
+                             "governance":  "Safe \u0026 Trusted AI pillar pioneers risk-balanced governance (\u0027pro-innovation\u0027).",
+                             "challenges":  "Rapid GPU obsolescence cycles, data-centre power/water footprint, \u0026 global hyperscaler talent poaching."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B",
+                                              "NABARD Grade A"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Outlay: ₹10,371.92 cr (5 yrs, approved 7 Mar 2024); 7 pillars.",
+                                                       "Dataset platform: AIKosh; Budget 2026-27 cloud tax holiday till 2047."
+                                                   ],
+                                "sdgLink":  "SDG 9, SDG 8",
+                                "relatedSchemes":  [
+                                                       "national-quantum-mission",
+                                                       "ism-2",
+                                                       "digital-agriculture-mission"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "national-quantum-mission",
+        "name":  "National Quantum Mission",
+        "acronym":  "NQM",
+        "formerName":  null,
+        "ministry":  "Ministry of Science and Technology",
+        "implementingAgency":  "Department of Science \u0026 Technology (DST) + 4 Thematic Hubs",
+        "category":  "Science, IT \u0026 Communications",
+        "secondaryTags":  [
+                              "Quantum Computing",
+                              "Deep Tech",
+                              "2023-2031"
+                          ],
+        "schemeType":  "Policy / Mission / Fund",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  74,
+        "priorityRationale":  "₹6,003.65 cr 8-year deep-tech mission (2023–31) placing India in the top-7 quantum nations!",
+        "launchDate":  "2023-04-19",
+        "lastMajorUpdate":  "2026-03",
+        "horizon":  "FY 2023-24 to FY 2030-31 (8 years)",
+        "purpose":  "Seed, nurture, and scale scientific \u0026 industrial R\u0026D in quantum computing, quantum communication, sensing/metrology, and quantum materials.",
+        "keyFeatures":  [
+                            "Targets intermediate-scale quantum computers (50–1,000 physical qubits) \u0026 2,000 km satellite/fiber QKD secure communications.",
+                            "4 Thematic Hubs (T-Hubs) hosted at IISc Bengaluru (Computing), IIT Madras (Communication), IIT Bombay (Sensing), IIT Delhi (Materials)."
+                        ],
+        "eligibility":  "National research institutes, IITs/IISc, startups, and defence/telecom R\u0026D consortia.",
+        "exclusions":  "Non-quantum conventional IT hardware.",
+        "budget":  {
+                       "fy2026_27":  "Phased T-Hub grants",
+                       "totalOutlay":  "₹6,003.65 crore (8 years, 2023–31)",
+                       "fundingPattern":  "100% Central Sector R\u0026D Mission"
+                   },
+        "latestMilestone":  "All 4 T-Hubs operational \u0026 seeding deep-tech quantum startups in 2025-26.",
+        "implications":  {
+                             "economic":  "Future-proofs cybersecurity, drug discovery, and materials science industries.",
+                             "social":  "Positions Indian academia at the frontier of physics \u0026 cryptography.",
+                             "governance":  "Protects banking, UPI, and defence networks from post-quantum decryption threats.",
+                             "challenges":  "Cryogenic component supply reliance \u0026 specialized PhD talent retention."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Outlay: ₹6,003.65 cr (2023–31); 50–1,000 qubits; 2,000 km QKD.",
+                                                       "4 T-Hubs: IISc, IIT Madras, IIT Bombay, IIT Delhi."
+                                                   ],
+                                "sdgLink":  "SDG 9",
+                                "relatedSchemes":  [
+                                                       "indiaai-mission",
+                                                       "bioe3"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2023-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "bioe3",
+        "name":  "BioE3 Policy (Biotechnology for Economy, Environment and Employment)",
+        "acronym":  "BioE3",
+        "formerName":  null,
+        "ministry":  "Ministry of Science and Technology",
+        "implementingAgency":  "Department of Biotechnology (DBT) + BIRAC",
+        "category":  "Science, IT \u0026 Communications",
+        "secondaryTags":  [
+                              "Biomanufacturing",
+                              "Bioeconomy",
+                              "Green Growth"
+                          ],
+        "schemeType":  "Policy / Mission / Fund",
+        "status":  "Active",
+        "tier":  4,
+        "significanceScore":  72,
+        "priorityRationale":  "India\u0027s flagship biomanufacturing policy targeting a $300 billion bioeconomy by 2030!",
+        "launchDate":  "2024-08-24",
+        "lastMajorUpdate":  "2026-03",
+        "horizon":  "Policy roadmap toward 2030 ($300B bioeconomy)",
+        "purpose":  "Fosters high-performance biomanufacturing across bio-based chemicals, smart proteins, precision biotherapeutics, climate-resilient agri, carbon capture \u0026 marine/space biotech.",
+        "keyFeatures":  [
+                            "6 thematic pillars anchored by Bio-AI hubs, biofoundries, and biomanufacturing hubs.",
+                            "Promotes PPP funding via joint DBT–BIRAC calls moving from lab biology to commercial scale."
+                        ],
+        "eligibility":  "Biotech startups, academic labs, and industrial biomanufacturing firms.",
+        "exclusions":  "Unsustainable fossil-based chemical processes.",
+        "budget":  {
+                       "fy2026_27":  "Continuous DBT–BIRAC competitive grants \u0026 PPPs",
+                       "totalOutlay":  "Multi-sectoral R\u0026D grants (synergizes with ₹10,000 cr Biopharma SHAKTI)",
+                       "fundingPattern":  "Central grants + PPP co-investment"
+                   },
+        "latestMilestone":  "Bio-AI hubs \u0026 biofoundry calls rolling out across India in 2025-26.",
+        "implications":  {
+                             "economic":  "Replaces petroleum-derived materials with renewable bio-based alternatives.",
+                             "social":  "High-value bio-manufacturing jobs \u0026 affordable precision biologics.",
+                             "governance":  "Positions India early in global synthetic-biology governance.",
+                             "challenges":  "Bioreactor scale-up costs \u0026 regulatory clarity for precision/GM foods."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "NABARD Grade A"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Approved 24 Aug 2024; 6 thematic pillars; Target: $300B bioeconomy by 2030."
+                                                   ],
+                                "sdgLink":  "SDG 9, SDG 12, SDG 13",
+                                "relatedSchemes":  [
+                                                       "biopharma-shakti",
+                                                       "gobardhan-ncbs"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "mission-mausam",
+        "name":  "Mission Mausam",
+        "acronym":  "Mission Mausam",
+        "formerName":  null,
+        "ministry":  "Ministry of Earth Sciences",
+        "implementingAgency":  "IMD, IITM Pune \u0026 NCMRWF",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Weather Forecasting",
+                              "Climate Smart",
+                              "AI Radars"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  73,
+        "priorityRationale":  "₹2,000 cr AI-enabled weather \u0026 climate-smart radar upgrade crucial for agriculture (PMFBY) \u0026 extreme-weather alerts.",
+        "launchDate":  "2024-09-11",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "2024–2026 (initial 2-year phase)",
+        "purpose":  "Make India \u0027Weather-Ready and Climate-Smart\u0027 by upgrading atmospheric observation, Doppler radars, high-performance computers, and AI/ML forecasting down to panchayat scale.",
+        "keyFeatures":  [
+                            "Targets next-gen Doppler Weather Radars, wind profilers, radio sondes, \u0026 ocean observations.",
+                            "Integrates AI/ML with physics-based models for hyperlocal short-to-medium range alerts \u0026 air-quality forecasts."
+                        ],
+        "eligibility":  "Universal public good serving farmers, aviation, shipping, disaster agencies, \u0026 citizens.",
+        "exclusions":  "Not an individual benefit scheme.",
+        "budget":  {
+                       "fy2026_27":  "Final phase deployment under ₹2,000 cr outlay",
+                       "totalOutlay":  "₹2,000 crore (2024–2026)",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "Deployment of next-gen HPCs \u0026 radars across India.",
+        "implications":  {
+                             "economic":  "Saves billions in avoided monsoon/cyclone crop \u0026 infrastructure losses.",
+                             "social":  "Hyperlocal extreme-weather warnings save lives in coastal \u0026 Himalayan belts.",
+                             "governance":  "Feeds critical weather triggers directly into PMFBY / WINDS \u0026 NDMA.",
+                             "challenges":  "Data gaps in high-altitude glaciers \u0026 rapid urban micro-climate heatwaves."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "NABARD Grade A"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Approved 11 Sep 2024; Outlay: ₹2,000 cr (2 yrs); MoES.",
+                                                       "Agencies: IMD, IITM Pune, NCMRWF."
+                                                   ],
+                                "sdgLink":  "SDG 13 (Climate Action), SDG 2",
+                                "relatedSchemes":  [
+                                                       "pmfby",
+                                                       "vb-g-ram-g"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "vistar",
+        "name":  "Viksit Bharat Initiative for Statistical Transformation, Analytics \u0026 Research",
+        "acronym":  "VISTAR",
+        "formerName":  null,
+        "ministry":  "Ministry of Statistics and Programme Implementation",
+        "implementingAgency":  "MoSPI (NSO + State Statistical Systems)",
+        "category":  "Science, IT \u0026 Communications",
+        "secondaryTags":  [
+                              "POST-MYSCHEME UPDATE",
+                              "8th Economic Census",
+                              "November 2026",
+                              "AI Data"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Newly Launched",
+        "tier":  2,
+        "significanceScore":  86,
+        "priorityRationale":  "POST-18/09/2026 CABINET APPROVAL (Nov 2026)! ₹4,371.10 cr overhaul delivering 59 surveys, 8th Economic Census \u0026 AI governance analytics!",
+        "launchDate":  "2026-11",
+        "lastMajorUpdate":  "2026-11",
+        "horizon":  "FY 2026-27 to FY 2030-31 (5 years)",
+        "purpose":  "Overhaul India\u0027s national statistical architecture with high-frequency surveys, the 8th Economic Census, upgraded state statistical capacity, and AI-driven data analytics.",
+        "keyFeatures":  [
+                            "Approved by Union Cabinet in November 2026 with ₹4,371.10 crore outlay (FY 2026-27 to 2030-31).",
+                            "Executes 59 targeted statistical surveys and the landmark 8th Economic Census.",
+                            "Modernizes State/UT statistical machinery and embeds AI/ML analytics into evidence-based policymaking."
+                        ],
+        "eligibility":  "National \u0026 State statistical agencies, researchers, and policymakers.",
+        "exclusions":  "Commercial private polling agencies (public data outputs accessible).",
+        "budget":  {
+                       "fy2026_27":  "Initial FY 2026-27 launch outlay",
+                       "totalOutlay":  "₹4,371.10 crore (FY 2026-27 to FY 2030-31)",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "Approved by Union Cabinet in November 2026.",
+        "implications":  {
+                             "economic":  "Rebuilds global credibility of India\u0027s GDP, CPI, employment \u0026 MSME datasets driving lower sovereign borrowing costs.",
+                             "social":  "Granular district/state data sharpens targeting of welfare subsidies to genuinely needy groups.",
+                             "governance":  "Directly addresses decades-old \u0027data lag\u0027 critiques through real-time AI/CAPI survey integration.",
+                             "challenges":  "Ensuring statistical independence, citizen privacy, \u0026 enumerator training quality."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B",
+                                              "NABARD Grade A"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Cabinet approved Nov 2026 (post-myScheme 18/09/2026 cutoff!).",
+                                                       "Outlay: ₹4,371.10 cr (2026-31); MoSPI.",
+                                                       "Includes 59 surveys + 8th Economic Census + AI analytics."
+                                                   ],
+                                "sdgLink":  "SDG 17.18 (Data \u0026 Statistical Capacity), SDG 16",
+                                "relatedSchemes":  [
+                                                       "indiaai-mission",
+                                                       "pm-vgsy"
+                                                   ]
+                            },
+        "mySchemeStatus":  "New After 18/09/2026",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  true,
+        "sources":  [
+                        "PIB (Nov 2026)",
+                        "Chronicle India"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "postal-estates-management",
+        "name":  "Estates Management Scheme (Department of Posts)",
+        "acronym":  "EMS-DoP",
+        "formerName":  null,
+        "ministry":  "Ministry of Communications",
+        "implementingAgency":  "Department of Posts (India Post)",
+        "category":  "Transport \u0026 Infrastructure",
+        "secondaryTags":  [
+                              "POST-MYSCHEME UPDATE",
+                              "India Post",
+                              "November 2026",
+                              "16th FC"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Extended",
+        "tier":  4,
+        "significanceScore":  71,
+        "priorityRationale":  "POST-18/09/2026 CABINET APPROVAL (Nov 2026)! ₹1,491 cr continuation modernizing India Post into rural logistics \u0026 business hubs.",
+        "launchDate":  "2026-11",
+        "lastMajorUpdate":  "2026-11",
+        "horizon":  "FY 2026-27 to FY 2030-31 (16th FC cycle)",
+        "purpose":  "Modernize operational post offices, construct new buildings, transform rural offices into logistics/business hubs, and preserve heritage postal assets.",
+        "keyFeatures":  [
+                            "Approved in November 2026 for 16th Finance Commission cycle (FY 2026-27 to 2030-31).",
+                            "Total outlay of ₹1,491 crore.",
+                            "Supports last-mile rural banking (IPPB), e-commerce parcel hubs, \u0026 heritage building conservation."
+                        ],
+        "eligibility":  "Department of Posts operational facilities \u0026 heritage post offices across India.",
+        "exclusions":  "Private courier infrastructure.",
+        "budget":  {
+                       "fy2026_27":  "Phased 16th FC cycle outlay",
+                       "totalOutlay":  "₹1,491 crore (FY 2026-27 to 2030-31)",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "Union Cabinet approved continuation in November 2026.",
+        "implications":  {
+                             "economic":  "Leverages India Post\u0027s unmatched 1.6L+ office network as e-commerce \u0026 rural logistics backbone.",
+                             "social":  "Upgrades citizen service experience for IPPB, SSY, and pension withdrawals in rural India.",
+                             "governance":  "Preserves architectural heritage while cutting rental liabilities.",
+                             "challenges":  "Sustaining commercial viability against private logistics \u0026 digital UPI competition."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims",
+                                              "SSC",
+                                              "IBPS"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Cabinet approved Nov 2026 (post-myScheme 18/09/2026 cutoff!).",
+                                                       "Outlay: ₹1,491 cr (16th FC cycle 2026-31)."
+                                                   ],
+                                "sdgLink":  "SDG 9, SDG 11",
+                                "relatedSchemes":  [
+                                                       "pmjdy",
+                                                       "ssy"
+                                                   ]
+                            },
+        "mySchemeStatus":  "New After 18/09/2026",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  true,
+        "sources":  [
+                        "PIB (Nov 2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pmgkay",
+        "name":  "Pradhan Mantri Garib Kalyan Anna Yojana",
+        "acronym":  "PMGKAY",
+        "formerName":  "Integrated NFSA + COVID PMGKAY",
+        "ministry":  "Ministry of Consumer Affairs, Food and Public Distribution",
+        "implementingAgency":  "DFPD + FCI + State PDS Fair Price Shops (ONORC)",
+        "category":  "Social welfare \u0026 Empowerment",
+        "secondaryTags":  [
+                              "Food Security",
+                              "NFSA",
+                              "Fortified Rice",
+                              "Extended 2028"
+                          ],
+        "schemeType":  "Statutory / Act-Based",
+        "status":  "Extended",
+        "tier":  1,
+        "significanceScore":  93,
+        "priorityRationale":  "World\u0027s largest food-security program (80+ cr citizens, ₹11.80 lakh cr 5-yr block) extended to Dec 2028 incl. fortified rice!",
+        "launchDate":  "2020-03-26",
+        "lastMajorUpdate":  "2025-12",
+        "horizon":  "Extended up to December 2028 (5-year block Jan 2024 – Dec 2028)",
+        "purpose":  "Ensure food and nutritional security for 80+ crore poor and vulnerable citizens by supplying FREE food grains under the National Food Security Act, 2013.",
+        "keyFeatures":  [
+                            "Free food grains: 5 kg/person/month for Priority Households (PHH); 35 kg/family/month for Antyodaya Anna Yojana (AAY) poorest households.",
+                            "Extended for 5 years (Jan 2024 – Dec 2028) with ~₹11.80 lakh crore total Central food subsidy.",
+                            "Universal supply of fortified rice (iron, folic acid, vitamin B12) extended up to December 2028.",
+                            "Fully portable nationwide via One Nation One Ration Card (ONORC)."
+                        ],
+        "eligibility":  "81.35 crore NFSA beneficiaries (up to 75% rural \u0026 50% urban population per State caps).",
+        "exclusions":  "Non-NFSA affluent households \u0026 income-tax payers per State exclusion lists.",
+        "budget":  {
+                       "fy2026_27":  "~₹2+ lakh crore annual food subsidy envelope",
+                       "totalOutlay":  "₹11.80 lakh crore (5-year block: Jan 2024 – Dec 2028)",
+                       "fundingPattern":  "100% Central Government food subsidy"
+                   },
+        "latestMilestone":  "Fortified rice \u0026 free foodgrain framework confirmed running through December 2028.",
+        "implications":  {
+                             "economic":  "Saves poor families substantial cash for health/education; stabilizes MSP procurement cycle.",
+                             "social":  "Nearly eliminated extreme starvation/hunger shocks; ONORC protects interstate migrant workers.",
+                             "governance":  "e-PoS biometric authentication + Aadhaar seeding curtailed PDS diversion dramatically.",
+                             "challenges":  "Massive fiscal food-subsidy footprint; outdated 2011 Census coverage caps leaving eligible newcomers out; rice/wheat skew vs millets/pulses."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "NABARD Grade A",
+                                              "RBI Grade B",
+                                              "SSC CGL"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "5-yr block (Jan 2024–Dec 2028): ₹11.80 lakh crore outlay.",
+                                                       "PHH: 5 kg/person/mo; AAY: 35 kg/family/mo (FREE).",
+                                                       "Fortified rice extended to Dec 2028; Portability: ONORC."
+                                                   ],
+                                "sdgLink":  "SDG 2 (Zero Hunger), SDG 1",
+                                "relatedSchemes":  [
+                                                       "pm-poshan-school",
+                                                       "pm-poshan-2",
+                                                       "worlds-largest-grain-storage"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)",
+                        "nfsa.gov.in"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    }
+]

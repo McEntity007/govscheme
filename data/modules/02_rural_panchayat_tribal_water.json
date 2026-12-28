@@ -1,0 +1,1198 @@
+[
+    {
+        "id":  "vb-g-ram-g",
+        "name":  "Viksit Bharat–Guarantee for Rozgar and Ajeevika Mission (Gramin)",
+        "acronym":  "VB–G RAM G",
+        "formerName":  "MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Act, 2005)",
+        "ministry":  "Ministry of Rural Development",
+        "implementingAgency":  "Department of Rural Development + Gram Panchayats (State Govts)",
+        "category":  "Skills \u0026 Employment",
+        "secondaryTags":  [
+                              "Statutory Act",
+                              "Rural Employment",
+                              "Replaced MGNREGA",
+                              "Flagship"
+                          ],
+        "schemeType":  "Statutory / Act-Based",
+        "status":  "Newly Launched",
+        "tier":  1,
+        "significanceScore":  99,
+        "priorityRationale":  "Historic 2025-26 statutory reform repealing MGNREGA 2005 and raising guaranteed wage employment from 100 to 125 days/year (in force 1 July 2026).",
+        "launchDate":  "2026-07-01",
+        "lastMajorUpdate":  "2026-07-02",
+        "horizon":  "Permanent Statutory Act (aligned with Viksit Bharat @2047)",
+        "purpose":  "Provide an enhanced statutory guarantee of 125 days of wage employment per financial year to rural households while creating durable, climate-resilient, productivity-oriented rural assets.",
+        "keyFeatures":  [
+                            "Enacted via VB–G RAM G Act, 2025 (introduced Dec 16, 2025; Presidential assent late Dec 2025); officially came into force 1 July 2026 (national launch at Tirupati on 2 July 2026).",
+                            "Formally repealed and replaced MGNREGA, 2005.",
+                            "Statutory guarantee enhanced from 100 days to 125 days of unskilled manual wage work per rural household per FY.",
+                            "Four core asset pillars: (1) Water security, (2) Core rural infrastructure, (3) Livelihood-related infrastructure, (4) Extreme weather mitigation \u0026 climate resilience.",
+                            "Bottom-up planning via Viksit Gram Panchayat Plans (VGPPs) with biometric attendance, geo-referencing, and real-time digital wage monitoring."
+                        ],
+        "eligibility":  "Any rural household whose adult members volunteer to do unskilled manual work (registered with Gram Panchayat).",
+        "exclusions":  "Urban households; skilled/non-manual work outside permitted material-labour ratio guidelines.",
+        "budget":  {
+                       "fy2026_27":  "₹95,692 crore (BE for VB–G RAM G) + ₹30,000 crore transition component mapped to MGNREGS",
+                       "totalOutlay":  "Annual demand-driven statutory budgetary appropriation",
+                       "fundingPattern":  "Statutory Centre–State wage/material cost-sharing framework"
+                   },
+        "latestMilestone":  "Came into force nationwide on 1 July 2026; Union Budget 2026-27 provided ₹95,692 cr (+₹30,000 cr MGNREGS transition).",
+        "implications":  {
+                             "economic":  "25% higher wage-day guarantee lifts rural safety-net income floor and directs public works toward productive climate-resilient capital formation.",
+                             "social":  "Major lifeline for landless, SC/ST, and women rural workers while curbing distress seasonal migration.",
+                             "governance":  "VGPPs strengthen Gram Sabha participatory planning; digital/biometric stacks curb ghost muster rolls.",
+                             "challenges":  "Transition friction from MGNREGA; state capacity for evidence-based VGPPs; balancing fiscal burden with timely wage disbursement."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B",
+                                              "SSC CGL",
+                                              "State PSCs"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Repealed MGNREGA, 2005; effective 1 July 2026 (national launch 2 July 2026, Tirupati).",
+                                                       "Guaranteed work raised from 100 → 125 days/year.",
+                                                       "FY 2026-27 BE: ₹95,692 crore (+ ₹30,000 cr MGNREGS transition).",
+                                                       "Planning instrument: Viksit Gram Panchayat Plans (VGPPs)."
+                                                   ],
+                                "sdgLink":  "SDG 1 (No Poverty), SDG 8 (Decent Work), SDG 13 (Climate Action)",
+                                "relatedSchemes":  [
+                                                       "day-nrlm",
+                                                       "pmay-g",
+                                                       "pm-vgsy",
+                                                       "pmksy-agri"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (Dec 2025 \u0026 July 2026)",
+                        "PRS India",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "day-nrlm",
+        "name":  "Deendayal Antyodaya Yojana – National Rural Livelihoods Mission",
+        "acronym":  "DAY-NRLM",
+        "formerName":  "Swarnjayanti Gram Swarozgar Yojana (SGSY) / Aajeevika",
+        "ministry":  "Ministry of Rural Development",
+        "implementingAgency":  "DoRD + State Rural Livelihoods Missions (SRLMs)",
+        "category":  "Social welfare \u0026 Empowerment",
+        "secondaryTags":  [
+                              "SHG",
+                              "Women Empowerment",
+                              "Lakhpati Didi",
+                              "Rural Credit"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  1,
+        "significanceScore":  93,
+        "priorityRationale":  "World\u0027s largest women SHG livelihood platform anchoring Lakhpati Didi (3 cr crossed; 6 cr target by 2029), Bank Sakhis \u0026 Drone Didis.",
+        "launchDate":  "2011-06-03",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "Ongoing (Lakhpati Didi Phase 2 target: 6 crore by March 2029)",
+        "purpose":  "Reduce rural poverty by mobilizing at least one woman from every poor rural household into Self-Help Groups (SHGs) and linking them to sustained credit, skills, and livelihoods.",
+        "keyFeatures":  [
+                            "Flagship sub-initiatives: Lakhpati Didi, Namo Drone Didi, Krishi Sakhi, Bank Sakhi, Pashu Sakhi, SVEP (Start-up Village Entrepreneurship), Mahila Kisan Sashaktikaran Pariyojana (MKSP), and Saras Aajeevika.",
+                            "Revolving Fund (₹20,000–30,000/SHG) \u0026 Community Investment Fund (CIF up to ₹2.5L/SHG).",
+                            "Collateral-free SHG bank credit up to ₹20 lakh with 7% effective interest rate (3% subvention on prompt repayment in priority districts).",
+                            "Linked with e-Saras \u0026 ONDC for marketing SHG products."
+                        ],
+        "eligibility":  "Poor and vulnerable rural households identified via SECC / Participatory Identification of Poor (PIP).",
+        "exclusions":  "Urban households (covered under DAY-NULM).",
+        "budget":  {
+                       "fy2026_27":  "₹19,200 crore (BE)",
+                       "totalOutlay":  "Annual CSS allocation (₹19,200 cr in FY 2026-27)",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 100% UTs)"
+                   },
+        "latestMilestone":  "Budget 2026-27 allocated ₹19,200 crore; Lakhpati Didi crossed 3 crore ahead of timeline.",
+        "implications":  {
+                             "economic":  "Deepens rural financial inclusion (\u003e98% SHG loan repayment) and unlocks women-led micro-enterprise GDP.",
+                             "social":  "Transforms intra-household bargaining power, literacy, and leadership of 10+ crore rural women.",
+                             "governance":  "Builds massive community cadre infrastructure (Sakhis) acting as last-mile delivery agents for other ministries.",
+                             "challenges":  "Sustaining Lakhpati income threshold across non-farm value chains; market saturation and state SRLM capacity gaps."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B",
+                                              "IBPS AFO"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "FY 2026-27 BE: ₹19,200 crore.",
+                                                       "Collateral-free SHG loan limit: ₹20 lakh.",
+                                                       "Core umbrella for Lakhpati Didi (target doubled 3 cr → 6 cr by March 2029) \u0026 SVEP."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 5 (Gender Equality), SDG 8",
+                                "relatedSchemes":  [
+                                                       "lakhpati-didi",
+                                                       "vb-g-ram-g",
+                                                       "pm-fme"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/day-nrlm",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "lakhpati-didi",
+        "name":  "Lakhpati Didi Initiative",
+        "acronym":  "Lakhpati Didi",
+        "formerName":  null,
+        "ministry":  "Ministry of Rural Development",
+        "implementingAgency":  "DoRD (under DAY-NRLM) + SRLMs",
+        "category":  "Women and Child",
+        "secondaryTags":  [
+                              "SHG",
+                              "Women Income",
+                              "Missing on myScheme",
+                              "Milestone"
+                          ],
+        "schemeType":  "Policy / Mission / Fund",
+        "status":  "Extended",
+        "tier":  1,
+        "significanceScore":  91,
+        "priorityRationale":  "MISSING on myScheme! Achieved 3 crore Lakhpati Didis milestone ahead of schedule; target doubled to 6 crore by March 2029.",
+        "launchDate":  "2023-08-15",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "Revised target: 6 crore Lakhpati Didis by March 2029",
+        "purpose":  "Enable rural women members of Self-Help Groups (SHGs) to achieve a sustainable annual household income of ₹1 lakh or more (₹10,000+ monthly average over ≥4 agricultural seasons).",
+        "keyFeatures":  [
+                            "Target upgraded sequentially: 2 crore → 3 crore (achieved ahead of schedule) → 6 crore by March 2029.",
+                            "Operates through diversified livelihood plans (agriculture, livestock, plumbing, drone operations, LED making, food processing).",
+                            "Community Resource Persons (CRPs / Didis) provide business planning, credit linkage, and digital bookkeeping via LokOS app.",
+                            "Supported by multi-ministry convergence (Agri, MSDE, MSME, Tourism, Textiles)."
+                        ],
+        "eligibility":  "Women members of DAY-NRLM Self-Help Groups (SHGs).",
+        "exclusions":  "Non-SHG urban households.",
+        "budget":  {
+                       "fy2026_27":  "Funded through DAY-NRLM (₹19,200 cr BE) \u0026 converging ministry budgets",
+                       "totalOutlay":  "No standalone line item; converged under DAY-NRLM",
+                       "fundingPattern":  "60:40 Centre–State under DAY-NRLM"
+                   },
+        "latestMilestone":  "Crossed landmark 3 crore Lakhpati Didis in 2026; target doubled to 6 crore by March 2029.",
+        "implications":  {
+                             "economic":  "Substantially boosts rural female labour force participation (FLFPR) and diversifies household earnings.",
+                             "social":  "Positions women as primary economic earners driving child education, nutrition, and sanitation spending.",
+                             "governance":  "Outcome-measured livelihood model tracked through LokOS digital MIS.",
+                             "challenges":  "Verifying \u0027sustainable\u0027 vs one-off income spikes; ensuring market access and product quality standardization."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Income benchmark: ≥₹1 lakh/year sustainable (over at least 4 agri seasons / business cycles).",
+                                                       "Crossed 3 crore milestone; new target: 6 crore by March 2029.",
+                                                       "Note: Absent from myScheme.gov.in search as of 18/09/2026."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 5, SDG 8",
+                                "relatedSchemes":  [
+                                                       "day-nrlm",
+                                                       "navya-2"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Missing on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pmay-g",
+        "name":  "Pradhan Mantri Awaas Yojana – Gramin",
+        "acronym":  "PMAY-G",
+        "formerName":  "Indira Awaas Yojana (IAY)",
+        "ministry":  "Ministry of Rural Development",
+        "implementingAgency":  "DoRD + State/UT Rural Housing Departments",
+        "category":  "Housing \u0026 Shelter",
+        "secondaryTags":  [
+                              "Rural Housing",
+                              "Pucca House",
+                              "Flagship"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Extended",
+        "tier":  1,
+        "significanceScore":  93,
+        "priorityRationale":  "Massive ₹3.06 lakh cr 2024–29 phase for 2 cr additional houses; Budget 2026-27 BE ₹54,917 cr.",
+        "launchDate":  "2016-04-01",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "Phase 2024-25 to 2028-29 (cumulative target 4.95 crore houses)",
+        "purpose":  "Provide \u0027Housing for All\u0027 in rural areas through pucca houses with basic amenities (toilet, LPG, electricity, water) to houseless and kutcha/dilapidated households.",
+        "keyFeatures":  [
+                            "Unit assistance: ₹1.20 lakh in plains; ₹1.30 lakh in hilly/difficult/NE/IAP areas (min 25 sq. m house with hygienic cooking space).",
+                            "Convergence benefits: ₹12,000 for toilet (SBM-G), 90/95 person-days unskilled wage labour, LPG under PMUY, power under Saubhagya, tap water under JJM.",
+                            "Phase 2024–29 targets 2 crore additional rural houses on top of earlier 2.95 crore = 4.95 crore total.",
+                            "Awaas+ 2024 survey uses self-survey mobile app with revised exclusion criteria (income threshold eased to ₹15,000/month, motorised 2-wheelers allowed)."
+                        ],
+        "eligibility":  "Houseless households or living in 0/1/2-room kutcha houses per SECC 2011 \u0026 Awaas+ lists.",
+        "exclusions":  "Own motorised 3/4-wheeler, mechanised farm equipment, KCC ≥₹50,000, govt employee, income tax payer, or monthly income \u003e₹15,000.",
+        "budget":  {
+                       "fy2026_27":  "₹54,917 crore (BE)",
+                       "totalOutlay":  "₹3,06,137 crore for FY 2024-25 to 2028-29 (Central ₹2,05,856 cr; State ₹1,00,281 cr)",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 100% UTs)"
+                   },
+        "latestMilestone":  "Union Budget 2026-27 allocated ₹54,917 crore; Awaas+ 2024 onboarding active across states.",
+        "implications":  {
+                             "economic":  "Strong multiplier in rural cement, brick, steel, and mason employment sectors.",
+                             "social":  "Women joint/sole ownership mandated; sharply elevates health, safety, and dignity outcomes.",
+                             "governance":  "Geo-tagged stage-wise AwaasSoft + PFMS DBT eliminates middlemen leakage.",
+                             "challenges":  "Unit cost adequacy amid construction inflation; landless families needing homestead land allotment from States."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B",
+                                              "SSC CGL"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Unit grant: ₹1.20L plains / ₹1.30L hilly; min size 25 sq. m.",
+                                                       "2024–29 outlay: ₹3,06,137 cr (2 cr additional; total goal 4.95 cr).",
+                                                       "FY 2026-27 BE: ₹54,917 crore.",
+                                                       "Eased Awaas+ 2024 income cap: ₹15,000/month (from ₹10,000)."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 11 (Sustainable Cities \u0026 Communities)",
+                                "relatedSchemes":  [
+                                                       "pmay-u-2",
+                                                       "sbm-g",
+                                                       "jjm"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmayg",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pmssy-nsap",
+        "name":  "Pradhan Mantri Samajik Sahayata Yojana",
+        "acronym":  "PMSSY (ex-NSAP)",
+        "formerName":  "National Social Assistance Programme (NSAP)",
+        "ministry":  "Ministry of Rural Development",
+        "implementingAgency":  "DoRD + State Social Welfare Departments",
+        "category":  "Social welfare \u0026 Empowerment",
+        "secondaryTags":  [
+                              "Pension",
+                              "POST-MYSCHEME UPDATE",
+                              "BPL",
+                              "Disability",
+                              "Renamed"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Revamped / Upgraded",
+        "tier":  1,
+        "significanceScore":  92,
+        "priorityRationale":  "POST-18/09/2026 CABINET APPROVAL (14 Oct 2026)! Renamed NSAP → PMSSY with ₹53,428 cr outlay \u0026 disability threshold cut 80%→40%.",
+        "launchDate":  "1995-08-15",
+        "lastMajorUpdate":  "2026-10-14",
+        "horizon":  "FY 2026-27 to FY 2030-31 (5-year extension)",
+        "purpose":  "Ensure minimum national standard of social assistance (pensions and family benefits) for BPL elderly, widows, persons with disabilities, and bereaved families.",
+        "keyFeatures":  [
+                            "Cabinet renamed NSAP to Pradhan Mantri Samajik Sahayata Yojana (PMSSY) on 14 Oct 2026.",
+                            "Sub-schemes renamed: Pradhan Mantri Vriddhavastha Pension Yojana (ex-IGNOAPS), Pradhan Mantri Vidhwa Pension Yojana (ex-IGNWPS), Disability Pension, NFBS, Annapurna.",
+                            "MAJOR eligibility expansion: Disability pension threshold reduced from 80% to 40% (aligned with RPwD Act, 2016) and minimum age cap of 18 years removed.",
+                            "DBT transfer through NSAP-PPS/PFMS directly to beneficiaries."
+                        ],
+        "eligibility":  "BPL households: elderly (60+), widows (40–79), persons with benchmark disabilities (≥40%, age restriction removed), bereaved primary breadwinner families.",
+        "exclusions":  "Non-BPL households and recipients of overlapping formal govt pensions.",
+        "budget":  {
+                       "fy2026_27":  "Phased allocation under ₹53,428 crore 5-yr envelope",
+                       "totalOutlay":  "₹53,428 crore for FY 2026-27 to FY 2030-31",
+                       "fundingPattern":  "100% Central basic assistance + optional State top-ups"
+                   },
+        "latestMilestone":  "Union Cabinet approved renaming NSAP → PMSSY, ₹53,428 cr extension, and 40% disability rule on 14 Oct 2026.",
+        "implications":  {
+                             "economic":  "Expands basic cash-floor social protection to millions of newly eligible PwDs and destitute seniors.",
+                             "social":  "Major victory for disability rights aligning social assistance with the RPwD Act, 2016.",
+                             "governance":  "Streamlines sub-scheme branding and tightens digital beneficiary validation.",
+                             "challenges":  "Nominal Central monthly pension baseline remains modest unless topped up substantially by States."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B",
+                                              "SSC CGL"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Cabinet approved 14 Oct 2026 (post-myScheme 18/09/2026 cutoff!).",
+                                                       "Formerly: National Social Assistance Programme (NSAP, 1995).",
+                                                       "5-yr outlay (2026-31): ₹53,428 crore.",
+                                                       "Disability threshold cut: 80% → 40%; 18-yr min age removed."
+                                                   ],
+                                "sdgLink":  "SDG 1 (No Poverty), SDG 10 (Reduced Inequalities)",
+                                "relatedSchemes":  [
+                                                       "avyay",
+                                                       "pm-sym",
+                                                       "apy"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Updated After 18/09/2026",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/igndps",
+        "inNabard75":  true,
+        "postMySchemeDelta":  true,
+        "sources":  [
+                        "PIB (14 Oct 2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pmgsy",
+        "name":  "Pradhan Mantri Gram Sadak Yojana (incl. PMGSY-IV)",
+        "acronym":  "PMGSY",
+        "formerName":  null,
+        "ministry":  "Ministry of Rural Development",
+        "implementingAgency":  "NRIDA + State Rural Roads Development Agencies",
+        "category":  "Transport \u0026 Infrastructure",
+        "secondaryTags":  [
+                              "Rural Roads",
+                              "Connectivity",
+                              "PMGSY-IV",
+                              "Infrastructure"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  84,
+        "priorityRationale":  "PMGSY-IV connects 25,000 unconnected habitations (62,500 km roads, ₹70,125 cr); Budget 2026-27 BE ₹19,000 cr.",
+        "launchDate":  "2000-12-25",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "PMGSY-IV: FY 2024-25 to FY 2028-29",
+        "purpose":  "Provide all-weather rural road connectivity to unconnected habitations and upgrade existing through-routes linking villages to markets, schools, and hospitals.",
+        "keyFeatures":  [
+                            "PMGSY-IV (approved Sep 2024) targets 62,500 km of all-weather roads connecting 25,000 unconnected habitations (pop. 500+ plains, 250+ NE/hill, 100+ LWE).",
+                            "Prioritizes green technologies: Full Depth Reclamation (FDR), waste plastic, cold mix, and Geo-Sadak GIS planning.",
+                            "Total PMGSY-IV outlay: ₹70,125 crore (Central ₹49,087.5 cr; State ₹21,037.5 cr).",
+                            "Links with PM-JANMAN \u0026 DAJGUA tribal habitations."
+                        ],
+        "eligibility":  "Unconnected habitations per 2011 Census population thresholds (500+ plains, 250+ NE/hill/desert/tribal, 100+ LWE districts).",
+        "exclusions":  "Urban/municipal roads and habitations already having all-weather connectivity.",
+        "budget":  {
+                       "fy2026_27":  "₹19,000 crore (BE)",
+                       "totalOutlay":  "₹70,125 crore for PMGSY-IV (2024-25 to 2028-29)",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 100% UTs)"
+                   },
+        "latestMilestone":  "Union Budget 2026-27 allocated ₹19,000 crore for accelerated PMGSY-IV works.",
+        "implications":  {
+                             "economic":  "Raises rural market access, lowers agri transport losses, and raises farm-gate prices significantly.",
+                             "social":  "Improves school attendance (especially girls), institutional deliveries, and emergency ambulance reach.",
+                             "governance":  "OMMAS digital portal + three-tier quality monitoring ensures durable asset life.",
+                             "challenges":  "Post-5-year maintenance funding by States remains weak; difficult monsoon/landslide terrain in NE \u0026 Himalayas."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "SSC CGL"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 25 Dec 2000; PMGSY-IV targets 25,000 habitations / 62,500 km.",
+                                                       "PMGSY-IV outlay: ₹70,125 cr (Central ₹49,087.5 cr).",
+                                                       "FY 2026-27 BE: ₹19,000 crore."
+                                                   ],
+                                "sdgLink":  "SDG 9 (Infrastructure), SDG 1, SDG 3",
+                                "relatedSchemes":  [
+                                                       "pm-janman",
+                                                       "dajgua",
+                                                       "vb-g-ram-g"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "dilrmp",
+        "name":  "Digital India Land Records Modernization Programme",
+        "acronym":  "DILRMP",
+        "formerName":  "NLRMP",
+        "ministry":  "Ministry of Rural Development",
+        "implementingAgency":  "Department of Land Resources (DoLR)",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Land Records",
+                              "Bhu-Aadhaar",
+                              "ULPIN",
+                              "NAKSHA"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Extended",
+        "tier":  3,
+        "significanceScore":  73,
+        "priorityRationale":  "Extended for 2026–27 to 2030–31 (₹565.50 cr); backbone of ULPIN/Bhu-Aadhaar \u0026 NAKSHA urban land survey.",
+        "launchDate":  "2008-08",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "Extended FY 2026-27 to FY 2030-31",
+        "purpose":  "Modernize land records management, minimize land disputes, enhance transparency, and move toward a conclusive land-titling system.",
+        "keyFeatures":  [
+                            "Extended for 5 years (2026-27 to 2030-31) with central outlay of ₹565.50 crore.",
+                            "ULPIN / Bhu-Aadhaar: 14-digit alpha-numeric unique ID for every land parcel.",
+                            "Near-total saturation: ~99.68% computerization of Record of Rights (RoRs) \u0026 cadastral map digitization.",
+                            "NGDRS (National Generic Document Registration System) and NAKSHA urban land record pilot across ULBs."
+                        ],
+        "eligibility":  "Implemented across all States and Union Territories.",
+        "exclusions":  "Certain Sixth Schedule autonomous tribal lands follow customary tenure frameworks.",
+        "budget":  {
+                       "fy2026_27":  "Phased release from ₹565.50 crore (2026-31)",
+                       "totalOutlay":  "₹565.50 crore central outlay (FY 2026-27 to 2030-31)",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "Extended for FY 2026-27 to FY 2030-31 with ₹565.50 cr central outlay; NAKSHA urban pilot scaling.",
+        "implications":  {
+                             "economic":  "Clear land titles unlock institutional credit, cut litigation (~66% of civil cases are land-related), and boost investments.",
+                             "social":  "Protects vulnerable owners from fraudulent double registrations.",
+                             "governance":  "Feeds foundational geospatial land layer into AgriStack and PM-KISAN.",
+                             "challenges":  "Shifting from presumptive to conclusive titling requires complex state statutory reform."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Extended 2026-27 to 2030-31: ₹565.50 crore.",
+                                                       "ULPIN (Bhu-Aadhaar): 14-digit unique parcel ID.",
+                                                       "RoR computerization ~99.68%; Urban pilot: NAKSHA."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 16 (Strong Institutions)",
+                                "relatedSchemes":  [
+                                                       "svamitva",
+                                                       "digital-agriculture-mission"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-vgsy",
+        "name":  "Pradhan Mantri Viksit Gram Swaraj Yojana",
+        "acronym":  "PM VGSY",
+        "formerName":  "Next-generation successor/upgrade alongside RGSA",
+        "ministry":  "Ministry of Panchayati Raj",
+        "implementingAgency":  "MoPR + State Panchayati Raj Departments",
+        "category":  "Social welfare \u0026 Empowerment",
+        "secondaryTags":  [
+                              "Panchayats",
+                              "POST-MYSCHEME UPDATE",
+                              "16th FC",
+                              "eGramSwaraj"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Newly Launched",
+        "tier":  2,
+        "significanceScore":  89,
+        "priorityRationale":  "POST-18/09/2026 CABINET APPROVAL (Oct 2026)! ₹7,395.55 cr next-gen CSS empowering 2.55L+ Panchayats for 16th FC cycle.",
+        "launchDate":  "2026-10",
+        "lastMajorUpdate":  "2026-10",
+        "horizon":  "FY 2026-27 to FY 2030-31 (co-terminus with 16th Finance Commission)",
+        "purpose":  "Transform India\u0027s 2.55+ lakh Panchayats and traditional local bodies into digitally empowered, fiscally accountable, self-reliant engines of grassroots Viksit Bharat governance.",
+        "keyFeatures":  [
+                            "Approved as Centrally Sponsored Scheme co-terminus with 16th Finance Commission cycle (2026-27 to 2030-31).",
+                            "Builds governance capacity of ~32 lakh elected representatives (ERs) and panchayat functionaries (major focus on women ERs).",
+                            "Streamlines participatory Gram Panchayat Development Plans (GPDPs) on eGramSwaraj portal.",
+                            "Aligns grassroots development with Localization of Sustainable Development Goals (LSDGs) and Own Source Revenue (OSR) augmentation."
+                        ],
+        "eligibility":  "Over 2.55 lakh Panchayati Raj Institutions (PRIs) and traditional local bodies in States/UTs (PESA \u0026 Sixth Schedule areas included).",
+        "exclusions":  "Urban Local Bodies (ULBs).",
+        "budget":  {
+                       "fy2026_27":  "Phased release aligned with 16th FC cycle",
+                       "totalOutlay":  "₹7,395.55 crore (Central ₹4,869.48 cr; State ₹2,526.07 cr)",
+                       "fundingPattern":  "CSS: ~66% Central / 34% State aggregate (90:10 NE/Hilly)"
+                   },
+        "latestMilestone":  "Union Cabinet approved PM VGSY in October 2026 with ₹7,395.55 crore outlay.",
+        "implications":  {
+                             "economic":  "Raises OSR generation and ensures efficient absorption of ₹4.35 lakh cr 16th FC PRI grants.",
+                             "social":  "Empowers ~14+ lakh women panchayat representatives and strengthens PESA tribal self-governance.",
+                             "governance":  "Real-time eGramSwaraj + AuditOnline deepens fiscal decentralization (73rd Amendment).",
+                             "challenges":  "Functionary vacancy deficits in poorer states and proxy representation (\u0027Sarpanch Pati\u0027 issue)."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "State PSCs"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Approved Oct 2026 (post-myScheme 18/09/2026 cutoff!).",
+                                                       "Total outlay: ₹7,395.55 cr (Central ₹4,869.48 cr; State ₹2,526.07 cr).",
+                                                       "Covers 2.55L+ Panchayats \u0026 ~32L elected representatives.",
+                                                       "Co-terminus with 16th FC (2026-27 to 2030-31)."
+                                                   ],
+                                "sdgLink":  "SDG 16 (Strong Institutions), SDG 11",
+                                "relatedSchemes":  [
+                                                       "rgsa",
+                                                       "svamitva",
+                                                       "vb-g-ram-g"
+                                                   ]
+                            },
+        "mySchemeStatus":  "New After 18/09/2026",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  true,
+        "sources":  [
+                        "PIB (Oct 2026)",
+                        "PMIndia"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "rgsa",
+        "name":  "Rashtriya Gram Swaraj Abhiyan (Revamped)",
+        "acronym":  "RGSA",
+        "formerName":  null,
+        "ministry":  "Ministry of Panchayati Raj",
+        "implementingAgency":  "MoPR + State Governments",
+        "category":  "Social welfare \u0026 Empowerment",
+        "secondaryTags":  [
+                              "Panchayati Raj",
+                              "Capacity Building",
+                              "LSDGs"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Extended",
+        "tier":  4,
+        "significanceScore":  70,
+        "priorityRationale":  "Core PRI capacity-building programme transitioning into 16th FC framework alongside PM VGSY.",
+        "launchDate":  "2018-04-24",
+        "lastMajorUpdate":  "2026-10",
+        "horizon":  "15th FC cycle 2022-26 (succeeded/scaled by PM VGSY 2026-31)",
+        "purpose":  "Develop governance capabilities of Panchayati Raj Institutions (PRIs) to deliver localized SDGs through training, Panchayat Bhawans, and e-governance.",
+        "keyFeatures":  [
+                            "9 thematic LSDG areas (Poverty-free, Healthy, Child-friendly, Water-sufficient, Clean \u0026 Green, Self-sufficient infra, Socially just, Good governance, Women-friendly).",
+                            "Supports Gram Panchayat Bhawans, computerization, CSC co-location, and eGramSwaraj integration.",
+                            "Special focus on Aspirational Districts and Mission Antyodaya clusters."
+                        ],
+        "eligibility":  "All States and UTs including non-Part IX areas (rural local bodies \u0026 traditional institutions).",
+        "exclusions":  "Urban municipal corporations.",
+        "budget":  {
+                       "fy2026_27":  "Transitioning into PM VGSY (₹7,395.55 cr for 2026-31)",
+                       "totalOutlay":  "₹5,911 crore (Revamped 15th FC cycle: Central ₹3,700 cr, State ₹2,211 cr)",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 100% UTs)"
+                   },
+        "latestMilestone":  "Succeeded/scaled into next-gen PM VGSY for the 16th Finance Commission period (Oct 2026).",
+        "implications":  {
+                             "economic":  "Improves value-for-money of rural public spending at GP level.",
+                             "social":  "Institutionalizes participatory planning by women, SC/ST, and youth.",
+                             "governance":  "Operationalized the 9 LSDG themes turning SDGs into measurable village targets.",
+                             "challenges":  "Uneven training effectiveness and digital internet reliability across remote panchayats."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 24 Apr 2018 (National Panchayati Raj Day).",
+                                                       "Revamped 15th FC outlay: ₹5,911 cr; 9 LSDG themes."
+                                                   ],
+                                "sdgLink":  "SDG 16 (Localized SDGs)",
+                                "relatedSchemes":  [
+                                                       "pm-vgsy",
+                                                       "svamitva"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2022-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "svamitva",
+        "name":  "SVAMITVA (Survey of Villages Abadi and Mapping with Improvised Technology)",
+        "acronym":  "SVAMITVA",
+        "formerName":  null,
+        "ministry":  "Ministry of Panchayati Raj",
+        "implementingAgency":  "MoPR + Survey of India + State Revenue Depts + NIC",
+        "category":  "Agriculture, Rural \u0026 Environment",
+        "secondaryTags":  [
+                              "Drone Mapping",
+                              "Property Cards",
+                              "Rural Credit"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Extended",
+        "tier":  2,
+        "significanceScore":  81,
+        "priorityRationale":  "World\u0027s largest drone-based rural abadi property-rights mapping; strict mission deadline March 31, 2027.",
+        "launchDate":  "2020-04-24",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "Saturation deadline: 31 March 2027",
+        "purpose":  "Demarcate rural inhabited (abadi) land using drone \u0026 CORS technology to issue legal Property Cards (Record of Rights) enabling property monetization and reducing disputes.",
+        "keyFeatures":  [
+                            "Targets drone surveys across ~3.44 lakh villages (3.28–3.29 lakh villages completed by mid-2026).",
+                            "Uses Continuously Operating Reference Stations (CORS) network for centimetre-level accuracy.",
+                            "Property cards issued serve as collateral for bank loans and help Panchayats assess property tax (OSR).",
+                            "National rollout followed pilot across 6 states (2020-21)."
+                        ],
+        "eligibility":  "Rural homeowners residing in notified abadi (inhabited) areas of participating States/UTs.",
+        "exclusions":  "Agricultural farm plots (covered under DILRMP/AgriStack) and urban municipal lands.",
+        "budget":  {
+                       "fy2026_27":  "Final saturation rollout phase",
+                       "totalOutlay":  "₹566.23 crore (FY 2020-21 to 2024-25; extended to Mar 2027)",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "3.28–3.29 lakh villages drone-surveyed; strict completion target set for 31 March 2027.",
+        "implications":  {
+                             "economic":  "Unlocks dead rural real-estate capital worth trillions of rupees as bankable collateral.",
+                             "social":  "Empowers rural households—especially poorer castes—with legal proof of home ownership.",
+                             "governance":  "Cuts boundary disputes and raises Panchayat Own Source Revenue (property tax).",
+                             "challenges":  "Bank acceptance of abadi property cards still uneven; West Bengal/Bihar/state legal alignment lags."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 24 Apr 2020 (National rollout 24 Apr 2021).",
+                                                       "Survey partner: Survey of India; tech: CORS + drones.",
+                                                       "Target: ~3.44 lakh villages; deadline 31 Mar 2027."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 11, SDG 16",
+                                "relatedSchemes":  [
+                                                       "dilrmp",
+                                                       "pm-vgsy"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/svamitva",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "dajgua",
+        "name":  "Dharti Aaba Janjatiya Gram Utkarsh Abhiyan",
+        "acronym":  "DAJGUA",
+        "formerName":  "Pradhan Mantri Janjatiya Unnat Gram Abhiyan (PMJUGA)",
+        "ministry":  "Ministry of Tribal Affairs",
+        "implementingAgency":  "MoTA + 17 Central Ministries (25 Interventions)",
+        "category":  "Social welfare \u0026 Empowerment",
+        "secondaryTags":  [
+                              "Tribal Welfare",
+                              "Saturation",
+                              "Convergence",
+                              "Flagship"
+                          ],
+        "schemeType":  "Policy / Mission / Fund",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  88,
+        "priorityRationale":  "Massive ₹79,156 cr saturation mission covering 63,843 tribal-majority villages \u0026 5.38 cr ST citizens.",
+        "launchDate":  "2024-10-02",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "FY 2024-25 to FY 2028-29 (5 years)",
+        "purpose":  "Achieve saturation of critical social infrastructure, health, education, livelihoods, and connectivity gaps across tribal-majority villages via convergence.",
+        "keyFeatures":  [
+                            "Covers 63,843 villages across 2,911 blocks, 549 districts, and 30 States/UTs (~5.38 crore tribal beneficiaries).",
+                            "25 interventions converged across 17 Central Ministries/Departments.",
+                            "Includes Tribal Homestays (Swadesh Darshan), Van Dhan Vikas Kendras, Sickle Cell elimination alignment, mobile medical units, PMAY houses, PMGSY roads, and solar micro-grids.",
+                            "Village eligibility: ≥500 population with ≥50% ST share (or 50+ ST population in Aspirational Districts)."
+                        ],
+        "eligibility":  "Tribal-majority villages meeting population/ST-share criteria across 30 States/UTs.",
+        "exclusions":  "Non-notified general villages outside ST saturation criteria.",
+        "budget":  {
+                       "fy2026_27":  "Converged under ₹1,41,088.60 cr total ST welfare framework in Budget 2026-27",
+                       "totalOutlay":  "₹79,156 crore (Central ₹56,333 cr; State ₹22,823 cr)",
+                       "fundingPattern":  "Multi-ministry CSS/CS convergence"
+                   },
+        "latestMilestone":  "Scaling across 63,843 villages; Budget 2026-27 ST welfare envelope at ₹1.41 lakh crore.",
+        "implications":  {
+                             "economic":  "Unlocks tribal ecotourism, minor forest produce (MFP) value chains, and digital/solar access.",
+                             "social":  "Closes long-standing HDI deficit between ST and national averages.",
+                             "governance":  "Real-time PM Gati Shakti Portal tracking across 17 ministries prevents duplication.",
+                             "challenges":  "Forest Rights Act (FRA) clearances for road/grid works in forest-fringe villages."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "State PSCs"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 2 Oct 2024 at Hazaribagh, Jharkhand.",
+                                                       "Outlay: ₹79,156 cr (Central ₹56,333 cr; State ₹22,823 cr).",
+                                                       "63,843 villages, 549 districts, 30 States/UTs, 17 Ministries, 25 interventions."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 3, SDG 4, SDG 10",
+                                "relatedSchemes":  [
+                                                       "pm-janman",
+                                                       "emrs"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-janman",
+        "name":  "Pradhan Mantri Janjati Adivasi Nyaya Maha Abhiyan",
+        "acronym":  "PM-JANMAN",
+        "formerName":  null,
+        "ministry":  "Ministry of Tribal Affairs",
+        "implementingAgency":  "MoTA + 9 Central Ministries (11 Interventions)",
+        "category":  "Social welfare \u0026 Empowerment",
+        "secondaryTags":  [
+                              "PVTG",
+                              "Tribal Welfare",
+                              "Saturation"
+                          ],
+        "schemeType":  "Policy / Mission / Fund",
+        "status":  "Extended",
+        "tier":  2,
+        "significanceScore":  86,
+        "priorityRationale":  "India\u0027s first dedicated ₹24,104 cr saturation mission exclusively for all 75 PVTGs; extended to March 2027.",
+        "launchDate":  "2023-11-15",
+        "lastMajorUpdate":  "2026-03",
+        "horizon":  "Extended up to March 2027",
+        "purpose":  "Deliver universal basic amenities (pucca homes, roads, water, power, mobile connectivity, Anganwadis, Van Dhan, hostels) to all 75 Particularly Vulnerable Tribal Groups (PVTGs).",
+        "keyFeatures":  [
+                            "Covers 12.37 lakh PVTG households across 30,000+ habitations in 18 States \u0026 Andaman \u0026 Nicobar Islands.",
+                            "11 critical interventions across 9 ministries (e.g., relaxed PMAY-G ₹2.39L/house norm, 100+ pop PMGSY road norm, off-grid solar).",
+                            "Launched on Janjatiya Gaurav Divas (Birsa Munda birth anniversary, 15 Nov 2023).",
+                            "Dedicated Sickle Cell Elimination screening integrated via Mobile Medical Units."
+                        ],
+        "eligibility":  "Members of the 75 notified Particularly Vulnerable Tribal Groups (PVTGs).",
+        "exclusions":  "Non-PVTG communities (covered under DAJGUA / general schemes).",
+        "budget":  {
+                       "fy2026_27":  "Final completion releases within ₹24,104 crore mission \u0026 ₹1.41L cr ST envelope",
+                       "totalOutlay":  "₹24,104 crore (Central ₹15,336 cr; State ₹8,768 cr)",
+                       "fundingPattern":  "Multi-ministry convergence (relaxed tribal norms)"
+                   },
+        "latestMilestone":  "Mission extended up to March 2027 to achieve 100% saturation of ongoing works.",
+        "implications":  {
+                             "economic":  "Connects India\u0027s most isolated communities to roads, telecom, solar power, and MFP markets.",
+                             "social":  "Directly protects endangered cultural diversity and cuts maternal/infant mortality in PVTGs.",
+                             "governance":  "Norm-relaxation template proves \u0027one-size-fits-all\u0027 fails last-mile exclusion.",
+                             "challenges":  "Zero-network hilly terrains, forest clearances, and culturally sensitive health outreach."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "State PSCs"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 15 Nov 2023 (Janjatiya Gaurav Divas, Khunti, Jharkhand).",
+                                                       "75 PVTGs, 18 States + A\u0026N Islands, 11 interventions, 9 Ministries.",
+                                                       "Outlay: ₹24,104 cr (Central ₹15,336 cr); Extended to March 2027."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 3, SDG 10",
+                                "relatedSchemes":  [
+                                                       "dajgua",
+                                                       "emrs"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "emrs",
+        "name":  "Eklavya Model Residential Schools",
+        "acronym":  "EMRS",
+        "formerName":  null,
+        "ministry":  "Ministry of Tribal Affairs",
+        "implementingAgency":  "National Education Society for Tribal Students (NESTS)",
+        "category":  "Education \u0026 Learning",
+        "secondaryTags":  [
+                              "Tribal Education",
+                              "Residential Schools",
+                              "ST"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  77,
+        "priorityRationale":  "Record ₹7,150.01 cr allocation in Budget 2026-27 to build \u0026 staff model schools in every tribal-majority block.",
+        "launchDate":  "1997-98",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "Ongoing (728 schools sanctioned target)",
+        "purpose":  "Impart free quality residential upper-primary to senior-secondary education (Classes VI–XII) to ST students in remote areas, at par with Navodaya Vidyalayas.",
+        "keyFeatures":  [
+                            "Covers every block with \u003e50% ST population and ≥20,000 tribal persons.",
+                            "Revamped 2018-19 under NESTS with recurring cost ₹1.09 lakh/student/year.",
+                            "Up to 10% seats open to non-ST (children of EMRS staff, orphaned/LWE/widow children, divyang).",
+                            "Capacity: 480 students per school (240 boys, 240 girls)."
+                        ],
+        "eligibility":  "Scheduled Tribe (ST) students passing Class V; entrance test admission for Classes VI–XII.",
+        "exclusions":  "Non-ST applicants outside the 10% special-category quota.",
+        "budget":  {
+                       "fy2026_27":  "₹7,150.01 crore (BE — record high)",
+                       "totalOutlay":  "Annual Central Sector allocation",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "Budget 2026-27 provided record ₹7,150.01 crore allocation accelerating teacher recruitment \u0026 construction.",
+        "implications":  {
+                             "economic":  "Builds STEM, sports, and higher-education pipelines for tribal youth.",
+                             "social":  "Equal gender seats (50% girls) drastically reduce ST adolescent dropout \u0026 child marriage rates.",
+                             "governance":  "Centralized NESTS management standardizes curriculum (CBSE) and infrastructure.",
+                             "challenges":  "Land acquisition in Fifth/Sixth Schedule areas and teacher retention in remote belts."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "FY 2026-27 BE: ₹7,150.01 crore (record).",
+                                                       "Block norm: \u003e50% ST \u0026 ≥20,000 tribal population.",
+                                                       "Society: NESTS; Capacity: 480/school."
+                                                   ],
+                                "sdgLink":  "SDG 4 (Quality Education), SDG 10",
+                                "relatedSchemes":  [
+                                                       "dajgua",
+                                                       "pm-janman"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/emrs",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "Union Budget 2026-27",
+                        "PIB (2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "jjm",
+        "name":  "Jal Jeevan Mission 2.0 (Har Ghar Jal)",
+        "acronym":  "JJM 2.0",
+        "formerName":  "National Rural Drinking Water Programme (NRDWP)",
+        "ministry":  "Ministry of Jal Shakti",
+        "implementingAgency":  "Department of Drinking Water \u0026 Sanitation (DDWS) + VWSCs",
+        "category":  "Utility \u0026 Sanitation",
+        "secondaryTags":  [
+                              "Drinking Water",
+                              "Extended 2028",
+                              "Sujalam Bharat",
+                              "Flagship"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Extended",
+        "tier":  1,
+        "significanceScore":  94,
+        "priorityRationale":  "Extended to December 2028 with massive ₹8.69 lakh cr outlay \u0026 Budget 2026-27 BE of ₹67,670 cr; launches Sujalam Bharat digital stack.",
+        "launchDate":  "2019-08-15",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "Extended up to December 2028 (JJM 2.0)",
+        "purpose":  "Ensure safe, adequate, sustainable Functional Household Tap Connections (FHTCs) providing 55 litres per capita per day (LPCD) to every rural household.",
+        "keyFeatures":  [
+                            "Cabinet extended mission to Dec 2028 as JJM 2.0, scaling total outlay to ₹8.69 lakh crore (Central share ₹3.59 lakh crore).",
+                            "Shifts focus from asset creation to sustainable service delivery, O\u0026M, water quality, and institutional governance.",
+                            "Introduces \u0027Sujalam Bharat\u0027 national digital framework for source-to-tap asset mapping and monitoring.",
+                            "5 women per village trained with Field Test Kits (FTKs) for water quality testing."
+                        ],
+        "eligibility":  "All rural households, schools, Anganwadi centres, and public institutions across India.",
+        "exclusions":  "Urban municipal areas (covered under AMRUT 2.0).",
+        "budget":  {
+                       "fy2026_27":  "₹67,670 crore (BE)",
+                       "totalOutlay":  "₹8.69 lakh crore (Central ₹3.59 lakh crore; extended to Dec 2028)",
+                       "fundingPattern":  "50:50 Centre–State (90:10 NE/Hilly; 100% UTs)"
+                   },
+        "latestMilestone":  "JJM 2.0 extended to December 2028 (₹8.69L cr total); Budget 2026-27 allocated ₹67,670 crore.",
+        "implications":  {
+                             "economic":  "Cuts healthcare burden of waterborne diseases and frees women\u0027s unpaid labour time for productive work.",
+                             "social":  "Transformative health \u0026 dignity impact reducing diarrhoea deaths and drudgery (\u0027time poverty\u0027).",
+                             "governance":  "Community-owned Village Water \u0026 Sanitation Committees (VWSCs) + Sujalam Bharat GIS accountability.",
+                             "challenges":  "Source sustainability in groundwater-depleted blocks, contamination (arsenic/fluoride), and tariff/O\u0026M cost recovery."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B",
+                                              "SSC CGL"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 15 Aug 2019; 55 LPCD norm.",
+                                                       "JJM 2.0 extended to Dec 2028; Total outlay ₹8.69 lakh cr (Central ₹3.59 lakh cr).",
+                                                       "FY 2026-27 BE: ₹67,670 crore.",
+                                                       "Digital platform: Sujalam Bharat."
+                                                   ],
+                                "sdgLink":  "SDG 6 (Clean Water \u0026 Sanitation)",
+                                "relatedSchemes":  [
+                                                       "sbm-g",
+                                                       "amrut-2",
+                                                       "atal-bhujal"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "sbm-g",
+        "name":  "Swachh Bharat Mission – Gramin Phase II",
+        "acronym":  "SBM-G II",
+        "formerName":  "Nirmal Bharat Abhiyan / SBM-G Phase I",
+        "ministry":  "Ministry of Jal Shakti",
+        "implementingAgency":  "DDWS + States/GPs",
+        "category":  "Utility \u0026 Sanitation",
+        "secondaryTags":  [
+                              "ODF Plus",
+                              "Sanitation",
+                              "Waste Management",
+                              "GOBARdhan"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  80,
+        "priorityRationale":  "Sustaining ODF status \u0026 scaling ODF Plus Model villages (SLWM); Budget 2026-27 BE ₹7,192 cr.",
+        "launchDate":  "2020-02-19",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "FY 2020-21 to FY 2024-25 (continuing with FY 2026-27 BE)",
+        "purpose":  "Sustain Open Defecation Free (ODF) behaviour and ensure Solid and Liquid Waste Management (SLWM) in all villages to achieve ODF Plus status.",
+        "keyFeatures":  [
+                            "IHHL incentive of ₹12,000 for newly eligible/left-out rural households.",
+                            "ODF Plus 3 stages: Aspiring → Rising → Model village (greywater, plastic waste, faecal sludge \u0026 biodegradable waste management).",
+                            "Aligned with 15th/16th FC tied grants for sanitation and GOBARdhan biogas plants.",
+                            "Community Sanitary Complexes (CSCs) funded up to ₹3 lakh."
+                        ],
+        "eligibility":  "All Gram Panchayats and newly formed/left-out rural households lacking toilets.",
+        "exclusions":  "Urban municipal wards (covered by SBM-U 2.0).",
+        "budget":  {
+                       "fy2026_27":  "₹7,192 crore (BE)",
+                       "totalOutlay":  "₹1,40,881 crore (total converged Phase II envelope)",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 100% UTs)"
+                   },
+        "latestMilestone":  "Union Budget 2026-27 allocated ₹7,192 crore for sustaining ODF Plus Model villages.",
+        "implications":  {
+                             "economic":  "Saves rural household health expenditure and creates circular bio-economy revenues from waste.",
+                             "social":  "Improves women\u0027s privacy/safety and lowers stunting/diarrhoea incidence.",
+                             "governance":  "Jan Andolan behaviour-change model backed by geotagged monitoring.",
+                             "challenges":  "Preventing ODF slippage, plastic-waste processing viability, and faecal sludge plant operations."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "SSC"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Phase II launched 2020; FY 2026-27 BE: ₹7,192 crore.",
+                                                       "IHHL incentive: ₹12,000; CSC: up to ₹3 lakh.",
+                                                       "ODF Plus stages: Aspiring → Rising → Model."
+                                                   ],
+                                "sdgLink":  "SDG 6, SDG 3",
+                                "relatedSchemes":  [
+                                                       "sbm-u-2",
+                                                       "jjm",
+                                                       "gobardhan-ncbs"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/sbm-g-phase-ii",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "atal-bhujal",
+        "name":  "Atal Bhujal Yojana (Atal Jal)",
+        "acronym":  "ABHY",
+        "formerName":  null,
+        "ministry":  "Ministry of Jal Shakti",
+        "implementingAgency":  "Department of Water Resources, RD \u0026 GR (World Bank co-financed)",
+        "category":  "Utility \u0026 Sanitation",
+        "secondaryTags":  [
+                              "Groundwater",
+                              "Pilot Concluded",
+                              "Status Alert",
+                              "World Bank"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Concluded / Pilot Ended",
+        "tier":  3,
+        "significanceScore":  74,
+        "priorityRationale":  "EXAM STATUS TRAP! ₹6,000 cr World Bank-backed groundwater pilot officially CONCLUDED on 15 October 2025.",
+        "launchDate":  "2019-12-25",
+        "lastMajorUpdate":  "2025-10-15",
+        "horizon":  "Concluded 15 October 2025 (blueprint for replication)",
+        "purpose":  "Arrest groundwater depletion via community-led participatory groundwater management and demand-side water budgeting in water-stressed Gram Panchayats.",
+        "keyFeatures":  [
+                            "Covered 8,203 water-stressed Gram Panchayats across 229 blocks in 7 states: Gujarat, Haryana, Karnataka, MP, Maharashtra, Rajasthan, and Uttar Pradesh.",
+                            "50% funded by World Bank loan + 50% GoI budgetary support (total ₹6,000 crore).",
+                            "Two components: ₹1,400 cr Institutional Strengthening \u0026 Capacity Building + ₹4,600 cr Performance-based Incentives to States.",
+                            "Mandatory community Water Security Plans (WSPs) and piezometer/rain-gauge telemetry."
+                        ],
+        "eligibility":  "Notified water-stressed GPs in the 7 pilot states (concluded).",
+        "exclusions":  "No fresh phase enrolment post Oct 2025 closure; lessons folded into broader Jal Shakti frameworks.",
+        "budget":  {
+                       "fy2026_27":  "Pilot concluded — no fresh FY26-27 capital phase",
+                       "totalOutlay":  "₹6,000 crore (50% GoI + 50% World Bank)",
+                       "fundingPattern":  "100% Central Sector (grants to States; 50% WB loan)"
+                   },
+        "latestMilestone":  "Concluded designated operational timeline on 15 October 2025 as a national replication blueprint.",
+        "implications":  {
+                             "economic":  "Stabilized aquifers preserve long-term farm income in India\u0027s highest-extraction belts.",
+                             "social":  "Empowered \u0027Jal Saheli\u0027 / Bhujal Jankaars and Gram Sabhas to govern a common-pool resource.",
+                             "governance":  "Disbursement-Linked Indicator (DLI) model rewarded verified water-budget outcomes, not just concrete spending.",
+                             "challenges":  "Free electricity subsidies for tube-wells undermine demand-side conservation; scaling beyond 7 states requires fiscal design."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Concluded: 15 October 2025!",
+                                                       "7 States: GJ, HR, KA, MP, MH, RJ, UP (8,203 GPs, 229 blocks).",
+                                                       "Outlay: ₹6,000 cr (50:50 GoI \u0026 World Bank)."
+                                                   ],
+                                "sdgLink":  "SDG 6, SDG 13",
+                                "relatedSchemes":  [
+                                                       "pmksy-agri",
+                                                       "jjm"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025)",
+                        "Sansad Question Reply"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-devine-2",
+        "name":  "PM-DevINE 2.0 \u0026 MDoNER Central Sector Schemes Continuation",
+        "acronym":  "PM-DevINE 2.0",
+        "formerName":  "Amalgamation of PM-DevINE, NESIDS-Roads \u0026 NESIDS-OTRI",
+        "ministry":  "Ministry of Development of North Eastern Region",
+        "implementingAgency":  "MDoNER \u0026 North Eastern Council (NEC)",
+        "category":  "Transport \u0026 Infrastructure",
+        "secondaryTags":  [
+                              "North East",
+                              "POST-MYSCHEME UPDATE",
+                              "16th FC",
+                              "Merged Scheme"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Revamped / Upgraded",
+        "tier":  2,
+        "significanceScore":  87,
+        "priorityRationale":  "POST-18/09/2026 CABINET APPROVAL (Dec 2026)! Amalgamated NE infra schemes into PM-DevINE 2.0 with up to ₹30,000 cr outlay.",
+        "launchDate":  "2026-12",
+        "lastMajorUpdate":  "2026-12",
+        "horizon":  "FY 2026-27 to FY 2030-31 (16th FC cycle)",
+        "purpose":  "Fast-track integrated infrastructure, economic corridors, health, education, and local livelihood value chains across all 8 North Eastern states.",
+        "keyFeatures":  [
+                            "Cabinet approved continuation \u0026 restructuring in December 2026 as 100% centrally funded Central Sector Schemes.",
+                            "Amalgamated PM-DevINE, NESIDS-Roads, and NESIDS-OTRI into unified \u0027PM-DevINE 2.0\u0027.",
+                            "Continues Schemes of NEC (SoNEC) and Special Development Packages (SDPs) alongside PM-DevINE 2.0.",
+                            "Initial outlay ₹20,000 crore (incl. ~₹10,000 cr committed liabilities); additional ₹10,000 cr unlocks in 3rd year based on utilization (potential total ₹30,000 cr)."
+                        ],
+        "eligibility":  "All 8 North Eastern States (Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura).",
+        "exclusions":  "Non-NE states.",
+        "budget":  {
+                       "fy2026_27":  "Phased release from ₹20,000 cr initial 16th FC envelope",
+                       "totalOutlay":  "₹20,000 cr initial / up to ₹30,000 cr potential (2026-27 to 2030-31)",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "Union Cabinet approved PM-DevINE 2.0 \u0026 MDoNER continuation in December 2026.",
+        "implications":  {
+                             "economic":  "Integrates NE states into Act East cross-border trade, logistics, and bamboo/agri value chains.",
+                             "social":  "Closes regional connectivity, healthcare, and youth livelihood disparities.",
+                             "governance":  "Consolidating 3 overlapping infra schemes into PM-DevINE 2.0 eliminates sanctioning delays.",
+                             "challenges":  "Difficult landslide-prone topography, short working season (monsoon), and forest clearances."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "NABARD Grade A",
+                                              "RBI Grade B"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Cabinet approved Dec 2026 (post-myScheme 18/09/2026 cutoff!).",
+                                                       "Merged: PM-DevINE + NESIDS-Roads + NESIDS-OTRI → PM-DevINE 2.0.",
+                                                       "Outlay: ₹20,000 cr initial + ₹10,000 cr extra (total ₹30,000 cr)."
+                                                   ],
+                                "sdgLink":  "SDG 9, SDG 10 (Reduced Regional Inequalities)",
+                                "relatedSchemes":  [
+                                                       "sagarmala-2",
+                                                       "modified-udan"
+                                                   ]
+                            },
+        "mySchemeStatus":  "New After 18/09/2026",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  true,
+        "sources":  [
+                        "PIB (Dec 2026)",
+                        "PMIndia"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    }
+]

@@ -1,0 +1,1069 @@
+[
+    {
+        "id":  "pmvbry",
+        "name":  "Pradhan Mantri Viksit Bharat Rozgar Yojana (ELI Scheme)",
+        "acronym":  "PMVBRY",
+        "formerName":  "Employment Linked Incentive (ELI) Scheme",
+        "ministry":  "Ministry of Labour and Employment",
+        "implementingAgency":  "EPFO (Employees\u0027 Provident Fund Organisation)",
+        "category":  "Skills \u0026 Employment",
+        "secondaryTags":  [
+                              "Formal Jobs",
+                              "EPFO",
+                              "Flagship",
+                              "Manufacturing"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Newly Launched",
+        "tier":  1,
+        "significanceScore":  96,
+        "priorityRationale":  "Massive ₹99,446 cr flagship Employment Linked Incentive targeting 3.5+ crore formal jobs (Aug 2025–Jul 2027).",
+        "launchDate":  "2025-08-01",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "Registration window: 1 August 2025 to 31 July 2027",
+        "purpose":  "Accelerate formal job creation, boost youth employability, and deepen EPFO social security coverage with special focus on manufacturing.",
+        "keyFeatures":  [
+                            "Part A (First-Time Employees): 1 month\u0027s EPF wage (up to ₹15,000) in 2 installments — 1st after 6 months service, 2nd after 12 months + online financial literacy course (part locked in savings instrument).",
+                            "Part B (Employers): Up to ₹3,000/month per additional employee created \u0026 sustained (for 2 years generally; extended to 3rd \u0026 4th year for manufacturing).",
+                            "Targets creation of 3.5+ crore formal jobs across India."
+                        ],
+        "eligibility":  "Part A: First-time EPFO contributors joining 01.08.2025–31.07.2027 with gross salary ≤₹1,00,000/month. Part B: EPFO-registered establishments adding net new jobs above baseline.",
+        "exclusions":  "Prior contributing EPFO members (for Part A); employees earning \u003e₹1 lakh/month.",
+        "budget":  {
+                       "fy2026_27":  "Phased disbursement under ₹99,446 crore corpus",
+                       "totalOutlay":  "₹99,446 crore",
+                       "fundingPattern":  "100% Central Sector Scheme (DBT via Aadhaar Bridge/EPFO)"
+                   },
+        "latestMilestone":  "Live window active (Aug 2025 – Jul 2027); Part A listed on myScheme.gov.in.",
+        "implications":  {
+                             "economic":  "Lowers hiring cost for labour-intensive manufacturing/MSMEs and formalizes India\u0027s youth workforce.",
+                             "social":  "Encourages financial literacy, savings habits, and first-time social security safety nets.",
+                             "governance":  "Tied to EPFO payroll filings preventing ghost-employee gaming.",
+                             "challenges":  "Sustaining jobs after subsidy expires; high baseline compliance hurdles for informal micro-firms."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "RBI Grade B",
+                                              "UPSC Prelims/Mains",
+                                              "EPFO",
+                                              "SSC CGL"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Total outlay: ₹99,446 crore; Target: 3.5+ crore jobs.",
+                                                       "Window: 1 Aug 2025 – 31 Jul 2027.",
+                                                       "Part A: up to ₹15,000 (gross pay ≤₹1L); Part B: up to ₹3,000/month to employers."
+                                                   ],
+                                "sdgLink":  "SDG 8 (Decent Work \u0026 Economic Growth)",
+                                "relatedSchemes":  [
+                                                       "pm-internship",
+                                                       "epf-scheme",
+                                                       "eps-scheme"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmvbry-pa",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)",
+                        "EPFO",
+                        "myScheme.gov.in"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pmjdy",
+        "name":  "Pradhan Mantri Jan Dhan Yojana",
+        "acronym":  "PMJDY",
+        "formerName":  null,
+        "ministry":  "Ministry of Finance",
+        "implementingAgency":  "Department of Financial Services (DFS) + Public/Private Banks/RRBs",
+        "category":  "Banking, Financial Services and Insurance",
+        "secondaryTags":  [
+                              "Financial Inclusion",
+                              "JAM Trinity",
+                              "RuPay",
+                              "Flagship"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  1,
+        "significanceScore":  95,
+        "priorityRationale":  "World\u0027s largest financial inclusion mission — crossed 59.09 crore accounts \u0026 ₹3.17 lakh cr deposits (Aug 2026 12th anniversary).",
+        "launchDate":  "2014-08-28",
+        "lastMajorUpdate":  "2026-08-28",
+        "horizon":  "Ongoing (open-ended \u0027Every Household → Every Unbanked Adult\u0027)",
+        "purpose":  "Ensure universal access to basic banking services (savings accounts, credit, remittance, insurance, pension) at zero minimum balance.",
+        "keyFeatures":  [
+                            "Zero-balance Basic Savings Bank Deposit (BSBD) account; no minimum balance fee.",
+                            "RuPay Debit Card with ₹2 lakh inbuilt accidental insurance cover (raised from ₹1L for post-28 Aug 2018 accounts).",
+                            "Overdraft (OD) facility up to ₹10,000 (upper age raised 60→65 yrs; ₹2,000 without conditions) preferably to woman of household.",
+                            "Foundation pillar of JAM Trinity (Jan Dhan–Aadhaar–Mobile) enabling ₹40+ lakh cr cumulative DBT."
+                        ],
+        "eligibility":  "Any unbanked Indian adult resident (age 10+ for minor accounts).",
+        "exclusions":  "Persons already holding active standard bank accounts (for OD priority).",
+        "budget":  {
+                       "fy2026_27":  "Bank-driven zero-balance infrastructure (DBT savings offset)",
+                       "totalOutlay":  "No direct cash subsidy line; ₹3.17 lakh crore+ public deposits",
+                       "fundingPattern":  "Institutional / Bank-led with DFS oversight"
+                   },
+        "latestMilestone":  "12th anniversary (Aug 2026): 59.09 crore accounts, ₹3.17L cr deposits, 56% women, 78% rural/semi-urban, 41+ cr RuPay cards.",
+        "implications":  {
+                             "economic":  "Formalized household savings into the banking system and powered India\u0027s DPI/UPI revolution.",
+                             "social":  "56% women account ownership catalyzed female financial autonomy and DBT crisis relief.",
+                             "governance":  "Slashed leakages across subsidies (LPG, PM-KISAN, pensions, wages).",
+                             "challenges":  "Account dormancy/inactivity, cyber/mule-account fraud risks, and low active OD utilization."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "RBI Grade B",
+                                              "NABARD Grade A",
+                                              "IBPS PO",
+                                              "UPSC Prelims/Mains",
+                                              "SSC"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 28 Aug 2014; Motto: \u0027Mera Khata – Bhagya Vidhata\u0027.",
+                                                       "Aug 2026: 59.09 cr accounts, ₹3.17L cr deposits, 56% women, 78% rural/semi-urban.",
+                                                       "OD limit: ₹10,000; RuPay accident cover: ₹2 lakh."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 8, SDG 10",
+                                "relatedSchemes":  [
+                                                       "pmmy",
+                                                       "pmjjby",
+                                                       "pmsby",
+                                                       "apy"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmjdy",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (Aug 2026)",
+                        "myScheme.gov.in"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pmmy",
+        "name":  "Pradhan Mantri MUDRA Yojana",
+        "acronym":  "PMMY",
+        "formerName":  null,
+        "ministry":  "Ministry of Finance",
+        "implementingAgency":  "DFS + MUDRA Ltd + Banks/RRBs/SFBs/MFIs/NBFCs",
+        "category":  "Banking, Financial Services and Insurance",
+        "secondaryTags":  [
+                              "Micro Credit",
+                              "Tarun Plus",
+                              "20 Lakh",
+                              "Entrepreneurship"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Revamped / Upgraded",
+        "tier":  1,
+        "significanceScore":  92,
+        "priorityRationale":  "Collateral-free micro-credit limit doubled to ₹20 lakh (\u0027Tarun Plus\u0027); crossed 59.14 cr loans \u0026 ₹41.71 lakh cr sanctioned; CGFMU extended to 2031.",
+        "launchDate":  "2015-04-08",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "Ongoing (CGFMU guarantee extended to March 2031)",
+        "purpose":  "Provide collateral-free institutional credit (\u0027Funding the Unfunded\u0027) to non-corporate, non-farm micro and small enterprises.",
+        "keyFeatures":  [
+                            "Four tiers: Shishu (≤₹50,000), Kishor (₹50,001–₹5L), Tarun (₹5L–₹10L), and NEW Tarun Plus (₹10L–₹20L for successfully repaid Tarun borrowers).",
+                            "No collateral required; interest rates set by lending institutions per RBI guidelines.",
+                            "Union Cabinet extended Credit Guarantee Fund for Micro Units (CGFMU) through March 2031 with lowered guarantee fees.",
+                            "Covers manufacturing, trading, services, and allied agri activities (poultry, dairy, beekeeping, food processing)."
+                        ],
+        "eligibility":  "Any Indian citizen with a viable non-farm/allied income-generating micro-enterprise business plan (Tarun Plus requires successful past Tarun repayment).",
+        "exclusions":  "Corporate large firms; direct crop cultivation (covered under KCC); willful defaulters.",
+        "budget":  {
+                       "fy2026_27":  "Bank-lent credit (no direct budget grant); CGFMU backed",
+                       "totalOutlay":  "₹41.71 lakh crore cumulative loans sanctioned (59.14 cr loans as of mid-2026)",
+                       "fundingPattern":  "Lending institution credit + CGFMU sovereign guarantee"
+                   },
+        "latestMilestone":  "59.14 crore loans worth ₹41.71 lakh crore sanctioned (mid-2026); CGFMU extended through March 2031.",
+        "implications":  {
+                             "economic":  "Bridges \u0027missing middle\u0027 micro-credit gap and fuels self-employment across Tier 2/3 \u0026 rural India.",
+                             "social":  "~68% of accounts belong to women entrepreneurs and ~50% to SC/ST/OBC borrowers.",
+                             "governance":  "Refinance + CGFMU risk-sharing lowers banker hesitation without direct write-off culture.",
+                             "challenges":  "Average ticket size remains skewed toward Shishu; asset-quality/NPA stress in unsecured micro-portfolios."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "RBI Grade B",
+                                              "NABARD Grade A",
+                                              "IBPS PO",
+                                              "UPSC Prelims"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 8 Apr 2015; MUDRA = Micro Units Development \u0026 Refinance Agency.",
+                                                       "4 categories: Shishu (≤50k), Kishor (50k–5L), Tarun (5L–10L), Tarun Plus (10L–20L).",
+                                                       "Mid-2026: 59.14 cr loans, ₹41.71 lakh cr; CGFMU extended to Mar 2031."
+                                                   ],
+                                "sdgLink":  "SDG 8, SDG 5, SDG 10",
+                                "relatedSchemes":  [
+                                                       "stand-up-india",
+                                                       "pm-svanidhi",
+                                                       "pm-vishwakarma",
+                                                       "pmegp"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmmy",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "ups",
+        "name":  "Unified Pension Scheme",
+        "acronym":  "UPS",
+        "formerName":  "Alternative option under National Pension System (NPS)",
+        "ministry":  "Ministry of Finance",
+        "implementingAgency":  "PFRDA \u0026 DoPPW (Department of Pension \u0026 Pensioners\u0027 Welfare)",
+        "category":  "Banking, Financial Services and Insurance",
+        "secondaryTags":  [
+                              "Pension Reform",
+                              "Missing on myScheme",
+                              "Central Govt Employees",
+                              "Flagship"
+                          ],
+        "schemeType":  "Policy / Mission / Fund",
+        "status":  "Active",
+        "tier":  1,
+        "significanceScore":  93,
+        "priorityRationale":  "MISSING on myScheme! Landmark retirement reform blending OPS certainty with NPS sustainability; effective 1 April 2025.",
+        "launchDate":  "2025-04-01",
+        "lastMajorUpdate":  "2025-12",
+        "horizon":  "Operational from 1 April 2025 (ongoing option under NPS)",
+        "purpose":  "Give Central Government employees under NPS an assured, inflation-indexed pension combining fiscal prudence with old-age income certainty.",
+        "keyFeatures":  [
+                            "Assured pension: 50% of average basic pay drawn over last 12 months prior to retirement (for ≥25 yrs qualifying service; proportionate for 10–25 yrs).",
+                            "Assured minimum pension: ₹10,000/month after ≥10 years service; VRS pro-rata payout allowed after 20 years.",
+                            "Assured family pension: 60% of employee\u0027s pension immediately before demise; Dearness Relief (DR) indexed to AICPI-IW.",
+                            "Contributions: Employee 10% (unchanged); Central Govt hiked 14% → 18.5% (10% individual + 8.5% pooled corpus).",
+                            "Lump-sum superannuation payout: 1/10th of monthly emoluments per completed 6 months service; ONE-TIME, ONE-WAY switch option from UPS back to NPS allowed (≥1 yr before retirement / 3 mo before VRS)."
+                        ],
+        "eligibility":  "Central Government employees covered under NPS (existing, retiring, and new recruits) opting into UPS.",
+        "exclusions":  "Private sector/unorganized workers (covered under NPS All-Citizen / NPS Swasthya / APY).",
+        "budget":  {
+                       "fy2026_27":  "Higher recurring govt pension contribution (18.5% vs 14%)",
+                       "totalOutlay":  "Actuarially funded via pooled corpus (govt share +4.5% of basic+DA)",
+                       "fundingPattern":  "Contributory: 10% Employee + 18.5% Central Government"
+                   },
+        "latestMilestone":  "CCS (Implementation of UPS under NPS) Rules, 2025 notified; operational since 1 Apr 2025 with VRS-20 \u0026 one-way switch rules.",
+        "implications":  {
+                             "economic":  "Balances employee security with fiscal sustainability — avoids unfunded OPS debt cliff while lifting near-term govt wage bill.",
+                             "social":  "Eliminates market-volatility anxiety for ~23 lakh+ eligible Central Govt staff (potential 90L+ if States adopt).",
+                             "governance":  "Sets a fiscally responsible national template to counter populist state OPS rollbacks.",
+                             "challenges":  "Adoption rate among younger employees vs equity upside of standard NPS; fiscal headroom for poorer States to mirror 18.5%."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "RBI Grade B",
+                                              "UPSC Prelims/Mains",
+                                              "NABARD Grade A",
+                                              "IBPS PO"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Effective 1 April 2025; Assured pension: 50% of 12-mo avg basic pay (25 yrs).",
+                                                       "Min assured: ₹10,000/mo (10 yrs); Family: 60%; Govt share: 18.5%.",
+                                                       "One-time, one-way switch UPS → NPS allowed.",
+                                                       "Absent from myScheme.gov.in as of 18/09/2026."
+                                                   ],
+                                "sdgLink":  "SDG 8, SDG 1",
+                                "relatedSchemes":  [
+                                                       "nps-all-citizen",
+                                                       "nps-swasthya",
+                                                       "apy"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Missing on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)",
+                        "DoPPW"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "nps-swasthya",
+        "name":  "NPS Swasthya Pension Yojana",
+        "acronym":  "NPS Swasthya",
+        "formerName":  "PFRDA Regulatory Sandbox Pilot",
+        "ministry":  "Ministry of Finance",
+        "implementingAgency":  "PFRDA + Pension Funds + IRDAI-Registered Insurers",
+        "category":  "Banking, Financial Services and Insurance",
+        "secondaryTags":  [
+                              "PFRDA",
+                              "Health + Pension",
+                              "18 Sep 2026",
+                              "New Scheme"
+                          ],
+        "schemeType":  "Institutional / PSU-Led",
+        "status":  "Newly Launched",
+        "tier":  2,
+        "significanceScore":  87,
+        "priorityRationale":  "PFRDA issued formal Operational Guidelines on EXACTLY 18 September 2026 (myScheme\u0027s cutoff date!) integrating NPS with health insurance.",
+        "launchDate":  "2026-09-18",
+        "lastMajorUpdate":  "2026-09-18",
+        "horizon":  "Ongoing regularized specific-purpose pension scheme",
+        "purpose":  "Integrate long-term retirement savings with mandatory super top-up health insurance so medical emergencies do not wipe out retirement corpuses.",
+        "keyFeatures":  [
+                            "Dual structure: (1) Dedicated NPS Swasthya Investment Account (PRAN-based) + (2) Compulsory Super Top-Up Group Health Insurance Policy via IRDAI insurer.",
+                            "Standalone NPS Swasthya account permitted (regular NPS account not mandatory).",
+                            "Partial withdrawals up to 25% of own contributions allowed for OPD/IPD medical costs with ZERO waiting period; premature exit permitted if major hospitalization exceeds partial limit.",
+                            "Min initial contribution: 1st-yr insurance premium + ₹200 AMC (+tax) + ₹1,000 investment (subsequent min ₹10).",
+                            "Deductible/cover slabs e.g., ₹1L deductible / ₹5L cover up to ₹3L deductible / ₹30L cover."
+                        ],
+        "eligibility":  "Any Indian citizen eligible for NPS; mandatory insurance entry age 18–70 years (renewal up to 85 yrs); covers subscriber, spouse \u0026 up to 2 dependent children.",
+        "exclusions":  "Dependent parents excluded from standard family-floater insurance policy component.",
+        "budget":  {
+                       "fy2026_27":  "Subscriber-funded pension + group insurance product",
+                       "totalOutlay":  "Market-linked contributory scheme (no govt subsidy)",
+                       "fundingPattern":  "100% Subscriber-funded (PRAN + IRDAI group insurer)"
+                   },
+        "latestMilestone":  "PFRDA released formal Operational Guidelines for NPS Swasthya, 2026 on 18 September 2026.",
+        "implications":  {
+                             "economic":  "Protects long-term pension compounding from catastrophic out-of-pocket medical expenditure (~48% of India\u0027s health spend).",
+                             "social":  "Expands affordable super top-up health protection to self-employed/gig/missing-middle households.",
+                             "governance":  "Cross-regulator innovation uniting PFRDA \u0026 IRDAI ecosystems under sandbox-to-scale regulation.",
+                             "challenges":  "Medical inflation pushing up renewal premiums; risk of corpus depletion via zero-waiting-period OPD withdrawals."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "RBI Grade B",
+                                              "NABARD Grade A",
+                                              "IBPS PO",
+                                              "IRDAI/PFRDA Exams"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Operational Guidelines issued 18 Sep 2026 by PFRDA.",
+                                                       "Insurance entry age: 18–70 yrs (renewal to 85 yrs); family floater excludes parents.",
+                                                       "Partial withdrawal: up to 25% of own contribution (zero waiting period).",
+                                                       "AMC: ₹200 (+tax); min investment ₹1,000."
+                                                   ],
+                                "sdgLink":  "SDG 3 (Good Health), SDG 1, SDG 8",
+                                "relatedSchemes":  [
+                                                       "ab-pmjay",
+                                                       "ups",
+                                                       "nps-all-citizen"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Updated After 18/09/2026",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  true,
+        "sources":  [
+                        "PFRDA Guidelines (18 Sep 2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "stand-up-india",
+        "name":  "Stand-Up India Scheme",
+        "acronym":  "Stand-Up India",
+        "formerName":  null,
+        "ministry":  "Ministry of Finance",
+        "implementingAgency":  "DFS + SIDBI + Scheduled Commercial Banks",
+        "category":  "Banking, Financial Services and Insurance",
+        "secondaryTags":  [
+                              "SC/ST/Women",
+                              "Greenfield",
+                              "Extended 2031"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Extended",
+        "tier":  2,
+        "significanceScore":  80,
+        "priorityRationale":  "Cabinet approved continuation up to 31 March 2031 to support 2.5 lakh additional SC/ST/Women greenfield entrepreneurs.",
+        "launchDate":  "2016-04-05",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "Extended up to 31 March 2031",
+        "purpose":  "Facilitate bank loans between ₹10 lakh and ₹1 crore to at least one SC/ST borrower and one woman borrower per bank branch for setting up greenfield enterprises.",
+        "keyFeatures":  [
+                            "Composite loans (term + working capital) ₹10 lakh to ₹1 crore covering up to 85% project cost (15% margin, min 10% own contribution).",
+                            "Interest rate capped at Base Rate (MCLR) + 3% + tenure premium.",
+                            "Repayable in 7 years with max 18-month moratorium; backed by CGFSIL credit guarantee.",
+                            "Covers manufacturing, services, trading, and allied-agriculture greenfield projects."
+                        ],
+        "eligibility":  "SC/ST and/or Women entrepreneurs aged 18+; non-individual enterprises need ≥51% shareholding \u0026 controlling stake by SC/ST/woman.",
+        "exclusions":  "Brownfield/existing expansion units; defaulters to any bank/FI.",
+        "budget":  {
+                       "fy2026_27":  "Bank credit + CGFSIL guarantee support",
+                       "totalOutlay":  "₹62,790+ crore facilitated to 2.75 lakh+ entrepreneurs since launch",
+                       "fundingPattern":  "Bank-financed loans + Central Credit Guarantee (CGFSIL)"
+                   },
+        "latestMilestone":  "Union Cabinet extended scheme up to 31 March 2031 targeting 2.5 lakh more entrepreneurs; ₹62,790+ cr crossed.",
+        "implications":  {
+                             "economic":  "Catalyzes higher-ticket formal enterprises beyond micro-MUDRA scale.",
+                             "social":  "Directly breaks structural credit discrimination faced by SC/ST and women founders.",
+                             "governance":  "Mandated per-branch inclusion drives nationwide geographic spread.",
+                             "challenges":  "First-time founders face margin money and DPR preparation bottlenecks; lower share going to SC/ST vs women."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "RBI Grade B",
+                                              "NABARD Grade A",
+                                              "IBPS PO",
+                                              "UPSC Prelims"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 5 Apr 2016; Extended to 31 Mar 2031.",
+                                                       "Loan size: ₹10 lakh – ₹1 crore (greenfield only); ≥51% stake for non-individuals.",
+                                                       "Cumulative: ₹62,790+ cr, 2.75 lakh+ accounts."
+                                                   ],
+                                "sdgLink":  "SDG 5, SDG 8, SDG 10",
+                                "relatedSchemes":  [
+                                                       "pmmy",
+                                                       "pmegp",
+                                                       "sme-growth-fund"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/sui",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pmjjby",
+        "name":  "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+        "acronym":  "PMJJBY",
+        "formerName":  null,
+        "ministry":  "Ministry of Finance",
+        "implementingAgency":  "LIC \u0026 Other Life Insurers via Banks/Post Offices",
+        "category":  "Banking, Financial Services and Insurance",
+        "secondaryTags":  [
+                              "Life Insurance",
+                              "Jan Suraksha",
+                              "Social Security"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  81,
+        "priorityRationale":  "Core Jan Suraksha affordable term-life pillar; crossed 27.84 crore cumulative enrolments (mid-2026).",
+        "launchDate":  "2015-05-09",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "Ongoing (annual renewable 1 June – 31 May)",
+        "purpose":  "Provide universally affordable renewable 1-year term life insurance coverage of ₹2 lakh to poor and middle-income bank/post-office account holders.",
+        "keyFeatures":  [
+                            "Life cover: ₹2 lakh for death due to ANY reason (risk cover stops at age 55).",
+                            "Annual premium: ₹436 (revised from ₹330 in June 2022) auto-debited; pro-rata pricing for mid-year joiners.",
+                            "30-day lien clause for non-accidental deaths (waived for accidents \u0026 renewals)."
+                        ],
+        "eligibility":  "Individual bank/post office account holders aged 18–50 years (renewable up to 55 yrs); one account per person.",
+        "exclusions":  "New entry above age 50; institutional accounts.",
+        "budget":  {
+                       "fy2026_27":  "Subscriber-funded premium pool (no routine subsidy)",
+                       "totalOutlay":  "Self-sustaining insurance pool (27.84 cr+ enrolments)",
+                       "fundingPattern":  "100% Subscriber-paid premium (₹436/yr)"
+                   },
+        "latestMilestone":  "Cumulative enrolments crossed 27.84 crore as of mid-2026.",
+        "implications":  {
+                             "economic":  "Deepens India\u0027s low life-insurance density with zero fiscal drag.",
+                             "social":  "₹2 lakh payout shields low-income families from financial collapse on breadwinner\u0027s death.",
+                             "governance":  "Jan Suraksha auto-debit architecture achieved massive scale at ultra-low distribution cost.",
+                             "challenges":  "Low claim-filing awareness among rural nominees and auto-debit failures due to low balance."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "RBI Grade B",
+                                              "IBPS PO/Clerk",
+                                              "SSC"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 9 May 2015 (Kolkata); Age: 18–50 (cover till 55).",
+                                                       "Premium: ₹436/yr; Cover: ₹2 lakh (any death).",
+                                                       "Mid-2026 enrolments: 27.84 crore+; Policy yr: 1 Jun – 31 May."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 8",
+                                "relatedSchemes":  [
+                                                       "pmsby",
+                                                       "apy",
+                                                       "pmjdy"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmjjby",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pmsby",
+        "name":  "Pradhan Mantri Suraksha Bima Yojana",
+        "acronym":  "PMSBY",
+        "formerName":  null,
+        "ministry":  "Ministry of Finance",
+        "implementingAgency":  "PSGICs \u0026 Other General Insurers via Banks/Post Offices",
+        "category":  "Banking, Financial Services and Insurance",
+        "secondaryTags":  [
+                              "Accident Insurance",
+                              "Jan Suraksha",
+                              "Social Security"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  82,
+        "priorityRationale":  "India\u0027s largest micro-accident insurance scheme — crossed 58.78 crore enrolments (mid-2026) at just ₹20/year!",
+        "launchDate":  "2015-05-09",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "Ongoing (annual renewable 1 June – 31 May)",
+        "purpose":  "Offer ultra-affordable accidental death and disability insurance to common citizens, especially unorganized and rural workers.",
+        "keyFeatures":  [
+                            "Annual premium: ₹20 (revised from ₹12 in June 2022), auto-debited on or before 1 June.",
+                            "Cover: ₹2 lakh for accidental death or total permanent disability; ₹1 lakh for permanent partial disability.",
+                            "Covers natural calamities \u0026 murder; NRIs with Indian bank accounts eligible (claims in INR)."
+                        ],
+        "eligibility":  "Individual bank or post office account holders aged 18–70 years (one account only; joint holders enroll separately).",
+        "exclusions":  "Suicide; institutional accounts; no hospitalization reimbursement.",
+        "budget":  {
+                       "fy2026_27":  "Subscriber-funded premium pool",
+                       "totalOutlay":  "58.78 crore+ cumulative enrolments (mid-2026)",
+                       "fundingPattern":  "100% Subscriber-paid premium (₹20/yr)"
+                   },
+        "latestMilestone":  "Cumulative enrolments crossed 58.78 crore as of mid-2026.",
+        "implications":  {
+                             "economic":  "Protects vulnerable working-age earners against sudden disability shocks at negligible cost.",
+                             "social":  "Highest-reach micro-insurance cover globally for informal labourers and farmers.",
+                             "governance":  "Banks/Post Offices serve as Master Policy Holders streamlining mass onboarding.",
+                             "challenges":  "Post-mortem/FIR paperwork delays for rural families filing accidental death claims."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "RBI Grade B",
+                                              "IBPS PO/Clerk",
+                                              "SSC"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 9 May 2015; Age: 18–70 yrs.",
+                                                       "Premium: ₹20/yr; Payout: ₹2L death/total disability, ₹1L partial disability.",
+                                                       "Mid-2026 enrolments: 58.78 crore+; Excludes suicide."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 8",
+                                "relatedSchemes":  [
+                                                       "pmjjby",
+                                                       "apy",
+                                                       "pmjdy"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmsby",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)",
+                        "NABARD 75 Schemes PDF"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "apy",
+        "name":  "Atal Pension Yojana",
+        "acronym":  "APY",
+        "formerName":  "Swavalamban Scheme",
+        "ministry":  "Ministry of Finance",
+        "implementingAgency":  "PFRDA (via Banks \u0026 Post Offices)",
+        "category":  "Banking, Financial Services and Insurance",
+        "secondaryTags":  [
+                              "Pension",
+                              "Unorganized Sector",
+                              "Guaranteed Return"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  81,
+        "priorityRationale":  "Flagship guaranteed pension for unorganized workers — crossed 9.29 crore subscribers (mid-2026).",
+        "launchDate":  "2015-05-09",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "Ongoing",
+        "purpose":  "Create a universal social-security net offering guaranteed minimum monthly pensions to citizens in the unorganized sector upon turning 60.",
+        "keyFeatures":  [
+                            "Five guaranteed pension slabs: ₹1,000, ₹2,000, ₹3,000, ₹4,000, or ₹5,000/month at age 60.",
+                            "Same pension continues to spouse upon subscriber\u0027s demise; full accumulated pension wealth returned to nominee after both pass.",
+                            "Minimum 20 years contribution; sovereign guarantee covers any shortfall below assured slab.",
+                            "Income-tax payers barred from new enrolment since 1 October 2022."
+                        ],
+        "eligibility":  "Indian citizens aged 18–40 years holding savings bank/post office account (non-income tax payers).",
+        "exclusions":  "Income-tax payers (since Oct 2022); persons above age 40.",
+        "budget":  {
+                       "fy2026_27":  "Sovereign return shortfall guarantee \u0026 promotional grants",
+                       "totalOutlay":  "9.29 crore+ subscribers (mid-2026)",
+                       "fundingPattern":  "Subscriber-funded (GoI guarantees defined minimum payout)"
+                   },
+        "latestMilestone":  "Cumulative enrolments reached 9.29 crore subscribers as of mid-2026.",
+        "implications":  {
+                             "economic":  "Builds massive long-term domestic pension AUM invested in G-secs \u0026 corporate bonds.",
+                             "social":  "High female participation (~47–48% of new enrolments) strengthens elderly women\u0027s autonomy.",
+                             "governance":  "PFRDA architecture automates seamless monthly/quarterly contributions.",
+                             "challenges":  "Fixed nominal ₹5,000 slab loses real purchasing power over 30–40 years of inflation."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "RBI Grade B",
+                                              "IBPS PO",
+                                              "SSC"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 9 May 2015; Age: 18–40 yrs; Income-tax payers barred (since 1 Oct 2022).",
+                                                       "Guaranteed slabs: ₹1k, ₹2k, ₹3k, ₹4k, ₹5k/month at age 60.",
+                                                       "Mid-2026 subscribers: 9.29 crore+."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 8",
+                                "relatedSchemes":  [
+                                                       "pm-sym",
+                                                       "pm-kmy",
+                                                       "nps-all-citizen"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/apy",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "ssy",
+        "name":  "Sukanya Samriddhi Yojana",
+        "acronym":  "SSY",
+        "formerName":  null,
+        "ministry":  "Ministry of Finance",
+        "implementingAgency":  "Department of Economic Affairs (via Post Offices \u0026 Authorized Banks)",
+        "category":  "Women and Child",
+        "secondaryTags":  [
+                              "Girl Child",
+                              "Small Savings",
+                              "Tax Exempt",
+                              "EEE"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  77,
+        "priorityRationale":  "Highest-yield EEE small-savings scheme for girl child (~8.2% p.a. benchmark reviewed quarterly); pillar of BBBP.",
+        "launchDate":  "2015-01-22",
+        "lastMajorUpdate":  "2026-09",
+        "horizon":  "Ongoing (21-year account maturity)",
+        "purpose":  "Build a dedicated long-term savings corpus for the higher education and marriage expenses of a girl child.",
+        "keyFeatures":  [
+                            "Highest small-savings interest rate (8.2% p.a. compounded annually; reviewed quarterly by MoF).",
+                            "Deposit range: min ₹250 to max ₹1.5 lakh per FY for first 15 years; matures after 21 years from opening.",
+                            "Exempt-Exempt-Exempt (EEE) tax status under old regime Sec 80C.",
+                            "Up to 50% partial withdrawal permitted at age 18 (or Class X pass) for higher education."
+                        ],
+        "eligibility":  "Parents/legal guardians of a girl child aged below 10 years (max 2 accounts per family; exception for twins/triplets).",
+        "exclusions":  "NRIs; boys; \u003e2 accounts except multiple births.",
+        "budget":  {
+                       "fy2026_27":  "Small Savings Fund (NSSF) market-linked instrument",
+                       "totalOutlay":  "Crores of active accounts (public small-savings deposits)",
+                       "fundingPattern":  "Household savings + sovereign-backed interest rate"
+                   },
+        "latestMilestone":  "Quarterly small-savings interest rate notifications continued (8.2% benchmark rate).",
+        "implications":  {
+                             "economic":  "Mobilizes stable long-tenor domestic household savings via NSSF.",
+                             "social":  "Incentivizes families to invest in girls\u0027 education and delay early marriage.",
+                             "governance":  "Simple post-office/bank delivery reaches deep into rural India.",
+                             "challenges":  "New Tax Regime removes Section 80C appeal, modestly dampening relative tax advantage."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS PO",
+                                              "RBI Grade B",
+                                              "SSC"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 22 Jan 2015 (Panipat, Haryana) under BBBP.",
+                                                       "Max entry age: \u003c10 yrs; Deposit ₹250–₹1.5L/yr for 15 yrs; Matures in 21 yrs.",
+                                                       "50% withdrawal allowed at age 18 for education."
+                                                   ],
+                                "sdgLink":  "SDG 5 (Gender Equality), SDG 4",
+                                "relatedSchemes":  [
+                                                       "bbbp",
+                                                       "mission-shakti"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/ssy",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)",
+                        "MoF Small Savings"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "bima-sakhi",
+        "name":  "LIC Bima Sakhi Yojana (Mahila Career Agent)",
+        "acronym":  "Bima Sakhi",
+        "formerName":  null,
+        "ministry":  "Ministry of Finance",
+        "implementingAgency":  "Life Insurance Corporation of India (LIC)",
+        "category":  "Women and Child",
+        "secondaryTags":  [
+                              "Insurance",
+                              "Women Employment",
+                              "Missing on myScheme"
+                          ],
+        "schemeType":  "Institutional / PSU-Led",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  73,
+        "priorityRationale":  "LIC women-led rural insurance penetration drive targeting 2 lakh+ Bima Sakhis with 3-year stipend support.",
+        "launchDate":  "2024-12-09",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "Ongoing (3-year stipendiary career track)",
+        "purpose":  "Empower women financially and expand insurance penetration toward IRDAI\u0027s \u0027Insurance for All by 2047\u0027 by training women as LIC insurance agents.",
+        "keyFeatures":  [
+                            "3-year monthly stipend on top of commissions: ₹7,000/month (Year 1), ₹6,000/month (Year 2, ≥65% persistency), ₹5,000/month (Year 3, ≥65% persistency).",
+                            "Targets onboarding 2 lakh+ Bima Sakhis across Gram Panchayats within 3 years.",
+                            "Eligible to graduate as LIC Development Officers after completing tenure (with degree)."
+                        ],
+        "eligibility":  "Women aged 18–70 years who have passed Class X.",
+        "exclusions":  "Relatives of existing LIC agents/employees; retired LIC employees.",
+        "budget":  {
+                       "fy2026_27":  "Funded through LIC corporate agency expansion budget (no direct Union Budget grant)",
+                       "totalOutlay":  "Institutional PSU-funded program",
+                       "fundingPattern":  "100% LIC Institutional"
+                   },
+        "latestMilestone":  "Rapid nationwide expansion across rural Gram Panchayats towards 2 lakh target.",
+        "implications":  {
+                             "economic":  "Raises India\u0027s stagnant insurance penetration (~3.7%–4% of GDP) while creating formal agency incomes.",
+                             "social":  "Positions women as trusted household financial advisors in rural India.",
+                             "governance":  "PSU-led market deepening complementing PMJJBY/PMSBY without fiscal deficit cost.",
+                             "challenges":  "Sustaining 65% policy persistency in low-income rural households after stipend tapers."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "IBPS PO",
+                                              "LIC AAO/ADO",
+                                              "RBI Grade B"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 9 Dec 2024 (Panipat, Haryana).",
+                                                       "Age: 18–70 yrs; Min qualification: Class X.",
+                                                       "Stipend: ₹7k (Y1), ₹6k (Y2), ₹5k (Y3) + commissions; target 2 lakh."
+                                                   ],
+                                "sdgLink":  "SDG 5, SDG 8",
+                                "relatedSchemes":  [
+                                                       "pmjjby",
+                                                       "pmsby",
+                                                       "lakhpati-didi"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "nps-all-citizen",
+        "name":  "National Pension System (All-Citizen / Corporate)",
+        "acronym":  "NPS",
+        "formerName":  "New Pension System",
+        "ministry":  "Ministry of Finance",
+        "implementingAgency":  "PFRDA",
+        "category":  "Banking, Financial Services and Insurance",
+        "secondaryTags":  [
+                              "Retirement",
+                              "PFRDA",
+                              "Market-Linked"
+                          ],
+        "schemeType":  "Statutory / Act-Based",
+        "status":  "Revamped / Upgraded",
+        "tier":  3,
+        "significanceScore":  77,
+        "priorityRationale":  "India\u0027s flagship defined-contribution pension pillar; enhanced tax breaks (14% employer deduction) \u0026 NPS Vatsalya / Swasthya ecosystem.",
+        "launchDate":  "2004-01-01",
+        "lastMajorUpdate":  "2026-09",
+        "horizon":  "Ongoing (Statutory PFRDA Act, 2013)",
+        "purpose":  "Provide portable, low-cost, market-linked long-term retirement savings for all Indian citizens including NRIs and minors (via NPS Vatsalya).",
+        "keyFeatures":  [
+                            "Two accounts: Tier I (locked retirement with tax benefits) and Tier II (voluntary liquid investment).",
+                            "NPS Vatsalya (2024) extends pension accounts to minors (managed by parents, auto-converts at 18).",
+                            "Employer contribution tax deduction under New Tax Regime raised from 10% to 14%.",
+                            "Now complemented by UPS (for Central Govt staff) and NPS Swasthya (Sep 2026)."
+                        ],
+        "eligibility":  "Any Indian citizen (resident/NRI/OCI) aged 18–70 years (minors via NPS Vatsalya).",
+        "exclusions":  "Armed Forces (covered under legacy OPS framework).",
+        "budget":  {
+                       "fy2026_27":  "Subscriber/employer funded; govt pays contribution for NPS-era staff",
+                       "totalOutlay":  "Market-linked retirement AUM (lakh crores)",
+                       "fundingPattern":  "Defined Contribution (Regulated by PFRDA)"
+                   },
+        "latestMilestone":  "Expanded ecosystem with UPS (2025), NPS Vatsalya, and NPS Swasthya (18 Sep 2026).",
+        "implications":  {
+                             "economic":  "Deepens domestic equity \u0026 corporate bond markets with patient retirement capital.",
+                             "social":  "Encourages private \u0026 gig-sector retirement self-reliance amid aging demographics.",
+                             "governance":  "Transparent, ultra-low-cost, fully portable PRAN digital architecture.",
+                             "challenges":  "Annuitization yields perceived as low; low penetration among informal sector vs formal employees."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "RBI Grade B",
+                                              "NABARD Grade A",
+                                              "UPSC Prelims"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Opened to all citizens: 1 May 2009; Regulator: PFRDA.",
+                                                       "Employer deduction under New Tax Regime: 14%.",
+                                                       "Sub-variants: NPS Vatsalya (minors), UPS (Govt), NPS Swasthya (health-linked)."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 8",
+                                "relatedSchemes":  [
+                                                       "ups",
+                                                       "nps-swasthya",
+                                                       "apy"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PFRDA",
+                        "PIB (2024-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-sym",
+        "name":  "Pradhan Mantri Shram Yogi Maan-dhan Yojana",
+        "acronym":  "PM-SYM",
+        "formerName":  null,
+        "ministry":  "Ministry of Labour and Employment",
+        "implementingAgency":  "LIC of India (Fund Manager) + CSCs",
+        "category":  "Social welfare \u0026 Empowerment",
+        "secondaryTags":  [
+                              "Unorganized Workers",
+                              "Pension",
+                              "e-Shram"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  76,
+        "priorityRationale":  "Primary old-age pension for unorganized workers earning ≤₹15,000/month — linked with e-Shram portal.",
+        "launchDate":  "2019-03-05",
+        "lastMajorUpdate":  "2025-12",
+        "horizon":  "Ongoing",
+        "purpose":  "Ensure old-age social protection via an assured ₹3,000/month pension after age 60 for unorganized sector workers.",
+        "keyFeatures":  [
+                            "Voluntary \u0026 50:50 matching contributory scheme: worker pays ₹55–₹200/month (age 18–40); Central Govt matches equally.",
+                            "Assured ₹3,000/month pension after 60; 50% family pension to spouse.",
+                            "Integrated with e-Shram portal (\u0027One-Stop Solution\u0027 for unorganized workers)."
+                        ],
+        "eligibility":  "Unorganized workers (street vendors, rickshaw pullers, domestic/agri/construction workers) aged 18–40 yrs with monthly income ≤₹15,000.",
+        "exclusions":  "Income-tax payers; members of EPFO, ESIC, NPS (govt-funded).",
+        "budget":  {
+                       "fy2026_27":  "Annual matching contribution grant under Labour Welfare",
+                       "totalOutlay":  "Demand-driven Central matching contribution",
+                       "fundingPattern":  "50:50 Worker + Central Government"
+                   },
+        "latestMilestone":  "Integrated with e-Shram One-Stop Solution enabling single-window onboarding.",
+        "implications":  {
+                             "economic":  "Extends contributory pension culture to India\u0027s ~90% informal workforce.",
+                             "social":  "Shields elderly manual workers from destitution.",
+                             "governance":  "Uses LIC + CSC digital rails and e-Shram UAN linkage.",
+                             "challenges":  "High dropout/default rates when migrant workers face income shocks; modest ₹3,000 nominal floor."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "EPFO",
+                                              "RBI Grade B",
+                                              "SSC"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Age: 18–40 yrs; Monthly income ≤₹15,000.",
+                                                       "Contribution: ₹55–₹200/month (1:1 GoI match); Assured ₹3,000/mo at 60.",
+                                                       "Fund manager: LIC."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 8",
+                                "relatedSchemes":  [
+                                                       "pm-kmy",
+                                                       "apy",
+                                                       "pmvbry"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pm-sym",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "epf-scheme",
+        "name":  "Employees\u0027 Provident Fund Scheme (EPF 2026 Framework)",
+        "acronym":  "EPF",
+        "formerName":  "EPF Scheme, 1952 (updated under Code on Social Security)",
+        "ministry":  "Ministry of Labour and Employment",
+        "implementingAgency":  "EPFO",
+        "category":  "Banking, Financial Services and Insurance",
+        "secondaryTags":  [
+                              "EPFO",
+                              "Wage Ceiling 25000",
+                              "8.25% Rate",
+                              "Social Security"
+                          ],
+        "schemeType":  "Statutory / Act-Based",
+        "status":  "Revamped / Upgraded",
+        "tier":  2,
+        "significanceScore":  85,
+        "priorityRationale":  "MAJOR 2026 UPDATE! Wage ceiling raised ₹15,000 → ₹25,000/month; FY 2025-26 interest rate notified at 8.25%.",
+        "launchDate":  "1952-11-01",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "Permanent Statutory Social Security Scheme",
+        "purpose":  "Provide mandatory retirement savings, housing/medical/education advances, and financial security to salaried formal-sector employees.",
+        "keyFeatures":  [
+                            "Mandatory for establishments with ≥20 employees; employee contributes 12% basic+DA, employer matches 12% (3.67% EPF + 8.33% EPS).",
+                            "Union Cabinet raised mandatory EPFO wage ceiling from ₹15,000 to ₹25,000/month (2026), expanding formal coverage massively.",
+                            "EPF interest rate for FY 2025-26 notified at 8.25% p.a. across 7+ crore active accounts.",
+                            "Framework transitioning under Code on Social Security (EPF/EPS 2026 rules) + auto-claim \u0026 UPI withdrawal pilots."
+                        ],
+        "eligibility":  "Employees in covered establishments (≥20 workers) drawing basic+DA up to ₹25,000/month (voluntary above ceiling).",
+        "exclusions":  "Exempt establishments running approved private PF trusts; very small (\u003c20 workers) units unless voluntary.",
+        "budget":  {
+                       "fy2026_27":  "Mandatory employer–employee payroll fund (central admin backing)",
+                       "totalOutlay":  "Massive ₹25+ lakh crore managed retirement corpus",
+                       "fundingPattern":  "Statutory 12% Employee + 12% Employer"
+                   },
+        "latestMilestone":  "Wage ceiling raised ₹15,000 → ₹25,000/mo; FY 2025-26 interest rate confirmed at 8.25%.",
+        "implications":  {
+                             "economic":  "Higher wage ceiling boosts mandatory domestic savings \u0026 take-home retirement wealth, while raising near-term employer payroll costs.",
+                             "social":  "Brings millions of mid-wage urban/factory workers under compulsory formal safety nets.",
+                             "governance":  "Auto-settlement and Code on Social Security harmonization modernize EPFO service delivery.",
+                             "challenges":  "Higher compliance cost for MSMEs; balancing 8.25% payouts with prudent sovereign/ETF yields."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "EPFO",
+                                              "RBI Grade B",
+                                              "UPSC Prelims",
+                                              "NABARD Grade A"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "FY 2025-26 EPF interest rate: 8.25% p.a.",
+                                                       "Wage ceiling hiked: ₹15,000 → ₹25,000/month (2026).",
+                                                       "Split: Employee 12%; Employer 3.67% EPF + 8.33% EPS."
+                                                   ],
+                                "sdgLink":  "SDG 8, SDG 1",
+                                "relatedSchemes":  [
+                                                       "eps-scheme",
+                                                       "pmvbry"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)",
+                        "EPFO"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "eps-scheme",
+        "name":  "Employees\u0027 Pension Scheme (EPS 2026)",
+        "acronym":  "EPS",
+        "formerName":  "EPS-95 (transitioning under Code on Social Security)",
+        "ministry":  "Ministry of Labour and Employment",
+        "implementingAgency":  "EPFO",
+        "category":  "Banking, Financial Services and Insurance",
+        "secondaryTags":  [
+                              "EPFO",
+                              "Pension",
+                              "Wage Ceiling 25000",
+                              "Social Security"
+                          ],
+        "schemeType":  "Statutory / Act-Based",
+        "status":  "Revamped / Upgraded",
+        "tier":  3,
+        "significanceScore":  78,
+        "priorityRationale":  "Directly impacted by 2026 EPFO wage-ceiling hike (₹15,000→₹25,000) raising max 8.33% employer pension cap.",
+        "launchDate":  "1995-11-16",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "Permanent Statutory Pension Scheme",
+        "purpose":  "Guarantee lifelong monthly pension post-retirement (age 58), disablement pension, and widow/orphan pension to EPF-covered formal employees.",
+        "keyFeatures":  [
+                            "Funded by 8.33% diverted from employer\u0027s 12% EPF share + 1.16% Central Govt contribution (capped at wage ceiling, revised ₹15,000 → ₹25,000/mo).",
+                            "Minimum 10 years eligible service required for regular monthly pension at age 58 (reduced pension option from age 50).",
+                            "Formula: Monthly Pension = (Pensionable Salary × Pensionable Service) / 70.",
+                            "Central budgetary support maintains ₹1,000/month minimum baseline pension (further hike under actuarial review)."
+                        ],
+        "eligibility":  "EPF members enrolled prior to Sep 2014 or joining below the notified statutory wage ceiling (revised ₹25,000/mo).",
+        "exclusions":  "First-time employees joining above statutory ceiling unless specifically exempted under rules.",
+        "budget":  {
+                       "fy2026_27":  "Central 1.16% contribution + minimum pension subsidy grant (~₹10,000+ cr)",
+                       "totalOutlay":  "Statutory pension corpus with GoI annual subsidy",
+                       "fundingPattern":  "8.33% Employer share + 1.16% Central Government"
+                   },
+        "latestMilestone":  "2026 wage ceiling hike (₹15,000→₹25,000) lifted maximum EPS employer contribution base; transitioning to EPS 2026 rules.",
+        "implications":  {
+                             "economic":  "Higher wage cap increases formal retirement annuity entitlements meaningfully.",
+                             "social":  "Lifelong family pension protects surviving spouses and children.",
+                             "governance":  "Centralized Pension Payment System (CPPS) enables pan-India pension withdrawal from any bank branch.",
+                             "challenges":  "Long-term actuarial deficit of EPS pooled fund complicates demands to hike ₹1,000 min pension."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "EPFO",
+                                              "RBI Grade B",
+                                              "NABARD Grade A",
+                                              "UPSC Prelims"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Pension age: 58 yrs (min 10 yrs service); Formula: (Salary × Service)/70.",
+                                                       "Contribution: 8.33% Employer + 1.16% GoI (wage cap hiked to ₹25,000/mo).",
+                                                       "CPPS allows pan-India pension withdrawal from any bank."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 8",
+                                "relatedSchemes":  [
+                                                       "epf-scheme",
+                                                       "pmvbry",
+                                                       "ups"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)",
+                        "EPFO"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    }
+]

@@ -1,0 +1,1557 @@
+[
+    {
+        "id":  "ab-pmjay",
+        "name":  "Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana",
+        "acronym":  "AB PM-JAY",
+        "formerName":  "RSBY / NHPS",
+        "ministry":  "Ministry of Health and Family Welfare",
+        "implementingAgency":  "National Health Authority (NHA) + State Health Agencies (SHAs)",
+        "category":  "Health \u0026 Wellness",
+        "secondaryTags":  [
+                              "Health Insurance",
+                              "Missing on myScheme",
+                              "70+ Senior Citizens",
+                              "Flagship"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Extended",
+        "tier":  1,
+        "significanceScore":  97,
+        "priorityRationale":  "MISSING on myScheme! World\u0027s largest public health assurance scheme (expanded to ALL 70+ seniors); Budget 2026-27 BE ₹17,588 cr!",
+        "launchDate":  "2018-09-23",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "Ongoing (universal 70+ senior expansion active)",
+        "purpose":  "Provide cashless secondary and tertiary hospitalization cover of ₹5 lakh per family per year to India\u0027s poorest 40% (~55 cr) plus ALL senior citizens aged 70+.",
+        "keyFeatures":  [
+                            "₹5 lakh/family/year cashless cover across 30,000+ empanelled public \u0026 private hospitals (fully portable nationwide).",
+                            "Oct 2024 expansion: ALL senior citizens aged 70+ receive ₹5 lakh cover via Ayushman Vay Vandana Card IRRESPECTIVE of income (~6 cr seniors / 4.5 cr families; top-up if already in PM-JAY).",
+                            "No cap on family size, age, or pre-existing diseases (Day-1 coverage); covers 3 days pre- \u0026 15 days post-hospitalization.",
+                            "Integrated with Ayushman Bharat Digital Mission (ABDM / ABHA ID)."
+                        ],
+        "eligibility":  "Bottom 40% poor/vulnerable families (SECC 2011 D/O criteria) + ALL Indian senior citizens aged 70+ regardless of income.",
+        "exclusions":  "Non-70+ affluent families; OPD-only visits without admission.",
+        "budget":  {
+                       "fy2026_27":  "₹17,588 crore (BE — within ₹1,06,530 cr MoHFW budget)",
+                       "totalOutlay":  "Annual demand-driven CSS allocation (sharply hiked in FY26-27)",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 100% UTs w/o legislature)"
+                   },
+        "latestMilestone":  "Budget 2026-27 allocated ₹17,588 crore (surge for 70+ Vay Vandana rollout); still absent from myScheme Central search!",
+        "implications":  {
+                             "economic":  "Protects vulnerable households from catastrophic out-of-pocket spending (~48%→declining trend) \u0026 medical poverty traps.",
+                             "social":  "Universal dignity for 70+ elderly regardless of pension/income status.",
+                             "governance":  "NHA digital pre-authorization \u0026 fraud-analytics engine modernizes strategic purchasing.",
+                             "challenges":  "Hospital reimbursement delays, package-rate discontent among private hospitals, and uneven tertiary bed supply in rural states."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "NABARD Grade A",
+                                              "RBI Grade B",
+                                              "SSC CGL"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 23 Sep 2018 (Ranchi, Jharkhand); Agency: NHA.",
+                                                       "Cover: ₹5 lakh/family/yr; ALL 70+ seniors included via Vay Vandana Card (no income cap).",
+                                                       "FY 2026-27 BE: ₹17,588 crore; ABSENT on myScheme as of 18/09/2026!"
+                                                   ],
+                                "sdgLink":  "SDG 3 (Good Health \u0026 Well-being), SDG 1",
+                                "relatedSchemes":  [
+                                                       "nps-swasthya",
+                                                       "pmbjp"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Missing on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2026)",
+                        "Union Budget 2026-27",
+                        "myScheme gap check"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "navya-2",
+        "name":  "NAVYA 2.0 (Nurturing Aspirations through Vocational Training for Young Adolescent Girls \u0026 Women)",
+        "acronym":  "NAVYA 2.0",
+        "formerName":  "NAVYA 1.0",
+        "ministry":  "Ministry of Women and Child Development",
+        "implementingAgency":  "MWCD + MSDE (via Skill India Digital Hub — SIDH)",
+        "category":  "Women and Child",
+        "secondaryTags":  [
+                              "POST-MYSCHEME UPDATE",
+                              "Skill Development",
+                              "November 2026",
+                              "Adolescent Girls"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Newly Launched",
+        "tier":  2,
+        "significanceScore":  88,
+        "priorityRationale":  "POST-18/09/2026 LAUNCH (Nov 2026)! Joint MWCD–MSDE scheme widened age to 16–25 yrs across 100 districts in 24 States/UTs.",
+        "launchDate":  "2026-11",
+        "lastMajorUpdate":  "2026-11",
+        "horizon":  "Ongoing (expanded Phase 2 rollout)",
+        "purpose":  "Equip adolescent girls and young women in aspirational and hard-to-reach districts with new-age, non-traditional vocational skills linked to jobs and entrepreneurship.",
+        "keyFeatures":  [
+                            "Jointly launched by MWCD \u0026 MSDE in November 2026.",
+                            "Expanded geographic reach: 100 districts across 24 States/UTs (prioritizing Aspirational \u0026 hard-to-reach districts).",
+                            "Age eligibility widened from 16–18 years → 16–25 years.",
+                            "New-age non-traditional roles: drone technology, solar PV installation, digital/green tech — tracked via Skill India Digital Hub (SIDH)."
+                        ],
+        "eligibility":  "Adolescent girls and young women aged 16–25 years in the 100 target districts.",
+        "exclusions":  "Non-target districts (covered under general PMKVY 4.0).",
+        "budget":  {
+                       "fy2026_27":  "Jointly funded via MWCD \u0026 MSDE skilling allocations",
+                       "totalOutlay":  "Converged Mission Shakti / Skill India outlays",
+                       "fundingPattern":  "Joint Inter-Ministerial Central funding (MWCD + MSDE)"
+                   },
+        "latestMilestone":  "NAVYA 2.0 formally launched in November 2026 expanding to 100 districts \u0026 ages 16–25.",
+        "implications":  {
+                             "economic":  "Breaks occupational gender segregation by placing women in high-growth green/tech trades.",
+                             "social":  "Delays early marriage and raises agency of rural/tribal young women.",
+                             "governance":  "Exemplifies inter-ministerial convergence (MWCD mobilization + MSDE SIDH certification).",
+                             "challenges":  "Safe workplace migration, hostel/transport access, and local placement ecosystems in aspirational districts."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched Nov 2026 (post-myScheme 18/09/2026 cutoff!).",
+                                                       "Ministries: MWCD + MSDE; Portal: SIDH.",
+                                                       "100 districts, 24 States/UTs; Age widened 16–18 → 16–25 yrs."
+                                                   ],
+                                "sdgLink":  "SDG 5 (Gender Equality), SDG 4, SDG 8",
+                                "relatedSchemes":  [
+                                                       "mission-shakti",
+                                                       "pmkvy-4",
+                                                       "lakhpati-didi"
+                                                   ]
+                            },
+        "mySchemeStatus":  "New After 18/09/2026",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  true,
+        "sources":  [
+                        "PIB (Nov 2026)",
+                        "SIDH"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-poshan-2",
+        "name":  "Saksham Anganwadi and POSHAN 2.0",
+        "acronym":  "POSHAN 2.0",
+        "formerName":  "ICDS + POSHAN Abhiyaan + Scheme for Adolescent Girls",
+        "ministry":  "Ministry of Women and Child Development",
+        "implementingAgency":  "MWCD + State Women \u0026 Child Depts (Poshan Tracker)",
+        "category":  "Women and Child",
+        "secondaryTags":  [
+                              "Nutrition",
+                              "Anganwadi",
+                              "Stunting",
+                              "Flagship"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  88,
+        "priorityRationale":  "India\u0027s flagship malnutrition-fighting umbrella (~₹23,100 cr BE in Budget 2026-27) covering 8+ crore children, pregnant \u0026 lactating women.",
+        "launchDate":  "2021-04-01",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "15th FC cycle \u0026 ongoing FY 2026-27 BE",
+        "purpose":  "Combat child malnutrition, stunting, wasting, and anaemia through upgraded Saksham Anganwadis, supplementary nutrition, early childhood education, and AYUSH wellness.",
+        "keyFeatures":  [
+                            "Upgrades 2 lakh Anganwadis into Saksham Anganwadis (LEDs, water purifier, smart ECCE audio-visuals, Poshan Vatikas).",
+                            "Supplementary Nutrition Programme (SNP) covers children (6 mo–6 yrs), pregnant/lactating women, and adolescent girls (14–18 yrs in Aspirational/NE districts).",
+                            "Real-time growth monitoring \u0026 facial-recognition e-KYC via Poshan Tracker app.",
+                            "Fortified rice mandated under SNP distribution."
+                        ],
+        "eligibility":  "Children 0–6 yrs, pregnant \u0026 lactating mothers, and adolescent girls (14–18 yrs in priority districts).",
+        "exclusions":  "Non-registered private preschool children (unless enrolled at AWC).",
+        "budget":  {
+                       "fy2026_27":  "~₹23,100 crore (BE — umbrella nutrition allocation)",
+                       "totalOutlay":  "₹1,81,703 crore (15th FC cycle converged envelope)",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 50:50 SNP generally)"
+                   },
+        "latestMilestone":  "Union Budget 2026-27 allocated ~₹23,100 crore across core Saksham Anganwadi \u0026 POSHAN 2.0 verticals.",
+        "implications":  {
+                             "economic":  "Every ₹1 invested in early-childhood nutrition yields ~₹16+ lifetime human-capital productivity return.",
+                             "social":  "Directly attacks India\u0027s NFHS stunting/anaemia burden (~35.5% stunting, ~57% women anaemic).",
+                             "governance":  "Poshan Tracker revolutionized real-time anthropometric visibility.",
+                             "challenges":  "Anganwadi worker overwork/honorarium pressure and supply-chain gaps in quality fresh foods."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "State PSCs"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "FY 2026-27 BE: ~₹23,100 crore.",
+                                                       "Merges ICDS + POSHAN Abhiyaan + SAG (14–18 yrs Aspirational/NE).",
+                                                       "Digital app: Poshan Tracker; Target: 2 lakh Saksham AWCs."
+                                                   ],
+                                "sdgLink":  "SDG 2 (Zero Hunger), SDG 3, SDG 4",
+                                "relatedSchemes":  [
+                                                       "pm-poshan-school",
+                                                       "mission-vatsalya",
+                                                       "mission-shakti"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "Union Budget 2026-27",
+                        "PIB (2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "mission-shakti",
+        "name":  "Mission Shakti (Sambal + Samarthya)",
+        "acronym":  "Mission Shakti",
+        "formerName":  "Integrated Women Empowerment Schemes (BBBP, One Stop Centre, PMMVY, etc.)",
+        "ministry":  "Ministry of Women and Child Development",
+        "implementingAgency":  "MWCD + State WCD Departments",
+        "category":  "Women and Child",
+        "secondaryTags":  [
+                              "Women Safety",
+                              "PMMVY",
+                              "BBBP",
+                              "One Stop Centre"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  80,
+        "priorityRationale":  "Umbrella women safety \u0026 empowerment mission (Budget 2026-27 BE ₹3,200 cr) housing BBBP, One Stop Centres \u0026 PMMVY.",
+        "launchDate":  "2022-04-01",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "15th FC cycle \u0026 ongoing FY 2026-27",
+        "purpose":  "Strengthen lifecycle interventions for women\u0027s safety, security, and economic empowerment through two verticals: Sambal \u0026 Samarthya.",
+        "keyFeatures":  [
+                            "Sambal (Safety \u0026 Security): One Stop Centres (Sakhi OSC), Women Helpline (181), Beti Bachao Beti Padhao (BBBP), Nari Adalats.",
+                            "Samarthya (Empowerment): Shakti Sadan (Swadhar + Ujjawala shelter homes), Sakhi Niwas (working women hostels), Palna (creches), PMMVY (maternity benefit: ₹5,000 for 1st child, ₹6,000 for 2nd girl child!), and Hub for Empowerment of Women (HEW).",
+                            "Aligned with Gender Budgeting \u0026 safe-city infrastructure."
+                        ],
+        "eligibility":  "Women and girls across India (PMMVY targets socially/economically disadvantaged pregnant/lactating mothers).",
+        "exclusions":  "PMMVY excludes regular salaried govt/PSU employees receiving paid maternity leave.",
+        "budget":  {
+                       "fy2026_27":  "₹3,200 crore (BE)",
+                       "totalOutlay":  "₹20,989 crore (15th FC cycle envelope)",
+                       "fundingPattern":  "Sambal: 100% Central (Nirbhaya/CS); Samarthya: 60:40 CSS (90:10 NE/Hilly)"
+                   },
+        "latestMilestone":  "Union Budget 2026-27 allocated ₹3,200 crore.",
+        "implications":  {
+                             "economic":  "Palna creches \u0026 Sakhi Niwas directly remove childcare/housing barriers holding back urban FLFPR.",
+                             "social":  "Institutionalizes crisis response (181/OSCs) against domestic \u0026 gender-based violence.",
+                             "governance":  "Consolidates 14+ fragmented women\u0027s schemes into 2 clear verticals.",
+                             "challenges":  "Under-utilization of Nirbhaya Fund in some states and staffing gaps at OSCs."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "State PSCs"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "2 verticals: Sambal (Safety) \u0026 Samarthya (Empowerment).",
+                                                       "FY 2026-27 BE: ₹3,200 crore; Women Helpline: 181.",
+                                                       "PMMVY: ₹5,000 (1st child) + ₹6,000 (2nd if girl child)."
+                                                   ],
+                                "sdgLink":  "SDG 5 (Gender Equality), SDG 16",
+                                "relatedSchemes":  [
+                                                       "navya-2",
+                                                       "bbbp",
+                                                       "ssy"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "Union Budget 2026-27",
+                        "PIB (2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "bbbp",
+        "name":  "Beti Bachao Beti Padhao",
+        "acronym":  "BBBP",
+        "formerName":  null,
+        "ministry":  "Ministry of Women and Child Development",
+        "implementingAgency":  "Tri-ministerial: MWCD + MoHFW + MoE (under Mission Shakti – Sambal)",
+        "category":  "Women and Child",
+        "secondaryTags":  [
+                              "Girl Child",
+                              "Sex Ratio",
+                              "Tri-Ministerial"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  75,
+        "priorityRationale":  "Iconic tri-ministerial behaviour-change campaign merged into Mission Shakti (Sambal) across all districts of India.",
+        "launchDate":  "2015-01-22",
+        "lastMajorUpdate":  "2025-12",
+        "horizon":  "Ongoing (under Mission Shakti – Sambal)",
+        "purpose":  "Reverse declining Child Sex Ratio (CSR), prevent gender-biased sex selection, and ensure survival, protection, and secondary education of the girl child.",
+        "keyFeatures":  [
+                            "Universal coverage across all districts (zero direct cash transfer — advocacy \u0026 institutional convergence).",
+                            "Targets: 1% annual improvement in Sex Ratio at Birth (SRB), 1% annual rise in girls\u0027 secondary enrollment, skill awareness, \u0026 menstrual hygiene.",
+                            "Integrates PCPNDT Act enforcement (MoHFW), 100% institutional deliveries, and girl-friendly school toilets (MoE)."
+                        ],
+        "eligibility":  "Universal district-level campaign targeting communities, families, and adolescent girls.",
+        "exclusions":  "No individual cash grant component (complements SSY).",
+        "budget":  {
+                       "fy2026_27":  "Funded inside Mission Shakti (₹3,200 cr BE)",
+                       "totalOutlay":  "Sub-scheme of Sambal under Mission Shakti",
+                       "fundingPattern":  "100% Central Sector advocacy/convergence"
+                   },
+        "latestMilestone":  "Marked 11 years in Jan 2026; expanded SRB/secondary-enrollment district targets.",
+        "implications":  {
+                             "economic":  "Long-run demographic dividend from educated, healthy female workforce.",
+                             "social":  "Normalized public discourse celebrating birth of daughters (\u0027Gudda-Guddi Boards\u0027).",
+                             "governance":  "Tri-ministerial horizontal convergence model.",
+                             "challenges":  "Historically skewed expenditure toward media ads vs frontline enforcement; monitoring SRB accurately."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "NABARD Grade A",
+                                              "SSC"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 22 Jan 2015 (Panipat, Haryana); 3 ministries: MWCD, MoHFW, MoE.",
+                                                       "Now part of Mission Shakti → Sambal vertical; NO direct cash transfer."
+                                                   ],
+                                "sdgLink":  "SDG 5, SDG 4",
+                                "relatedSchemes":  [
+                                                       "ssy",
+                                                       "mission-shakti"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/bbbp",
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "mission-vatsalya",
+        "name":  "Mission Vatsalya",
+        "acronym":  "Mission Vatsalya",
+        "formerName":  "Integrated Child Protection Scheme (ICPS)",
+        "ministry":  "Ministry of Women and Child Development",
+        "implementingAgency":  "MWCD + State Child Protection Societies + CARA",
+        "category":  "Women and Child",
+        "secondaryTags":  [
+                              "Child Protection",
+                              "Foster Care",
+                              "Childline 1098"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  4,
+        "significanceScore":  70,
+        "priorityRationale":  "Umbrella child-protection framework supporting Child Care Institutions, sponsorship \u0026 1098 helpline; Budget 2026-27 BE ₹1,550 cr.",
+        "launchDate":  "2021-04-01",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "Ongoing (FY 2026-27 BE ₹1,550 cr)",
+        "purpose":  "Secure a healthy and happy childhood for every child in India, especially children in difficult circumstances, via statutory bodies and family-based non-institutional care.",
+        "keyFeatures":  [
+                            "Funds Juvenile Justice Boards (JJBs), Child Welfare Committees (CWCs), and Child Care Institutions (CCIs).",
+                            "Non-institutional sponsorship/foster care grant: ₹4,000/month per child (raised from ₹2,000).",
+                            "Child Helpline (1098) integrated with ERSS-112."
+                        ],
+        "eligibility":  "Children (\u003c18 yrs) in need of care \u0026 protection or in conflict with law; orphaned/abandoned/single-parent vulnerable children.",
+        "exclusions":  "Non-vulnerable children outside JJ Act criteria.",
+        "budget":  {
+                       "fy2026_27":  "₹1,550 crore (BE)",
+                       "totalOutlay":  "Annual CSS allocation",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 100% UTs)"
+                   },
+        "latestMilestone":  "Union Budget 2026-27 allocated ₹1,550 crore.",
+        "implications":  {
+                             "economic":  "Prevents child trafficking \u0026 child labour preserving future productive potential.",
+                             "social":  "Shifts focus from institutionalization to loving family/foster-based care.",
+                             "governance":  "Unified Mission Vatsalya Portal \u0026 CARINGS adoption workflow.",
+                             "challenges":  "Chronic CCI inspection/staffing gaps in several districts."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "FY 2026-27 BE: ₹1,550 crore; Monthly foster/sponsorship grant: ₹4,000.",
+                                                       "Helpline: 1098 merged with ERSS-112."
+                                                   ],
+                                "sdgLink":  "SDG 16.2 (End Child Abuse), SDG 1",
+                                "relatedSchemes":  [
+                                                       "pm-poshan-2",
+                                                       "mission-shakti"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "Union Budget 2026-27",
+                        "PIB"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "samagra-shiksha",
+        "name":  "Samagra Shiksha Abhiyan (2.0)",
+        "acronym":  "Samagra Shiksha",
+        "formerName":  "SSA + RMSA + Teacher Education (TE)",
+        "ministry":  "Ministry of Education",
+        "implementingAgency":  "Department of School Education \u0026 Literacy + States",
+        "category":  "Education \u0026 Learning",
+        "secondaryTags":  [
+                              "School Education",
+                              "NEP 2020",
+                              "Flagship",
+                              "High Outlay"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  89,
+        "priorityRationale":  "India\u0027s largest school-education CSS spanning pre-school to Class XII; Budget 2026-27 BE ₹42,100 crore!",
+        "launchDate":  "2018-04-01",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "Ongoing (aligned with NEP 2020 \u0026 NIPUN Bharat)",
+        "purpose":  "Deliver inclusive, equitable quality school education from pre-school (Balvatika) to Class XII aligned with NEP 2020 \u0026 RTE Act.",
+        "keyFeatures":  [
+                            "Merges SSA (Elementary), RMSA (Secondary), and Teacher Education into one continuum.",
+                            "Integrates NIPUN Bharat (Foundational Literacy \u0026 Numeracy), NISHTHA teacher training, Kasturba Gandhi Balika Vidyalayas (KGBVs), and DIKSHA/PM e-VIDYA.",
+                            "Budget 2026-27 Orange Economy push: AVGC Content Creator Labs planned in 15,000 secondary schools \u0026 500 colleges."
+                        ],
+        "eligibility":  "All government and aided schools (Pre-school to Class XII) across India.",
+        "exclusions":  "Unaided private profit schools (except RTE 25% reimbursement norms).",
+        "budget":  {
+                       "fy2026_27":  "₹42,100 crore (BE)",
+                       "totalOutlay":  "₹2,94,283.04 crore (2021-26 approved cycle + continuing)",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 100% UTs)"
+                   },
+        "latestMilestone":  "Union Budget 2026-27 allocated ₹42,100 crore (record school education outlay).",
+        "implications":  {
+                             "economic":  "Builds foundational human capital critical for India\u0027s services/manufacturing demographic dividend.",
+                             "social":  "Narrows rural/urban, gender, and SC/ST learning and infrastructure gaps.",
+                             "governance":  "Outcome-tracked via Performance Grading Index (PGI) \u0026 UDISE+.",
+                             "challenges":  "Learning-outcome deficits (ASER reports), teacher vacancies, and digital classroom maintenance."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "NABARD Grade A",
+                                              "RBI Grade B"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "FY 2026-27 BE: ₹42,100 crore.",
+                                                       "Merges: SSA + RMSA + TE; Pre-school to Class XII.",
+                                                       "Sub-missions: NIPUN Bharat, NISHTHA, KGBV, AVGC labs (15,000 schools)."
+                                                   ],
+                                "sdgLink":  "SDG 4 (Quality Education)",
+                                "relatedSchemes":  [
+                                                       "pm-shri",
+                                                       "pm-poshan-school",
+                                                       "ullas"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "Union Budget 2026-27",
+                        "PIB (2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-poshan-school",
+        "name":  "Pradhan Mantri Poshan Shakti Nirman",
+        "acronym":  "PM POSHAN",
+        "formerName":  "Mid-Day Meal Scheme (MDMS)",
+        "ministry":  "Ministry of Education",
+        "implementingAgency":  "DoSE\u0026L + State Governments",
+        "category":  "Education \u0026 Learning",
+        "secondaryTags":  [
+                              "School Meals",
+                              "Nutrition",
+                              "Balvatika",
+                              "Flagship"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  82,
+        "priorityRationale":  "Feeds ~11.8 crore school children hot cooked meals daily; Budget 2026-27 BE ₹12,750 crore.",
+        "launchDate":  "2021-09-29",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "FY 2021-22 to FY 2025-26 (continuing with FY 2026-27 BE)",
+        "purpose":  "Improve nutritional status, classroom concentration, and school attendance/retention among children in govt \u0026 aided schools (Balvatika to Class VIII).",
+        "keyFeatures":  [
+                            "Covers ~11.8 crore students across 11.2 lakh schools (extended from Class I–VIII to include Pre-primary Balvatika!).",
+                            "Promotes School Nutrition Gardens, Tithi Bhojan (community meals), millet/Shree Anna inclusion, and fortified rice.",
+                            "Direct DBT transfer of cooking cost/foodgrain tracking to school accounts."
+                        ],
+        "eligibility":  "Students enrolled in Balvatika (pre-primary) and Classes I–VIII in government and govt-aided schools.",
+        "exclusions":  "Private unaided schools.",
+        "budget":  {
+                       "fy2026_27":  "₹12,750 crore (BE)",
+                       "totalOutlay":  "₹1,30,794.90 crore (5-year total incl. State \u0026 foodgrain subsidy)",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 100% Central for foodgrains)"
+                   },
+        "latestMilestone":  "Union Budget 2026-27 allocated ₹12,750 crore.",
+        "implications":  {
+                             "economic":  "Raises human capital formation and procures local produce/millets via SHGs \u0026 FPOs.",
+                             "social":  "Eradicates classroom hunger and fosters social equity as children dine together across castes.",
+                             "governance":  "Mandatory social audits and SMS/portal daily attendance logging.",
+                             "challenges":  "Food-safety/hygiene lapses and inflation erosion of cook-cum-helper honorariums."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains",
+                                              "SSC"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Renamed from Mid-Day Meal (1995) in Sep 2021; extends down to Balvatika.",
+                                                       "FY 2026-27 BE: ₹12,750 crore; Community concept: Tithi Bhojan."
+                                                   ],
+                                "sdgLink":  "SDG 2, SDG 4",
+                                "relatedSchemes":  [
+                                                       "samagra-shiksha",
+                                                       "pm-poshan-2",
+                                                       "pmgkay"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "Union Budget 2026-27",
+                        "PIB (2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-shri",
+        "name":  "Pradhan Mantri Schools for Rising India",
+        "acronym":  "PM-SHRI",
+        "formerName":  null,
+        "ministry":  "Ministry of Education",
+        "implementingAgency":  "DoSE\u0026L + States/UTs + KVS/NVS",
+        "category":  "Education \u0026 Learning",
+        "secondaryTags":  [
+                              "NEP 2020",
+                              "Model Schools",
+                              "Green Schools"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  77,
+        "priorityRationale":  "Upgrading 14,500+ model exemplar NEP 2020 schools (₹27,360 cr outlay).",
+        "launchDate":  "2022-09-07",
+        "lastMajorUpdate":  "2026-03",
+        "horizon":  "FY 2022-23 to FY 2026-27 (5 years)",
+        "purpose":  "Upgrade 14,500+ existing government schools into green, smart, inclusive exemplar institutions showcasing all components of NEP 2020.",
+        "keyFeatures":  [
+                            "Challenge-method selection among KV, NV, and State/UT govt schools.",
+                            "Green School benchmarks: solar panels, LED, nutrition gardens, waste/water conservation.",
+                            "School Quality Assessment Framework (SQAF) \u0026 mentorship of neighboring schools."
+                        ],
+        "eligibility":  "Central/State/UT/Local-body govt schools signing MoU committing to NEP 2020 implementation.",
+        "exclusions":  "Private schools; States that have not signed NEP MoU.",
+        "budget":  {
+                       "fy2026_27":  "Final phase releases under 5-yr envelope",
+                       "totalOutlay":  "₹27,360 crore (Central share ₹18,128 cr)",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 100% Central for KV/NV)"
+                   },
+        "latestMilestone":  "Scaling past 12,000+ selected exemplar schools across participating States/UTs.",
+        "implications":  {
+                             "economic":  "Prepares digitally literate, vocationally trained youth entering higher ed/workforce.",
+                             "social":  "Lifts prestige and quality of free government schooling reducing private-school flight.",
+                             "governance":  "Transparent three-stage challenge-based funding rewarding reform commitment.",
+                             "challenges":  "Federal friction with a few non-participating States delaying MoUs."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "NABARD Grade A"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "14,500+ schools; Outlay: ₹27,360 cr (Central ₹18,128 cr); FY 2022-27.",
+                                                       "Challenge mode + SQAF + Green Schools."
+                                                   ],
+                                "sdgLink":  "SDG 4, SDG 13",
+                                "relatedSchemes":  [
+                                                       "samagra-shiksha",
+                                                       "pm-usha"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-vidyalaxmi",
+        "name":  "Pradhan Mantri Vidyalaxmi Scheme",
+        "acronym":  "PM-Vidyalaxmi",
+        "formerName":  null,
+        "ministry":  "Ministry of Education",
+        "implementingAgency":  "Department of Higher Education + Scheduled Commercial Banks",
+        "category":  "Education \u0026 Learning",
+        "secondaryTags":  [
+                              "Education Loan",
+                              "QHEI",
+                              "Collateral-Free",
+                              "Interest Subvention"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  82,
+        "priorityRationale":  "Collateral-free \u0026 guarantor-free education loans for top 860 QHEIs (₹3,600 cr outlay, listed on myScheme!).",
+        "launchDate":  "2024-11-06",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "FY 2024-25 to FY 2030-31",
+        "purpose":  "Ensure financial constraints never prevent meritorious students from pursuing higher education in India\u0027s top 860 Quality Higher Educational Institutions (QHEIs).",
+        "keyFeatures":  [
+                            "Collateral-free, guarantor-free loans covering full tuition + course expenses at top 860 NIRF-ranked QHEIs (~22 lakh students eligible).",
+                            "75% credit guarantee by GoI on loans up to ₹7.5 lakh.",
+                            "Interest subvention: 3% for family income up to ₹8 lakh (for loans up to ₹10 lakh; ~1 lakh students/yr via e-vouchers); 100% moratorium interest subsidy under CSIS for income ≤₹4.5 lakh."
+                        ],
+        "eligibility":  "Meritorious students admitted to top 860 QHEIs (NIRF Top 100 overall/category/domain, Top 200 State Govt HEIs, all Central Govt HEIs).",
+        "exclusions":  "Students already availing another Central scholarship/interest subvention; non-QHEI private colleges.",
+        "budget":  {
+                       "fy2026_27":  "Integrated with Higher Education CSIS/loan guarantee outlays",
+                       "totalOutlay":  "₹3,600 crore (FY 2024-25 to 2030-31)",
+                       "fundingPattern":  "100% Central Sector (credit guarantee + interest subvention)"
+                   },
+        "latestMilestone":  "Live unified PM-Vidyalaxmi portal active \u0026 integrated with Budget 2026-27 higher-ed support.",
+        "implications":  {
+                             "economic":  "Boosts Gross Enrolment Ratio (GER toward 50% NEP target) \u0026 builds high-skill human capital.",
+                             "social":  "Eliminates collateral bias unlocking elite engineering/management/medical seats for middle-class youth.",
+                             "governance":  "Unified paperless portal + e-voucher DBT cuts bank friction.",
+                             "challenges":  "Excludes thousands of mid-tier colleges outside top 860 QHEI list; graduate employability \u0026 loan repayment stress."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "RBI Grade B",
+                                              "NABARD Grade A",
+                                              "UPSC Prelims",
+                                              "IBPS PO"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Approved 6 Nov 2024; Outlay: ₹3,600 cr (2024-31); Top 860 QHEIs.",
+                                                       "75% credit guarantee up to ₹7.5L; 3% subvention for income ≤₹8L (loan ≤₹10L)."
+                                                   ],
+                                "sdgLink":  "SDG 4, SDG 10",
+                                "relatedSchemes":  [
+                                                       "onos",
+                                                       "pm-usha"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmvs",
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "myScheme.gov.in",
+                        "PIB (2024-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "ullas",
+        "name":  "ULLAS – New India Literacy Programme (NILP)",
+        "acronym":  "ULLAS",
+        "formerName":  "Saakshar Bharat",
+        "ministry":  "Ministry of Education",
+        "implementingAgency":  "DoSE\u0026L + States/UTs (ULLAS App)",
+        "category":  "Education \u0026 Learning",
+        "secondaryTags":  [
+                              "Adult Literacy",
+                              "Lifelong Learning",
+                              "Volunteer"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  73,
+        "priorityRationale":  "Targets 5 crore non-literate adults (15+); Budget 2026-27 BE ₹1,037.90 crore.",
+        "launchDate":  "2022-04-01",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "FY 2022-23 to FY 2026-27 (5 years)",
+        "purpose":  "Impart Foundational Literacy \u0026 Numeracy (FLN), critical life skills (financial/digital literacy), vocational skills, and basic education to non-literate adults (15+).",
+        "keyFeatures":  [
+                            "Full form: Understanding of Lifelong Learning for All in Society.",
+                            "5 components: FLN, Critical Life Skills, Vocational Skills, Basic Education, Continuing Education.",
+                            "Implemented through volunteerism (\u0027Kartavya Bodh\u0027) and ULLAS mobile app via DIKSHA.",
+                            "Several States/UTs (e.g., Ladakh, Goa, Mizoram, Tripura) achieved full functional literacy milestones."
+                        ],
+        "eligibility":  "Non-literate persons aged 15 years and above across all States/UTs.",
+        "exclusions":  "School-age children below 15 yrs (covered under Samagra Shiksha).",
+        "budget":  {
+                       "fy2026_27":  "₹1,037.90 crore (BE)",
+                       "totalOutlay":  "₹1,037.90 crore (FY 2022-27 total approved CSS outlay)",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 100% UTs)"
+                   },
+        "latestMilestone":  "Expanding state-level 100% functional literacy declarations; ₹1,037.90 cr benchmark in FY26-27.",
+        "implications":  {
+                             "economic":  "Digital \u0026 financial literacy protects rural adults from UPI/banking fraud.",
+                             "social":  "Disproportionately uplifts elderly women \u0026 rural marginalized communities.",
+                             "governance":  "Jan Bhagidari volunteer model lowers fiscal delivery cost sharply.",
+                             "challenges":  "Sustaining volunteer motivation \u0026 tracking functional literacy retention."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims",
+                                              "SSC"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "ULLAS = Understanding of Lifelong Learning for All in Society.",
+                                                       "Target: 5 crore non-literate adults (15+); Outlay: ₹1,037.90 cr."
+                                                   ],
+                                "sdgLink":  "SDG 4.6 (Adult Literacy)",
+                                "relatedSchemes":  [
+                                                       "samagra-shiksha",
+                                                       "pm-shri"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-usha",
+        "name":  "Pradhan Mantri Uchchatar Shiksha Abhiyan",
+        "acronym":  "PM-USHA",
+        "formerName":  "RUSA (Rashtriya Uchchatar Shiksha Abhiyan)",
+        "ministry":  "Ministry of Education",
+        "implementingAgency":  "Department of Higher Education + State Higher Ed Councils",
+        "category":  "Education \u0026 Learning",
+        "secondaryTags":  [
+                              "Higher Education",
+                              "NEP 2020",
+                              "State Universities"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  4,
+        "significanceScore":  71,
+        "priorityRationale":  "₹12,926.10 cr higher-education reform fund driving NEP 2020 adoption in State universities \u0026 focus districts.",
+        "launchDate":  "2023-06",
+        "lastMajorUpdate":  "2026-03",
+        "horizon":  "FY 2023-24 to FY 2025-26 (extended project completion)",
+        "purpose":  "Improve equity, access, accreditation, and NEP 2020 quality across State Government universities and affiliated colleges, prioritizing underserved focus districts.",
+        "keyFeatures":  [
+                            "Replaces RUSA; mandates MoU agreeing to NEP 2020 reforms (multi-disciplinary, ABC credits, governance).",
+                            "Component MERU (Multidisciplinary Education \u0026 Research Universities): ₹100 cr grants to build model institutions.",
+                            "Prioritizes low-GER, gender-parity, Aspirational, LWE, and border focus districts."
+                        ],
+        "eligibility":  "Accredited/eligible State Government universities \u0026 colleges.",
+        "exclusions":  "Central Universities \u0026 private universities.",
+        "budget":  {
+                       "fy2026_27":  "Completion releases within approved ₹12,926.10 cr envelope",
+                       "totalOutlay":  "₹12,926.10 crore (Central ₹7,813 cr; State ₹5,113 cr)",
+                       "fundingPattern":  "60:40 Centre–State (90:10 NE/Hilly; 100% UTs)"
+                   },
+        "latestMilestone":  "MERU grants \u0026 focus-district upgrades progressing across MoU-signed states.",
+        "implications":  {
+                             "economic":  "Upgrades state university research/employability serving ~70%+ of India\u0027s undergrads.",
+                             "social":  "Expands local degree access for rural/first-generation students.",
+                             "governance":  "Ties grants to accreditation \u0026 NEP reform milestones.",
+                             "challenges":  "Faculty shortages \u0026 delays by a few non-MoU states."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims",
+                                              "State PSCs"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Outlay: ₹12,926.10 cr; Replaces RUSA; MERU grant: ₹100 cr/univ."
+                                                   ],
+                                "sdgLink":  "SDG 4.3",
+                                "relatedSchemes":  [
+                                                       "pm-vidyalaxmi",
+                                                       "onos"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "onos",
+        "name":  "One Nation One Subscription",
+        "acronym":  "ONOS",
+        "formerName":  null,
+        "ministry":  "Ministry of Education",
+        "implementingAgency":  "INFLIBNET Centre (UGC)",
+        "category":  "Education \u0026 Learning",
+        "secondaryTags":  [
+                              "Research Journals",
+                              "Open Access",
+                              "₹6000 Cr"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  80,
+        "priorityRationale":  "₹6,000 cr game-changer granting 1.8 cr+ govt-HEI students/researchers free access to ~13,000 global journals (2025–2027).",
+        "launchDate":  "2025-01-01",
+        "lastMajorUpdate":  "2026-01",
+        "horizon":  "Calendar Years 2025, 2026, and 2027 (3 years)",
+        "purpose":  "Democratize access to high-impact international scholarly research journals for students, faculty, and researchers across all government Higher Education \u0026 R\u0026D institutions.",
+        "keyFeatures":  [
+                            "Replaces costly fragmented university-by-university subscriptions with one unified national license (~30 major international publishers, ~13,000+ e-journals).",
+                            "Coordinated centrally by INFLIBNET (Information and Library Network, Gandhinagar).",
+                            "Covers ~6,300+ govt-managed HEIs \u0026 central R\u0026D institutions (~1.8 crore users)."
+                        ],
+        "eligibility":  "Students, faculty, and scientists at all Central/State govt-managed universities, colleges, and R\u0026D institutions.",
+        "exclusions":  "Private for-profit colleges (Phase 1 covers public institutions).",
+        "budget":  {
+                       "fy2026_27":  "~₹2,000 crore/yr equivalent (3-yr block)",
+                       "totalOutlay":  "₹6,000 crore (2025–2027)",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "Live nationwide access operational across 2025–2026 for government HEIs.",
+        "implications":  {
+                             "economic":  "Saves public funds via bulk negotiation while accelerating domestic R\u0026D, patents \u0026 deep-tech startups.",
+                             "social":  "Levels the playing field between Tier-2/3 state colleges and elite IITs/IISc.",
+                             "governance":  "Centralized digital procurement model eliminating duplication.",
+                             "challenges":  "Article Processing Charges (APCs) for open-access publishing by Indian authors still need long-term negotiation."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B",
+                                              "NABARD Grade A"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Effective 1 Jan 2025; Outlay: ₹6,000 cr for 3 yrs (2025–27).",
+                                                       "Coordinator: INFLIBNET; ~13,000 journals, ~30 publishers, ~1.8 cr users."
+                                                   ],
+                                "sdgLink":  "SDG 4, SDG 9",
+                                "relatedSchemes":  [
+                                                       "pm-vidyalaxmi",
+                                                       "anrf"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-ajay",
+        "name":  "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana",
+        "acronym":  "PM-AJAY",
+        "formerName":  "Merged PMAGY + SCA to SCSP + Babu Jagjivan Ram Chhatrawas Yojana",
+        "ministry":  "Ministry of Social Justice and Empowerment",
+        "implementingAgency":  "DoSJE + State Governments",
+        "category":  "Social welfare \u0026 Empowerment",
+        "secondaryTags":  [
+                              "SC Welfare",
+                              "Adarsh Gram",
+                              "Hostels",
+                              "Merged"
+                          ],
+        "schemeType":  "Centrally Sponsored Scheme",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  76,
+        "priorityRationale":  "Flagship SC poverty-reduction \u0026 Adarsh Gram convergence scheme; Budget 2026-27 BE ₹2,140 crore.",
+        "launchDate":  "2021-04-01",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "Ongoing (FY 2026-27 BE ₹2,140 cr)",
+        "purpose":  "Reduce poverty of Scheduled Caste communities through income-generating grants, Adarsh Gram infrastructure saturation, and residential hostels.",
+        "keyFeatures":  [
+                            "Merges 3 legacy schemes: PM Adarsh Gram Yojana, SCA to SCSP, and BJRCY hostels.",
+                            "3 components: (1) Adarsh Gram (SC-majority villages ≥40% SC, pop ≥500), (2) Grants-in-aid for district livelihood projects, (3) Construction/repair of SC student hostels.",
+                            "Individual/group enterprise subsidy up to 50% (max ₹50,000 per beneficiary under livelihood grants)."
+                        ],
+        "eligibility":  "SC-majority villages \u0026 BPL/economically vulnerable SC families/students.",
+        "exclusions":  "Non-SC communities (separate tribal/OBC schemes exist).",
+        "budget":  {
+                       "fy2026_27":  "₹2,140 crore (BE)",
+                       "totalOutlay":  "Annual CSS allocation",
+                       "fundingPattern":  "100% Central grants-in-aid (most components)"
+                   },
+        "latestMilestone":  "Union Budget 2026-27 allocated ₹2,140 crore.",
+        "implications":  {
+                             "economic":  "Generates SC micro-entrepreneurship \u0026 skill assets curbing intergenerational poverty.",
+                             "social":  "Eliminates socio-economic disparity in education, sanitation \u0026 housing inside SC-majority hamlets.",
+                             "governance":  "Streamlines 3 overlapping schemes into unified district-plan execution.",
+                             "challenges":  "Fund utilization lags \u0026 last-mile livelihood market linkage."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "FY 2026-27 BE: ₹2,140 crore.",
+                                                       "Merges: PMAGY + SCA to SCSP + BJRCY; 3 components."
+                                                   ],
+                                "sdgLink":  "SDG 1, SDG 10",
+                                "relatedSchemes":  [
+                                                       "shreshta",
+                                                       "dr-ambedkar-medical"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pm-ajay",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "Union Budget 2026-27",
+                        "PIB (2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "namaste",
+        "name":  "National Action for Mechanised Sanitation Ecosystem",
+        "acronym":  "NAMASTE",
+        "formerName":  "SRMS (realigned)",
+        "ministry":  "Ministry of Social Justice and Empowerment",
+        "implementingAgency":  "Jointly: MoSJE + MoHUA (via NSKFDC)",
+        "category":  "Social welfare \u0026 Empowerment",
+        "secondaryTags":  [
+                              "Sanitation Workers",
+                              "Zero Fatality",
+                              "Mechanization",
+                              "PPE"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  3,
+        "significanceScore":  76,
+        "priorityRationale":  "Zero-fatality joint MoSJE–MoHUA mission eliminating hazardous manual sewer cleaning; Budget 2026-27 BE ₹110 cr.",
+        "launchDate":  "2022-07",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "FY 2023-24 to FY 2025-26 (continuing FY 2026-27 BE ₹110 cr)",
+        "purpose":  "Achieve zero fatalities in sanitation work by formally profiling Sewer \u0026 Septic Tank Workers (SSWs), mechanizing cleaning, and linking workers to safety gear, insurance \u0026 enterprise loans.",
+        "keyFeatures":  [
+                            "Targets profiling 1 lakh+ SSWs \u0026 waste pickers across 4,800+ ULBs.",
+                            "Capital subsidy up to ₹5 lakh (for ₹15L machinery projects) for sanitation-worker-owned desludging equipment / ERVs.",
+                            "PPE safety kits, occupational safety training, and AB PM-JAY health insurance linkage.",
+                            "Jointly administered by MoSJE \u0026 MoHUA; executed by NSKFDC."
+                        ],
+        "eligibility":  "Identified Sewer \u0026 Septic Tank Workers (SSWs), waste pickers, and their SHGs/cooperatives.",
+        "exclusions":  "Unregistered private contractors deploying illegal manual scavengers.",
+        "budget":  {
+                       "fy2026_27":  "₹110 crore (BE)",
+                       "totalOutlay":  "₹349.73 crore (initial approved 3-yr outlay + ongoing)",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "Union Budget 2026-27 allocated ₹110 crore expanding profiling to waste pickers.",
+        "implications":  {
+                             "economic":  "Transforms informal hazardous workers into dignified machinery entrepreneurs (\u0027Sanipreneurs\u0027).",
+                             "social":  "Upholds Article 17 \u0026 21 dignity rights ending tragic toxic-fume sewer deaths.",
+                             "governance":  "Joint MoSJE–MoHUA profiling bridges social justice \u0026 municipal enforcement.",
+                             "challenges":  "Enforcement against illegal manual entry in private septic tanks/apartments."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Jointly: MoSJE + MoHUA; Agency: NSKFDC; FY 2026-27 BE: ₹110 cr.",
+                                                       "Goal: Zero fatalities; Capital subsidy up to ₹5 lakh."
+                                                   ],
+                                "sdgLink":  "SDG 6, SDG 8, SDG 10",
+                                "relatedSchemes":  [
+                                                       "sbm-u-2",
+                                                       "pm-ajay"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/namaste",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "Union Budget 2026-27",
+                        "PIB (2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "smile",
+        "name":  "SMILE – Support for Marginalised Individuals for Livelihood and Enterprise",
+        "acronym":  "SMILE",
+        "formerName":  null,
+        "ministry":  "Ministry of Social Justice and Empowerment",
+        "implementingAgency":  "DoSJE + State Govts / ULBs / NGOs",
+        "category":  "Social welfare \u0026 Empowerment",
+        "secondaryTags":  [
+                              "Transgender Welfare",
+                              "Beggary Rehabilitation",
+                              "Garima Greh"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  4,
+        "significanceScore":  71,
+        "priorityRationale":  "Dedicated ₹365 cr welfare umbrella for Transgender persons (Garima Greh, scholarships, health) \u0026 rehabilitation of beggars.",
+        "launchDate":  "2022-02-12",
+        "lastMajorUpdate":  "2025-12",
+        "horizon":  "FY 2021-22 to FY 2025-26 (continuing)",
+        "purpose":  "Provide holistic welfare, identity recognition, shelter, healthcare, education, and livelihood rehabilitation for Transgender persons and persons engaged in begging.",
+        "keyFeatures":  [
+                            "Two sub-schemes: Transgender Welfare (₹265 cr) + Rehabilitation of Persons Engaged in Begging (₹100 cr).",
+                            "Establishes \u0027Garima Greh\u0027 shelter homes, Transgender Protection Cells, and AB-PMJAY composite health packages (incl. gender-affirming care).",
+                            "Scholarships for transgender students (Class IX to PG) via National Portal for Transgender Persons."
+                        ],
+        "eligibility":  "Transgender persons holding valid certificate/ID from National Portal; identified persons engaged in begging.",
+        "exclusions":  "Beneficiaries duplicating other Central/State scholarships.",
+        "budget":  {
+                       "fy2026_27":  "Continued Central Sector funding",
+                       "totalOutlay":  "₹365 crore (₹265 cr Transgender + ₹100 cr Beggary)",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "SMILE-Beggary expanded across identified cities; Garima Greh network active.",
+        "implications":  {
+                             "economic":  "Integrates marginalized populations into formal skills, micro-enterprises \u0026 labour markets.",
+                             "social":  "Operationalizes Transgender Persons (Protection of Rights) Act, 2019.",
+                             "governance":  "Self-perceived gender ID issuance via digital portal reduces administrative humiliation.",
+                             "challenges":  "Social stigma blocking private-sector hiring \u0026 rental housing."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims/Mains"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Launched 12 Feb 2022; Outlay: ₹365 cr (₹265 cr + ₹100 cr).",
+                                                       "Shelter homes: Garima Greh; 2 sub-schemes."
+                                                   ],
+                                "sdgLink":  "SDG 10, SDG 1, SDG 3",
+                                "relatedSchemes":  [
+                                                       "ab-pmjay",
+                                                       "shreshta"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/cmhtp-crwtp-smile",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2024-26)",
+                        "myScheme.gov.in"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "shreshta",
+        "name":  "SHRESHTA (Residential Education for Students in High Schools in Targeted Areas)",
+        "acronym":  "SHRESHTA",
+        "formerName":  null,
+        "ministry":  "Ministry of Social Justice and Empowerment",
+        "implementingAgency":  "DoSJE + NTA (NETS exam)",
+        "category":  "Education \u0026 Learning",
+        "secondaryTags":  [
+                              "SC Students",
+                              "Residential Education",
+                              "NETS"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  4,
+        "significanceScore":  69,
+        "priorityRationale":  "Fully funded CBSE residential schooling for ~3,000 meritorious SC/DNT students/year via NTA-NETS.",
+        "launchDate":  "2022-06-03",
+        "lastMajorUpdate":  "2026-03",
+        "horizon":  "Ongoing annual selection cycle",
+        "purpose":  "Bridge socio-economic gaps by placing meritorious SC/eligible DNT students into top-performing CBSE residential private schools (Classes IX–XII).",
+        "keyFeatures":  [
+                            "~3,000 meritorious students selected annually via National Entrance Test for SHRESHTA (NETS) conducted by NTA.",
+                            "100% tuition + hostel fees borne by Central Govt directly via DBT to schools (up to ₹1L–₹1.35L/yr).",
+                            "Also supports NGO-run residential schools (Mode 2)."
+                        ],
+        "eligibility":  "SC / eligible DNT students passing Class VIII (for IX) or Class X (for XI) with annual family income ≤₹2.5 lakh.",
+        "exclusions":  "Family income \u003e₹2.5 lakh; non-SC/non-eligible DNT.",
+        "budget":  {
+                       "fy2026_27":  "Annual scholarship/fee grant",
+                       "totalOutlay":  "~₹300+ crore multi-year cycle",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "NETS annual cycles extended to include eligible DNT communities alongside SCs.",
+        "implications":  {
+                             "economic":  "Opens elite STEM/university tracks to low-income SC youth.",
+                             "social":  "Breaks residential educational segregation via top private school peer integration.",
+                             "governance":  "Merit-based NTA exam ensures transparent seat allocation.",
+                             "challenges":  "Psychosocial adjustment support needed for first-gen rural scholars in elite schools."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "~3,000 students/yr; Income cap: ₹2.5 lakh; Exam: NETS by NTA.",
+                                                       "Classes IX \u0026 XI admission."
+                                                   ],
+                                "sdgLink":  "SDG 4, SDG 10",
+                                "relatedSchemes":  [
+                                                       "pm-ajay",
+                                                       "emrs"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/shreshta",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "dr-ambedkar-medical",
+        "name":  "Dr. Ambedkar Medical Aid Scheme (2026 Revision)",
+        "acronym":  "DAMS",
+        "formerName":  null,
+        "ministry":  "Ministry of Social Justice and Empowerment",
+        "implementingAgency":  "Dr. Ambedkar Foundation (DAF)",
+        "category":  "Health \u0026 Wellness",
+        "secondaryTags":  [
+                              "SC/ST Health",
+                              "2026 Update",
+                              "Critical Illness"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Revamped / Upgraded",
+        "tier":  3,
+        "significanceScore":  73,
+        "priorityRationale":  "2026 REVISION (2 June 2026)! Income cap hiked to ₹5 lakh \u0026 assistance raised up to ₹3.50 lakh for critical surgeries.",
+        "launchDate":  "2009",
+        "lastMajorUpdate":  "2026-06-02",
+        "horizon":  "Ongoing (revised norms effective June 2026)",
+        "purpose":  "Provide direct hospital grants to economically vulnerable SC/ST patients facing life-threatening critical illnesses.",
+        "keyFeatures":  [
+                            "Notified 2 June 2026 revision: annual family income limit raised up to ₹5 lakh.",
+                            "Financial assistance up to ₹3.50 lakh paid directly to the treating hospital (not patient cash).",
+                            "Covers heart surgery, kidney/dialysis, cancer, brain surgery, organ transplantation, and spinal surgery."
+                        ],
+        "eligibility":  "SC/ST patients with annual family income ≤₹5 lakh requiring notified critical surgeries at approved govt/CGHS hospitals.",
+        "exclusions":  "Non-SC/ST; routine/minor illnesses outside notified critical list.",
+        "budget":  {
+                       "fy2026_27":  "Dr. Ambedkar Foundation corpus grants",
+                       "totalOutlay":  "Endowment-supported direct medical aid",
+                       "fundingPattern":  "100% Central Foundation Grant"
+                   },
+        "latestMilestone":  "Revised guidelines notified 2 June 2026 (₹5L income limit; ₹3.50L grant).",
+        "implications":  {
+                             "economic":  "Prevents catastrophic medical liquidation of land/assets in vulnerable SC/ST families.",
+                             "social":  "Complements AB PM-JAY for tertiary specialty care gaps.",
+                             "governance":  "Direct-to-hospital disbursement prevents diversion.",
+                             "challenges":  "Awareness among rural SC/ST families \u0026 paperwork timelines prior to urgent surgery."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims",
+                                              "SSC"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Revised 2 June 2026: Income cap ₹5 lakh; Aid up to ₹3.50 lakh.",
+                                                       "Agency: Dr. Ambedkar Foundation (MoSJE)."
+                                                   ],
+                                "sdgLink":  "SDG 3, SDG 10",
+                                "relatedSchemes":  [
+                                                       "ab-pmjay",
+                                                       "pm-ajay"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2 June 2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "shreyas-avyay",
+        "name":  "SHREYAS \u0026 Atal Vayo Abhyuday Yojana (AVYAY)",
+        "acronym":  "SHREYAS / AVYAY",
+        "formerName":  "Integrated Programme for Senior Citizens (merged into AVYAY)",
+        "ministry":  "Ministry of Social Justice and Empowerment",
+        "implementingAgency":  "DoSJE + NISD",
+        "category":  "Social welfare \u0026 Empowerment",
+        "secondaryTags":  [
+                              "Senior Citizens",
+                              "Higher Ed Scholarships",
+                              "SC/OBC"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  4,
+        "significanceScore":  64,
+        "priorityRationale":  "Umbrella MoSJE schemes supporting SC/OBC higher education (SHREYAS) and India\u0027s rapidly aging population (AVYAY).",
+        "launchDate":  "2021-04-01",
+        "lastMajorUpdate":  "2025-12",
+        "horizon":  "Ongoing",
+        "purpose":  "SHREYAS (Umbrella Scholarship scheme for SC/OBC) funds fellowships \u0026 free coaching; AVYAY secures dignity, healthcare, old-age homes \u0026 Elderline (14567) for senior citizens.",
+        "keyFeatures":  [
+                            "SHREYAS (Scholarships for Higher Education for Young Achievers Scheme): Top Class Education, National Overseas Scholarship, Free Coaching, NFSC/NFOBC.",
+                            "AVYAY: Grants for Old Age Homes (IPSS), State Action Plans (SAPSrC), Rashtriya Vayoshri Yojana (RVY free assistive devices for BPL seniors), Elderline 14567, SAGE (Seniorcare Ageing Growth Engine)."
+                        ],
+        "eligibility":  "SHREYAS: SC/OBC meritorious low-income students. AVYAY: Senior citizens aged 60+ (BPL for RVY assistive aids).",
+        "exclusions":  "Higher-income brackets exceeding notified scholarship caps.",
+        "budget":  {
+                       "fy2026_27":  "Annual MoSJE umbrella grants",
+                       "totalOutlay":  "Recurring Central Sector funding",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "Elderline 14567 \u0026 Rashtriya Vayoshri camps expanding nationally.",
+        "implications":  {
+                             "economic":  "SAGE supports \u0027silver economy\u0027 startups serving India\u0027s growing 60+ cohort.",
+                             "social":  "Combats elderly isolation/abuse and funds SC/OBC academic mobility.",
+                             "governance":  "Consolidates fragmented senior-citizen welfare lines under NISD.",
+                             "challenges":  "Rapidly rising elderly dependency ratio requires far larger long-term geriatric care investment."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "UPSC Prelims"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Elderline toll-free: 14567; RVY = Rashtriya Vayoshri Yojana (assistive devices).",
+                                                       "SAGE portal supports elder-care startups."
+                                                   ],
+                                "sdgLink":  "SDG 3, SDG 4, SDG 10",
+                                "relatedSchemes":  [
+                                                       "pmssy-nsap",
+                                                       "pm-ajay"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/shreyas-obc",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025)",
+                        "myScheme.gov.in"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pm-internship",
+        "name":  "Prime Minister\u0027s Internship Scheme",
+        "acronym":  "PMIS",
+        "formerName":  null,
+        "ministry":  "Ministry of Corporate Affairs",
+        "implementingAgency":  "MCA (via pminternship.mca.gov.in + MY Bharat)",
+        "category":  "Skills \u0026 Employment",
+        "secondaryTags":  [
+                              "Internship",
+                              "Missing on myScheme",
+                              "Top 500 Companies",
+                              "Youth"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Revamped / Upgraded",
+        "tier":  1,
+        "significanceScore":  90,
+        "priorityRationale":  "MISSING on myScheme! 1-crore youth internship vision; 2026 update expanded eligibility to final-year UG/PG students!",
+        "launchDate":  "2024-10-03",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "5-year mission (target: 1 crore youth in Top 500 companies)",
+        "purpose":  "Bridge the academia–industry employability gap by placing 1 crore youth in paid 12-month real-world internships at India\u0027s top 500 corporate employers.",
+        "keyFeatures":  [
+                            "Monthly financial assistance: ₹5,000/month (₹4,500 DBT from Govt + ₹500 from company CSR) + one-time joining grant of ₹6,000.",
+                            "Inbuilt insurance coverage under PMJJBY \u0026 PMSBY (premium borne by Govt).",
+                            "2026 EXPANSION: MCA opened eligibility to final-year graduate \u0026 postgraduate students (with institutional NOC).",
+                            "Digital mobilization integrated with Mera Yuva Bharat (MY Bharat) across 30+ sectors."
+                        ],
+        "eligibility":  "Indian youth aged 18–25 (final-year UG/PG now included; previously 21–24 non-full-time) from families with income ≤₹8 lakh/yr and no permanent govt job member.",
+        "exclusions":  "IIT/IIM/CA/CMA/tier-1 elite graduates \u0026 families earning \u003e₹8 lakh/yr or with govt employee.",
+        "budget":  {
+                       "fy2026_27":  "Phased Central DBT stipend outlay (~₹60,000/intern/yr Govt cost)",
+                       "totalOutlay":  "Multi-year Budget framework targeting 1 crore internships over 5 years",
+                       "fundingPattern":  "Central DBT (₹4,500/mo + ₹6k grant) + Corporate CSR (₹500/mo + training)"
+                   },
+        "latestMilestone":  "MCA expanded eligibility to final-year UG/PG students (aged 18–25) with NOC in 2026.",
+        "implications":  {
+                             "economic":  "Raises first-job readiness across manufacturing, retail, IT, banking, and green energy.",
+                             "social":  "Opens elite corporate corridors to Tier-2/3 \u0026 rural youth lacking networks.",
+                             "governance":  "Innovative public–CSR co-funded apprenticeship bridge.",
+                             "challenges":  "Conversion/acceptance gaps (high offer drop-off rates due to relocation costs vs ₹5,000 stipend)."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "RBI Grade B",
+                                              "NABARD Grade A",
+                                              "IBPS PO"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Ministry: Corporate Affairs (MCA); Target: 1 crore youth / 5 yrs.",
+                                                       "Stipend: ₹5,000/mo (₹4,500 GoI + ₹500 CSR) + ₹6,000 one-time.",
+                                                       "2026 expansion: final-year UG/PG students (18–25 yrs); ABSENT on myScheme."
+                                                   ],
+                                "sdgLink":  "SDG 8 (Decent Work), SDG 4",
+                                "relatedSchemes":  [
+                                                       "pmvbry",
+                                                       "pmkvy-4"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Missing on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)",
+                        "myScheme gap check"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "pmkvy-4",
+        "name":  "Pradhan Mantri Kaushal Vikas Yojana 4.0 (Skill India Mission)",
+        "acronym":  "PMKVY 4.0",
+        "formerName":  "PMKVY 1.0 / 2.0 / 3.0",
+        "ministry":  "Ministry of Skill Development and Entrepreneurship",
+        "implementingAgency":  "NSDC + SIDH (Skill India Digital Hub)",
+        "category":  "Skills \u0026 Employment",
+        "secondaryTags":  [
+                              "Skilling",
+                              "Industry 4.0",
+                              "AI/Drones",
+                              "Flagship"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  2,
+        "significanceScore":  80,
+        "priorityRationale":  "MSDE ministry budget surged to ₹9,885.80 cr in Budget 2026-27 anchoring PMKVY 4.0, ITI upgradation \u0026 NAPS!",
+        "launchDate":  "2022-04",
+        "lastMajorUpdate":  "2026-02",
+        "horizon":  "FY 2022-23 to FY 2025-26 (extended into FY 2026-27)",
+        "purpose":  "Impart demand-driven, Industry 4.0 skilling (coding, AI, robotics, drones, solar, mechatronics) to crores of Indian youth via on-the-job training and SIDH.",
+        "keyFeatures":  [
+                            "Three tracks: Short-Term Training (STT), Recognition of Prior Learning (RPL), and Special Projects.",
+                            "Emphasizes On-the-Job Training (OJT), digital Skill India Digital Hub (SIDH) credentials, and Skill India International Centres.",
+                            "Backed by MSDE Budget 2026-27 surge to ₹9,885.80 crore (incl. ITI modernization)."
+                        ],
+        "eligibility":  "Indian youth aged 15–45 years (school/college dropouts, unemployed, or informal workers seeking RPL).",
+        "exclusions":  "Full-time already-funded duplicate enrollments.",
+        "budget":  {
+                       "fy2026_27":  "Part of MSDE total BE ₹9,885.80 crore",
+                       "totalOutlay":  "₹12,000+ crore umbrella Skill India Programme (incl. JSS \u0026 NAPS)",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "AJNIFM evaluation confirmed measurable income/employment gains; MSDE budget jumped to ₹9,885.80 cr in FY26-27.",
+        "implications":  {
+                             "economic":  "Closes India\u0027s acute formal-skilling gap (~5% vs \u003e50% in OECD/South Korea).",
+                             "social":  "Empowers dropouts \u0026 women into certified service/tech roles.",
+                             "governance":  "Unified SIDH digital stack unifies skilling, jobs, \u0026 apprenticeship records.",
+                             "challenges":  "Sustaining formal placement rates beyond short-term certificate issuance."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "NABARD Grade A",
+                                              "RBI Grade B",
+                                              "UPSC Prelims/Mains"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "MSDE FY 2026-27 total BE: ₹9,885.80 crore.",
+                                                       "Tracks: STT, RPL, Special Projects; Focus: AI, Drones, Robotics, Solar.",
+                                                       "Platform: Skill India Digital Hub (SIDH)."
+                                                   ],
+                                "sdgLink":  "SDG 4.4, SDG 8",
+                                "relatedSchemes":  [
+                                                       "navya-2",
+                                                       "pm-internship",
+                                                       "pmvbry"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Listed on myScheme",
+        "mySchemeUrl":  "https://www.myscheme.gov.in/schemes/pmkvy-4",
+        "inNabard75":  true,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)",
+                        "Union Budget 2026-27"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "khelo-india-sgm",
+        "name":  "Khelo India Sports Goods Manufacturing Scheme",
+        "acronym":  "KI-SGMS",
+        "formerName":  null,
+        "ministry":  "Ministry of Youth Affairs and Sports",
+        "implementingAgency":  "MYAS + NICDC (BHAVYA convergence)",
+        "category":  "Sports \u0026 Culture",
+        "secondaryTags":  [
+                              "POST-MYSCHEME UPDATE",
+                              "Sports Manufacturing",
+                              "October 2026",
+                              "Exports"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Newly Launched",
+        "tier":  2,
+        "significanceScore":  81,
+        "priorityRationale":  "POST-18/09/2026 CABINET APPROVAL (28 Oct 2026)! ₹1,856.67 cr scheme building Sports Goods Manufacturing Zones (SGMZs).",
+        "launchDate":  "2026-10-28",
+        "lastMajorUpdate":  "2026-10-28",
+        "horizon":  "FY 2026-27 to FY 2033-34 (8 years)",
+        "purpose":  "Position India as a globally competitive sports equipment manufacturing, design innovation, and export hub ahead of major global sporting ambitions.",
+        "keyFeatures":  [
+                            "Approved by Union Cabinet on 28 October 2026 with ₹1,856.67 crore outlay (FY 2026-27 to 2033-34).",
+                            "Establishes dedicated Sports Goods Manufacturing Zones (SGMZs) co-locating manufacturers, testing labs \u0026 suppliers.",
+                            "Converges with NICDC Industrial Parks and the BHAVYA scheme."
+                        ],
+        "eligibility":  "Domestic \u0026 global sports goods manufacturers, MSME clusters (e.g., Meerut, Jalandhar), and testing labs.",
+        "exclusions":  "Pure import-trading firms.",
+        "budget":  {
+                       "fy2026_27":  "Initial FY 2026-27 launch outlay",
+                       "totalOutlay":  "₹1,856.67 crore (FY 2026-27 to FY 2033-34)",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "Union Cabinet approved on 28 October 2026.",
+        "implications":  {
+                             "economic":  "Upgrades traditional clusters (Meerut, Jalandhar) into high-tech export powerhouses (carbon composites, smart gear).",
+                             "social":  "Generates labour-intensive skilled manufacturing jobs.",
+                             "governance":  "Cluster convergence with BHAVYA \u0026 NICDC reduces land/logistics costs.",
+                             "challenges":  "Meeting international federation certification norms (FIFA/ICC/BWF/Olympic)."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims",
+                                              "NABARD Grade A",
+                                              "SSC CGL"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Cabinet approved 28 Oct 2026 (post-myScheme 18/09/2026 cutoff!).",
+                                                       "Outlay: ₹1,856.67 cr (FY 2026-27 to 2033-34); SGMZs via BHAVYA/NICDC."
+                                                   ],
+                                "sdgLink":  "SDG 9, SDG 8",
+                                "relatedSchemes":  [
+                                                       "bhavya",
+                                                       "pm-vishwakarma"
+                                                   ]
+                            },
+        "mySchemeStatus":  "New After 18/09/2026",
+        "mySchemeUrl":  null,
+        "inNabard75":  true,
+        "postMySchemeDelta":  true,
+        "sources":  [
+                        "PIB (28 Oct 2026)"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    },
+    {
+        "id":  "gyan-bharatam",
+        "name":  "Gyan Bharatam Mission",
+        "acronym":  "GBM",
+        "formerName":  "National Mission for Manuscripts (revamped/scaled)",
+        "ministry":  "Ministry of Culture",
+        "implementingAgency":  "Ministry of Culture + Heritage / Tech Institutions",
+        "category":  "Sports \u0026 Culture",
+        "secondaryTags":  [
+                              "Manuscripts",
+                              "AI Digitization",
+                              "Heritage"
+                          ],
+        "schemeType":  "Central Sector Scheme",
+        "status":  "Active",
+        "tier":  4,
+        "significanceScore":  70,
+        "priorityRationale":  "Budget-backed pan-India AI/OCR digitization mission preserving 1 crore+ ancient Indian manuscripts.",
+        "launchDate":  "2025-02",
+        "lastMajorUpdate":  "2026-06",
+        "horizon":  "Multi-year heritage digitization mission",
+        "purpose":  "Survey, conserve, digitize (using AI/OCR), catalog, and disseminate India\u0027s vast manuscript heritage (National Digital Repository of Indian Knowledge Systems).",
+        "keyFeatures":  [
+                            "Targets 1+ crore manuscripts across universities, mutts, libraries, and private collections.",
+                            "Deploys AI, OCR, and conservation labs for Sanskrit, Pali, Prakrit, Tamil, Persian, and regional scripts."
+                        ],
+        "eligibility":  "Academic institutions, museums, libraries, religious trusts, and private manuscript custodians.",
+        "exclusions":  "Non-heritage commercial publications.",
+        "budget":  {
+                       "fy2026_27":  "Phased Culture Ministry heritage digitization grant",
+                       "totalOutlay":  "₹482.85 crore approved mission outlay",
+                       "fundingPattern":  "100% Central Sector Scheme"
+                   },
+        "latestMilestone":  "AI/OCR manuscript cataloging scaling across partner repositories in 2026.",
+        "implications":  {
+                             "economic":  "Unlocks soft power, heritage tourism, Ayurveda/traditional-knowledge IP documentation.",
+                             "social":  "Preserves endangered linguistic and civilizational diversity for future generations.",
+                             "governance":  "Builds permanent open National Digital Repository protecting against biopiracy.",
+                             "challenges":  "Convincing private/temple custodians to permit digitization."
+                         },
+        "examPerspective":  {
+                                "exams":  [
+                                              "UPSC Prelims/Mains",
+                                              "SSC"
+                                          ],
+                                "highYieldFacts":  [
+                                                       "Ministry of Culture; 1+ crore manuscripts using AI/OCR."
+                                                   ],
+                                "sdgLink":  "SDG 11.4 (Cultural Heritage)",
+                                "relatedSchemes":  [
+                                                       "onos"
+                                                   ]
+                            },
+        "mySchemeStatus":  "Not Verified on myScheme",
+        "mySchemeUrl":  null,
+        "inNabard75":  false,
+        "postMySchemeDelta":  false,
+        "sources":  [
+                        "PIB (2025-26)",
+                        "culture.gov.in"
+                    ],
+        "recordUpdatedOn":  "2026-12-26"
+    }
+]
